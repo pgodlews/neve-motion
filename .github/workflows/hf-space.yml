@@ -41,7 +41,10 @@ jobs:
           cid=$(docker run -d -p 127.0.0.1:7860:7860 neve-motion-ci)
           trap 'docker logs "$cid"; docker rm -f "$cid"' EXIT
           url=http://127.0.0.1:7860
-          curl -fsS --retry 10 --retry-connrefused "$url/healthz" | jq -e '.ok and .relay == "neve-motion"'
+          # Docker can reset an accepted connection while Node is still starting.
+          curl -fsS --retry 15 --retry-delay 1 --retry-all-errors --max-time 5 \
+            "$url/healthz" -o "$RUNNER_TEMP/health.json"
+          jq -e '.ok and .relay == "neve-motion"' "$RUNNER_TEMP/health.json"
           curl -fsS "$url/js/main.js" -o /dev/null
           curl -fsSI "$url/neve/wasm/neve_wasm_bg.wasm" | grep -i '^content-type: application/wasm'
           for pack in crops20 ground50; do
