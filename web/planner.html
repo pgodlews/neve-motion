@@ -11,7 +11,16 @@
   <h1>Pro Race Planner</h1><span class="spacer"></span>
   <span class="estimate">Model estimates</span>
   <select form="settings" aria-label="Simulation" id="job"><option value="race">Single race</option><option value="solo">Solo pacing</option><option value="equipment">Equipment search</option><option value="search">Strategy search</option></select>
-  <button class="primary" form="settings" id="run"><span data-icon="play"></span><span id="runLabel">Run simulation</span></button>
+  <button class="primary" form="settings" id="run">
+    <span data-icon="play"></span>
+    <svg class="race-wheel" viewBox="0 0 32 32" fill="none" stroke="currentColor" aria-hidden="true">
+      <circle cx="16" cy="16" r="13" stroke-width="2.5"/>
+      <path d="M3 16h26M16 3v26M7 7l18 18M7 25L25 7" stroke-width="1.4"/>
+      <circle cx="16" cy="16" r="3" fill="currentColor"/>
+      <circle cx="16" cy="16" r="13" stroke="var(--lime)" stroke-width="3" stroke-dasharray="13 4 3 64"/>
+    </svg>
+    <span id="runLabel">Run simulation</span>
+  </button>
   <details id="export"><summary><span data-icon="download"></span>Export <span data-icon="down"></span></summary><div><button id="json">Plan as JSON</button><button id="md">Markdown report</button></div></details>
 </div></header>
 <main class="wrap">

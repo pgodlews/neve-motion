@@ -67,9 +67,15 @@ function renderCourse(c) {
   showCourse(c);
 }
 
+function showCalculation(active) {
+  $("run").classList.toggle("running",active);
+  $("status").classList.toggle("calculating",active);
+  $("status").style.removeProperty("--progress");
+  $("runLabel").textContent=active?"Cancel simulation":"Run simulation";
+}
 function stop() {
   worker?.terminate(); worker=null;
-  $("runLabel").textContent="Run simulation";
+  showCalculation(false);
 }
 function invalidate() {
   stop(); report=null;
@@ -91,12 +97,17 @@ function simulate() {
     scenario.focus=0;
   }
   const run=worker=new Worker(new URL("./worker.js",import.meta.url),{type:"module"});
-  $("runLabel").textContent="Cancel simulation";status("Preparing course…");
+  showCalculation(true);status("Preparing course…");
   run.onerror=e=>{ if(worker===run) { stop();status(e.message||"Could not start simulation."); } };
   run.onmessage=({data})=>{
     if (worker!==run) return;
     if (data.course) {renderCourse(data.course);status(input.mode==="Manual"?"Simulating…":"Loading weather…");return;}
-    if (data.percent!=null) {status("Comparing plans · "+data.percent+"%");$("runLabel").textContent="Cancel · "+data.percent+"%";return;}
+    if (data.simulating) {status("Simulating…");return;}
+    if (data.percent!=null) {
+      status((job==="equipment"?"Comparing equipment":"Comparing plans")+" · "+data.percent+"%");
+      $("status").style.setProperty("--progress",data.percent+"%");
+      $("runLabel").textContent="Cancel · "+data.percent+"%";return;
+    }
     stop();
     if (data.error) {status(data.error);return;}
     report={ ...data, input, course, estimate:true };

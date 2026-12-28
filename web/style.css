@@ -125,7 +125,16 @@ body.foot #gear, body.foot #brake { display: none; }
 .start { padding: 10px var(--pad) 19px; }
 #go { width: 100%; justify-content: center; gap: 12px; }
 #hint, #ready { font-size: .81rem; text-align: center; color: var(--dim); }
-#hint { margin: 10px 0 0; }
+.start-links { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 7px; }
+#hint { margin: 0; text-align: left; }
+#simulator { display: inline-flex; align-items: center; gap: 6px; padding: 5px 0; color: var(--hot); font-size: .87rem; font-weight: 650; white-space: nowrap; text-decoration: none; }
+#simulator svg { width: 16px; height: 16px; stroke: currentColor; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; fill: none; }
+#simulator svg:last-child { width: 13px; height: 13px; }
+#simulator:hover, #simulator:focus-visible { color: white; text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 760px), (max-height: 530px) {
+  .start-links { justify-content: center; margin-top: 4px; }
+  #hint { display: none; }
+}
 /* While the preview is blank, use the space beside the menu. Once the scene
    appears, keep the animation beside the progress text until streaming settles. */
 #scene-loader {
@@ -183,14 +192,12 @@ body:before { content: ""; position: fixed; inset: 0; background: radial-gradien
   #menu #roadlist { max-height: none; }
   #race-notice:not([hidden]) + #roadlist button { grid-template-columns: 1fr; row-gap: 3px; }
   .start { padding-block: 8px 13px; }
-  #hint { display: none; }
   #go { padding-block: .62em; }
 }
 @media (max-height: 530px) {
   #scene-loader { left: calc(50% + 202px); top: 50%; width: min(94px, 22dvh); }
   #menu { top: 50%; bottom: auto; max-height: 96dvh; transform: translateY(-50%); left: 10px; width: min(395px, calc(100vw - 20px)); }
   #menu header { padding-block: 8px 0; }
-  #hint { display: none; }
 }
 @media (max-height: 530px) and (max-width: 550px) {
   #scene-loader { display: none; }

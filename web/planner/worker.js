@@ -22,6 +22,7 @@ self.onmessage = async ({ data }) => {
       flat:route.flatEstimate, credit:route.doc.terrain?.credit };
     postMessage({ course });
     scenario.weather = await weather(route,input);
+    if (input.mode!=="Manual") postMessage({ simulating:true });
     let last=-1;
     const progress = v=>{
       const percent = Math.floor(v*100);

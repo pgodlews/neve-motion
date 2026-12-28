@@ -156,6 +156,18 @@ dialog::backdrop{background:#0c242a88}
 }
 header #run{margin:0;width:auto;background:var(--lime);color:var(--ink);height:39px}
 header #run:hover{background:#a8e94e}
+#run .race-wheel,#run.running [data-icon="play"]{display:none}
+#run.running .race-wheel{display:block;width:23px;height:23px;flex:none}
+#runLabel{font-variant-numeric:tabular-nums;white-space:nowrap}
+#status.calculating{
+  color:var(--ink);border-color:#bddfd2;background:#e7f6ee;
+  background-image:linear-gradient(var(--green),var(--green));
+  background-repeat:no-repeat;background-position:left bottom;background-size:var(--progress,0%) 3px;
+}
+@media(prefers-reduced-motion:no-preference){
+  #run.running .race-wheel{animation:spin-wheel 1.15s linear infinite}
+}
+@keyframes spin-wheel{to{transform:rotate(1turn)}}
 header #job{width:167px;margin:0}
 header .wrap{gap:13px}
 header h1{padding-left:15px}
@@ -163,14 +175,14 @@ header h1{padding-left:15px}
 @media(max-width:860px){
  header .wrap{height:auto;flex-wrap:wrap;padding:12px 0;gap:10px}
  #export{order:1}#job{order:2}#run{order:3}
- header .spacer{display:none}header h1{flex:1}
- header #job{margin-left:1%;width:46%}header #run{flex:1}
+ header .spacer{display:none}header h1{flex:1 0 35%}
+ header #job{margin-left:1%;width:46%}header #run{flex:1 0 180px}
 }
 @media(max-width:610px){
- header #job{margin-left:0}header #run{font-size:13px;padding:7px 8px}
+ header #job{margin-left:0}header #run{font-size:13px;padding:7px 6px;flex-basis:145px;gap:6px}
  header .wrap{gap:9px}
  header .brand{font-size:clamp(15px,4.8vw,19px)}
- header h1{padding-left:8px}
+ header h1{padding-left:8px;flex-basis:min(35%,100% - 250px)}
 }
 header{position:sticky;top:0;z-index:3}
 #mapMode{position:absolute;bottom:12px;right:120px;color:white;font-size:12px;border:1px solid #ffffff50;background:#10282da6;padding:5px 10px}

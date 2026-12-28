@@ -421,6 +421,7 @@ async function begin(replay = null, prepared = null) {
   document.body.classList.add("loading"); $("#go").disabled = true;
   $("#forecast").hidden = true; $("#wx-note").hidden = true; $("#timings").open = s0 > 0; $("#ready").textContent = "Loading the road";
   if (!route || route.id !== routeId) {
+    $("#simulator").href = "planner.html";
     let r; try { r = prepared ?? await open(routeId); } catch (e) { if (id !== session) return; console.warn(e); if (routeId !== "hardknott") { routeId = "hardknott"; return begin(); } throw e; } if (id !== session) return;
     route = r;
     $("#england-credit").hidden = !!route.grid;
@@ -432,6 +433,8 @@ async function begin(replay = null, prepared = null) {
     rider.foot = route.foot; rider.pace = route.kind === "run"; terrain.path.value = route.kind === "hike" ? 1 : 0; dress(); document.body.classList.toggle("foot", rider.foot);
     store.set("last", routeId); const u = new URL(location.href); u.searchParams.set("route", routeId); u.searchParams.delete("s"); history.replaceState(null, "", u);
   }
+  // Carry only public cycling courses into the planner, keeping private tracks and room codes out.
+  if (!route.foot && !route.doc.own && !route.id.startsWith("my-")) $("#simulator").href = "planner.html?route=" + encodeURIComponent(route.id);
   s0 = clamp(s0, 0, route.length - 50); rider.reset(s0); you(); if (q.get("w")) rider.target = +q.get("w"); resetPack(rider, route); if (rival && rival.routeId !== route.id) rival = null;
   $("#rival").hidden = !rival; if (rival) $("#rival span").textContent = `Racing your ride of ${stamp(rival.startedAt)}: ${(rival.trace[rival.trace.length - 1] / 1000).toFixed(1)} km in ${clock(rival.time)}.`;
   now = replay?.day ?? Date.parse(day.when + ":00Z");
@@ -637,7 +640,7 @@ addEventListener("keydown", (e) => {
     if (e.code === "Space" && !e.target.closest?.("button,select")) { e.preventDefault(); act.play(); }
     return;
   }
-  if ($("#cal-dialog").open || e.target.matches?.("input,summary,select,textarea")) return; keys.add(e.code);
+  if ($("#cal-dialog").open || e.target.closest?.("a[href],input,summary,select,textarea")) return; keys.add(e.code);
   if (mode === "menu") { if (e.code === "Escape") browse(false); if (e.code === "Enter" && !e.target.closest?.("button")) go(); return; } if (mode === "pause") { if ((e.code === "Enter" && !e.target.closest?.("button")) || e.code === "Escape") resume(); return; } if (mode !== "ride") return;
   if (!e.repeat) { if (e.code === "KeyV") act.view(); if (e.code === "KeyB") act.bell(); if (e.code === "KeyM") act.mute(); } if (e.code === "Escape") pause();
   if (/^(Arrow|Space)/.test(e.code)) e.preventDefault();
