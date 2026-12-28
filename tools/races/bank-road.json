@@ -1,0 +1,17 @@
+{
+ "id": "bank-road",
+ "name": "Bank Road, Matlock",
+ "where": "Matlock, Derbyshire",
+ "kind": "ride",
+ "region": "Peak District",
+ "collection": "Hill climbs",
+ "difficulty": 4,
+ "blurb": "The street that climbs straight out of the middle of Matlock, past the town hall and the old hydro, and becomes Rutland Street above Smedley Street, where it is at its steepest. The National Hill Climb Championship has been decided here in 2008, 2016 and 2025.",
+ "half": 3,
+ "race": {"event": "National Hill Climb Championship", "year": 2025, "date": "2025-10-26", "start": "10:45", "km": 0.834, "sport": "cycling",
+          "results": [{"who": "Harry MacFarlane", "what": "open champion, course record", "time": "2:14.7"},
+                      {"who": "Rachel Galler", "what": "women's champion", "time": "2:59.8"}]},
+ "via": [[-1.55294, 53.13754], [-1.5542, 53.13926], [-1.55171, 53.14124], [-1.54995, 53.1429], [-1.54779, 53.14388], [-1.54578, 53.14399]],
+ "segments": [["Bank Road, championship course", [-1.55433, 53.139161], [-1.546492, 53.143884], "834 m, steepest at 20% above Smedley Street"]],
+ "sources": ["https://www.cyclingtimetrials.org.uk/courses/4497-ahc-6-ch", "https://www.cyclingtimetrials.org.uk/events/32184", "https://www.matlockcyclingclub.org.uk/ctt-national-hillclimb-2025", "https://www.cyclingweekly.com/racing/im-not-the-most-gifted-rider-but-ive-worked-very-hard-for-this-galler-and-macfarlane-conquer-bank-road-at-british-national-hill-climb-championships", "https://en.wikipedia.org/wiki/British_National_Hill_Climb_Championships"]
+}

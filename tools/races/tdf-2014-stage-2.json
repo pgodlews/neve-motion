@@ -1,0 +1,208 @@
+{
+ "id": "tdf-2014-stage-2",
+ "name": "Tour de France 2014, Stage 2",
+ "where": "York to Sheffield, Yorkshire",
+ "kind": "ride",
+ "region": "Pennines",
+ "collection": "Bike races",
+ "difficulty": 5,
+ "blurb": "A stage made like a spring classic: flat out of York, then one short hard climb after another through Haworth, Hebden Bridge and Huddersfield. Holme Moss is the biggest of them. The last, Jenkin Road in Sheffield, is the steepest, and comes five kilometres from the line.",
+ "half": 3,
+ "race": {
+  "event": "Tour de France",
+  "year": 2014,
+  "date": "2014-07-06",
+  "start": "11:00",
+  "km": 201,
+  "sport": "cycling",
+  "results": [
+   {
+    "who": "Vincenzo Nibali",
+    "what": "stage winner",
+    "time": "5:08:36"
+   }
+  ],
+  "note": "Starts on the A59 at Poppleton, where the racing began, not at York Racecourse, where the riders rolled out. The way through the middle of Huddersfield is the main road; no source names every street there."
+ },
+ "parts": [
+  {
+   "via": [
+    [-1.14, 53.9721],
+    [-1.22171, 53.98717],
+    [-1.299, 54.00271],
+    [-1.40001, 54.00984],
+    [-1.4646, 54.00739],
+    [-1.49904, 53.99905],
+    [-1.5475, 54.00684],
+    [-1.5534, 54.00722]
+   ]
+  },
+  {
+   "via": [
+    [-1.5534, 54.00722],
+    [-1.56, 54.00662],
+    [-1.56901, 54.00691]
+   ],
+   "relation": "Bus 59 Harrogate => Skipton"
+  },
+  {
+   "via": [
+    [-1.56901, 54.00691],
+    [-1.60029, 54.00827],
+    [-1.7441, 53.99391],
+    [-1.8303, 53.98672],
+    [-1.89337, 53.9697],
+    [-1.91919, 53.93778],
+    [-1.93763, 53.91301],
+    [-1.9108, 53.88307],
+    [-1.93228, 53.83529]
+   ]
+  },
+  {
+   "via": [
+    [-1.93228, 53.83529],
+    [-1.93954, 53.83501],
+    [-1.94785, 53.83158],
+    [-1.948, 53.829],
+    [-1.95445, 53.83003],
+    [-1.96288, 53.83158],
+    [-1.97335, 53.83111],
+    [-1.979, 53.8282],
+    [-1.96859, 53.81555],
+    [-1.96, 53.8175],
+    [-1.954, 53.8152],
+    [-1.9506, 53.8099]
+   ],
+   "router": "ways"
+  },
+  {
+   "via": [
+    [-1.9506, 53.80991],
+    [-1.98751, 53.78683],
+    [-2.00885, 53.75588],
+    [-2.01095, 53.74343],
+    [-1.99161, 53.73388],
+    [-1.98391, 53.72854],
+    [-1.99935, 53.70504],
+    [-2.0365, 53.6631],
+    [-2.0022, 53.6642],
+    [-1.9455, 53.6731],
+    [-1.9214, 53.6787],
+    [-1.86264, 53.68315],
+    [-1.8562, 53.6834],
+    [-1.8532, 53.6816],
+    [-1.84664, 53.67584],
+    [-1.82297, 53.66674],
+    [-1.7957, 53.65281],
+    [-1.79411, 53.6319],
+    [-1.78838, 53.60527],
+    [-1.77857, 53.58487],
+    [-1.79252, 53.56825],
+    [-1.83844, 53.54953],
+    [-1.8644, 53.4953]
+   ]
+  },
+  {
+   "via": [
+    [-1.86475, 53.49498],
+    [-1.74801, 53.50187],
+    [-1.7022, 53.5089]
+   ],
+   "relation": "A628(T)"
+  },
+  {
+   "via": [
+    [-1.7017, 53.50863],
+    [-1.69805, 53.50603],
+    [-1.6821, 53.50064],
+    [-1.64428, 53.49301],
+    [-1.63558, 53.46549],
+    [-1.63326, 53.45261],
+    [-1.62407, 53.44651],
+    [-1.60974, 53.43202],
+    [-1.60089, 53.42741],
+    [-1.5755, 53.42489],
+    [-1.53806, 53.42653],
+    [-1.52, 53.43695],
+    [-1.49816, 53.43665],
+    [-1.49044, 53.41375],
+    [-1.47226, 53.40897],
+    [-1.47, 53.40108],
+    [-1.46135, 53.39435],
+    [-1.45698, 53.39302],
+    [-1.43466, 53.40133],
+    [-1.42488, 53.4105],
+    [-1.4272, 53.41613],
+    [-1.42435, 53.41943],
+    [-1.4147, 53.41955],
+    [-1.40572, 53.41443],
+    [-1.40949, 53.40878],
+    [-1.42143, 53.40192]
+   ]
+  }
+ ],
+ "segments": [
+  [
+   "Côte de Blubberhouses",
+   [-1.759143, 53.996166],
+   [-1.785251, 53.995995],
+   "1.8 km at 6.1%, category 4"
+  ],
+  [
+   "Côte d'Oxenhope Moor",
+   [-1.954507, 53.809533],
+   [-1.983762, 53.792397],
+   "3.1 km at 6.4%, category 3"
+  ],
+  [
+   "Côte de Ripponden",
+   [-1.936831, 53.672428],
+   [-1.922714, 53.678378],
+   "1.3 km at 8.6%, category 3"
+  ],
+  [
+   "Côte de Greetland",
+   [-1.857522, 53.683478],
+   [-1.844324, 53.674616],
+   "1.6 km at 6.7%, category 3"
+  ],
+  [
+   "Côte de Holme Moss",
+   [-1.820722, 53.556089],
+   [-1.856402, 53.529554],
+   "4.7 km at 7%, category 2"
+  ],
+  [
+   "Côte de Midhopestones",
+   [-1.643818, 53.492305],
+   [-1.641037, 53.473582],
+   "2.5 km at 6.1%, category 3"
+  ],
+  [
+   "Côte de Bradfield",
+   [-1.595754, 53.428783],
+   [-1.582623, 53.42677],
+   "1 km at 7.4%, category 4"
+  ],
+  [
+   "Côte d'Oughtibridge",
+   [-1.531283, 53.436428],
+   [-1.511136, 53.438392],
+   "1.5 km at 9.1%, category 3: Jawbone Hill"
+  ],
+  [
+   "Côte de Jenkin Road",
+   [-1.421569, 53.412305],
+   [-1.427811, 53.416443],
+   "0.8 km at 10.8%, category 4, with 5 km to go"
+  ]
+ ],
+ "sources": [
+  "https://www.hedgehogcycling.co.uk/tour-de-france-2014-stage-two-route.html",
+  "https://hedgehogcycling.co.uk/sheffield-tour-de-france.html",
+  "https://www.cyclingweekly.com/racing/tour-de-france/tour-de-france-2014-stage-two-schedule-113586",
+  "https://www.cyclingstage.com/images/tour-de-france/2014/stage-2-times.htm",
+  "https://bikeraceinfo.com/tdf/2014-tdf-daily/tdf-stage-02.html",
+  "https://en.wikipedia.org/wiki/2014_Tour_de_France,_Stage_1_to_Stage_11"
+ ]
+}

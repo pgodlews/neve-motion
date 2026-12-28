@@ -1,0 +1,17 @@
+{
+ "id": "the-rake",
+ "name": "The Rake",
+ "where": "Ramsbottom to Holcombe, Greater Manchester",
+ "kind": "ride",
+ "region": "Pennines",
+ "collection": "Hill climbs",
+ "difficulty": 4,
+ "blurb": "Out of the middle of Ramsbottom by Carr Street and Tanners Street, then up Rawson's Rake, the steepest part, to Holcombe village. First ridden as a club challenge in 1929, and host of the National Hill Climb Championship in 1999, 2005 and 2012.",
+ "half": 2.6,
+ "race": {"event": "National Hill Climb Championship", "year": 2012, "date": "2012-10-28", "km": 0.866, "sport": "cycling",
+          "results": [{"who": "Jack Pullar", "what": "men's champion", "time": "2:21.3"},
+                      {"who": "Lynn Hamel", "what": "women's champion", "time": "3:08.9"}]},
+ "via": [[-2.31344, 53.64758], [-2.3177, 53.64854], [-2.3209, 53.64939], [-2.32314, 53.64893], [-2.32615, 53.64709], [-2.32883, 53.64678], [-2.33070, 53.64614]],
+ "segments": [["The Rake", [-2.319657, 53.649117], [-2.329591, 53.646469], "about 870 m at 11%, up to 22% on Rawson's Rake"]],
+ "sources": ["https://www.cyclingtimetrials.org.uk/events/27022-the-rake-hill-climb", "https://www.lancsroadclub.org.uk/events-1/lrc-hill-climb", "https://www.merlincycles.com/blog/race-guide-to-the-ramsbottom-rake-hill-climb/", "https://www.cyclingweekly.com/news/racing/pullar-wins-national-hill-climb-champs-37506", "https://cyclinguphill.com/national-hill-climb/2012-national-hill-climb/", "https://en.wikipedia.org/wiki/British_National_Hill_Climb_Championships"]
+}

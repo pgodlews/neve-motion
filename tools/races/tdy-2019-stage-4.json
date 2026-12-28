@@ -1,0 +1,162 @@
+{
+ "id": "tdy-2019-stage-4",
+ "name": "Tour de Yorkshire 2019, Stage 4",
+ "where": "Halifax to Leeds, Yorkshire",
+ "kind": "ride",
+ "region": "Yorkshire Dales",
+ "collection": "Bike races",
+ "difficulty": 5,
+ "blurb": "The Yorkshire Classic, the last day of the 2019 race. Up the cobbles of Haworth, over Goose Eye and Barden Moor, then the brutal Park Rash out of Kettlewell. Greenhow Hill and the Chevin above Otley come late, before the run into the middle of Leeds.",
+ "half": 3,
+ "race": {
+  "event": "Tour de Yorkshire",
+  "year": 2019,
+  "date": "2019-05-05",
+  "start": "12:35",
+  "km": 175,
+  "sport": "cycling",
+  "results": [
+   {
+    "who": "Greg Van Avermaet",
+    "what": "stage winner",
+    "time": "4:40:03"
+   },
+   {
+    "who": "Chris Lawless",
+    "what": "overall winner of the race"
+   }
+  ],
+  "note": "Starts on Ovenden Road at the edge of Halifax. The opening loop through the town from the Piece Hall is left out, on the reading that it is the difference between the 175 km the organisers gave and the 182 km given elsewhere."
+ },
+ "parts": [
+  {
+   "via": [
+    [-1.87259, 53.73386],
+    [-1.87638, 53.74958],
+    [-1.87878, 53.77012],
+    [-1.88095, 53.78468],
+    [-1.90961, 53.8004],
+    [-1.93656, 53.8148]
+   ]
+  },
+  {
+   "via": [
+    [-1.93656, 53.8148],
+    [-1.94375, 53.82868],
+    [-1.948, 53.829],
+    [-1.95445, 53.83003],
+    [-1.95611, 53.83271],
+    [-1.95022, 53.83443],
+    [-1.95035, 53.83753]
+   ],
+   "router": "ways"
+  },
+  {
+   "via": [
+    [-1.95035, 53.83753],
+    [-1.9504, 53.85903],
+    [-1.97606, 53.87484],
+    [-2.00355, 53.92608],
+    [-2.0165, 53.96209],
+    [-2.01291, 53.96354],
+    [-1.9734, 53.98593],
+    [-1.94416, 53.99593],
+    [-1.924, 54.01306],
+    [-1.95326, 54.04589],
+    [-2.01098, 54.06603],
+    [-2.04006, 54.1065],
+    [-2.04635, 54.14698],
+    [-2.03597, 54.16219],
+    [-2.01169, 54.18664],
+    [-1.91673, 54.24168],
+    [-1.9042, 54.2574],
+    [-1.8464, 54.2728],
+    [-1.80559, 54.28547],
+    [-1.77946, 54.26991],
+    [-1.69748, 54.25113],
+    [-1.65511, 54.21542],
+    [-1.64888, 54.18166],
+    [-1.6445, 54.16438],
+    [-1.6521, 54.1551],
+    [-1.74485, 54.08071],
+    [-1.75954, 54.08625],
+    [-1.78502, 54.08046],
+    [-1.82434, 54.0664],
+    [-1.79227, 54.04438],
+    [-1.77697, 54.03154],
+    [-1.74688, 54.01331],
+    [-1.7418, 53.97362],
+    [-1.73727, 53.95895],
+    [-1.70409, 53.93837],
+    [-1.69621, 53.91721],
+    [-1.69435, 53.90766],
+    [-1.69033, 53.90281],
+    [-1.67749, 53.89574],
+    [-1.64521, 53.87668],
+    [-1.62014, 53.86729],
+    [-1.62237, 53.85331],
+    [-1.61995, 53.84987],
+    [-1.60563, 53.82518],
+    [-1.60657, 53.82258],
+    [-1.6072, 53.81247]
+   ]
+  },
+  {
+   "via": [
+    [-1.6072, 53.81247],
+    [-1.60972, 53.80497],
+    [-1.60494, 53.80226],
+    [-1.59346, 53.79965],
+    [-1.582, 53.8012],
+    [-1.56879, 53.80435],
+    [-1.56232, 53.80044],
+    [-1.5576, 53.80006],
+    [-1.55068, 53.79961],
+    [-1.5491, 53.7996]
+   ],
+   "router": "ways"
+  }
+ ],
+ "segments": [
+  [
+   "Côte de Goose Eye",
+   [-1.957696, 53.861667],
+   [-1.975169, 53.874235],
+   "The first classified climb, with a ramp of 20%"
+  ],
+  [
+   "Côte de Barden Moor",
+   [-1.972944, 53.985916],
+   [-1.956671, 53.991045],
+   "Over the moor from Embsay, topping out at about 311 m"
+  ],
+  [
+   "Côte de Park Rash",
+   [-2.046351, 54.146976],
+   [-2.022082, 54.177507],
+   "4.2 km at 7.2% from Kettlewell to the top at 503 m"
+  ],
+  [
+   "Côte de Greenhow Hill",
+   [-1.760164, 54.086098],
+   [-1.81676, 54.073985],
+   "4.2 km at 6.9% out of Pateley Bridge"
+  ],
+  [
+   "Côte de Otley Chevin",
+   [-1.689635, 53.90177],
+   [-1.66756, 53.891396],
+   "The last climb, with about 21 km to go"
+  ]
+ ],
+ "sources": [
+  "https://hedgehogcycling.co.uk/2019-tour-de-yorkshire-stage-4.html",
+  "https://news.leeds.gov.uk/news/full-race-timings-confirmed-with-one-month-to-go-to-the-tour-de-yorkshire",
+  "https://www.cyclingnews.com/news/tour-de-yorkshire-unveils-2019-route",
+  "https://en.wikipedia.org/wiki/2019_Tour_de_Yorkshire",
+  "https://cyclingweekly.com/news/racing/greg-van-avermaet-takes-stage-five-chris-lawless-wins-tour-de-yorkshire-422411",
+  "https://cyclingweekly.com/news/latest-news/climbs-tour-de-yorkshire-153750",
+  "https://climbfinder.com/en/climbs/park-rash-kettlewell",
+  "https://climbfinder.com/en/climbs/greenhow-hill-pateley-bridge"
+ ]
+}

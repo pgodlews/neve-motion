@@ -1,0 +1,117 @@
+{
+ "id": "tdf-2014-stage-1",
+ "name": "Tour de France 2014, Stage 1",
+ "where": "Leeds to Harrogate, Yorkshire",
+ "kind": "ride",
+ "region": "Yorkshire Dales",
+ "collection": "Bike races",
+ "difficulty": 4,
+ "blurb": "The Grand Départ in Yorkshire. Up Wharfedale from Harewood House to Skipton and Kettlewell, over Kidstones Pass into Wensleydale, then the two big climbs, Buttertubs and Grinton Moor. The last 60 kilometres run fast and rolling through Masham and Ripon to a sprint in Harrogate.",
+ "half": 3,
+ "race": {
+  "event": "Tour de France",
+  "year": 2014,
+  "date": "2014-07-05",
+  "start": "11:10",
+  "km": 190.5,
+  "sport": "cycling",
+  "results": [
+   {
+    "who": "Marcel Kittel",
+    "what": "stage winner",
+    "time": "4:44:07"
+   }
+  ],
+  "note": "Starts at Harewood House, where the racing began. The rolling start through Leeds, which is not in the official distance, is left out; 11:10 is when the riders left the city."
+ },
+ "parts": [
+  {
+   "via": [
+    [-1.5276, 53.90631],
+    [-1.5902, 53.89779],
+    [-1.6935, 53.90573],
+    [-1.69717, 53.90458],
+    [-1.70379, 53.90327],
+    [-1.75496, 53.91813],
+    [-1.88202, 53.94389],
+    [-1.89417, 53.9469],
+    [-1.92416, 53.96202],
+    [-1.99, 53.96602],
+    [-2.0165, 53.96209],
+    [-2.01758, 53.9635],
+    [-2.04749, 54.0083],
+    [-2.03587, 54.03671],
+    [-2.04007, 54.10645],
+    [-2.04934, 54.14663],
+    [-2.09044, 54.19038],
+    [-2.09062, 54.20813],
+    [-2.00245, 54.26987],
+    [-1.97505, 54.27864],
+    [-1.9655, 54.2885],
+    [-1.9967, 54.2916],
+    [-2.10316, 54.30749],
+    [-2.1733, 54.3023],
+    [-2.1922, 54.30562],
+    [-2.19447, 54.31416],
+    [-2.20758, 54.33084],
+    [-2.20486, 54.35513],
+    [-2.1663, 54.37737],
+    [-2.07708, 54.37921],
+    [-1.99004, 54.38079],
+    [-1.94235, 54.38902],
+    [-1.9272, 54.3675],
+    [-1.90301, 54.35801],
+    [-1.87591, 54.33938],
+    [-1.83976, 54.31469],
+    [-1.82184, 54.30013],
+    [-1.80559, 54.28547],
+    [-1.77946, 54.26991],
+    [-1.69748, 54.25113],
+    [-1.65682, 54.2242],
+    [-1.58947, 54.20475],
+    [-1.56269, 54.18826],
+    [-1.51212, 54.13229],
+    [-1.52991, 54.0809],
+    [-1.56505, 54.03941],
+    [-1.56438, 54.02101],
+    [-1.54735, 54.00025],
+    [-1.54433, 53.99502]
+   ]
+  },
+  {
+   "via": [
+    [-1.54411, 53.99478],
+    [-1.54262, 53.993],
+    [-1.5417, 53.9911]
+   ],
+   "relation": "A2 Bradford => LBA => Harrogate"
+  }
+ ],
+ "segments": [
+  [
+   "Côte de Cray",
+   [-2.093674, 54.20613],
+   [-2.087413, 54.217274],
+   "1.6 km at 7.1%, category 4: Kidstones Pass"
+  ],
+  [
+   "Côte de Buttertubs",
+   [-2.190671, 54.311386],
+   [-2.203968, 54.345087],
+   "4.4 km at 6.8%, category 3"
+  ],
+  [
+   "Côte de Grinton Moor",
+   [-1.929414, 54.379871],
+   [-1.910528, 54.361659],
+   "3 km at 6.6%, category 3"
+  ]
+ ],
+ "sources": [
+  "https://www.hedgehogcycling.co.uk/tour-de-france-2014-stage-one-route.html",
+  "https://www.cyclingweekly.com/racing/tour-de-france/tour-de-france-2014-stage-one-schedule-113589",
+  "https://www.cyclingstage.com/images/tour-de-france/2014/stage-1-times.htm",
+  "https://bikeraceinfo.com/tdf/2014-tdf-daily/tdf-stage-01.html",
+  "https://en.wikipedia.org/wiki/2014_Tour_de_France,_Stage_1_to_Stage_11"
+ ]
+}

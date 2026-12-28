@@ -1,0 +1,151 @@
+{
+ "id": "three-peaks-race",
+ "name": "Three Peaks Race",
+ "where": "Horton-in-Ribblesdale, over Pen-y-ghent, Whernside and Ingleborough",
+ "kind": "hike",
+ "region": "Yorkshire Dales",
+ "collection": "Fell and trail races",
+ "difficulty": 5,
+ "half": 0.6,
+ "blurb": "The race over Yorkshire's three great hills, run every April since 1954. From Horton it climbs Pen-y-ghent, crosses rough moor and limestone to the viaduct at Ribblehead, takes Whernside by its steep east flank, and then goes up Ingleborough before the long run home by Sulber Nick.",
+ "race": {
+  "event": "Three Peaks Race",
+  "year": 2026,
+  "date": "2026-04-25",
+  "start": "10:30",
+  "km": 37.4,
+  "sport": "running",
+  "ascent": 1609,
+  "results": [
+   {
+    "who": "Tom Evans",
+    "what": "men's winner, 2026",
+    "time": "3:02:17"
+   },
+   {
+    "who": "Helen Leigh",
+    "what": "women's winner, 2026",
+    "time": "3:49:13"
+   },
+   {
+    "who": "Andy Peace",
+    "what": "men's record, 1996, on the course before the 2023 change",
+    "time": "2:46:03"
+   },
+   {
+    "who": "Victoria Wilkinson",
+    "what": "women's record, 2017, on the course before the 2023 change",
+    "time": "3:09:19"
+   }
+  ],
+  "note": "The race's own line, with the detour by Old Ing and God's Bridge that came with the 2023 course. The summit loop on Pen-y-ghent, open on race day only, is drawn as the way up and back. The climb of Whernside from Winterscales follows the nearest mapped path and meets the ridge 370 m south of the top; the race goes up more directly. The last few hundred metres go by the station and the road, not through the private gardens the race is let into."
+ },
+ "parts": [
+  {
+   "via": [
+    [-2.2976, 54.14975],
+    [-2.29408, 54.14728]
+   ],
+   "router": "road"
+  },
+  {
+   "via": [
+    [-2.29405, 54.14737],
+    [-2.27272, 54.16404],
+    [-2.24875, 54.15601]
+   ]
+  },
+  {
+   "via": [
+    [-2.24875, 54.15601],
+    [-2.26568, 54.16213],
+    [-2.27056, 54.16637],
+    [-2.29217, 54.18072],
+    [-2.31067, 54.19362],
+    [-2.3185, 54.1952],
+    [-2.34285, 54.1981]
+   ]
+  },
+  {
+   "via": [
+    [-2.34285, 54.1981],
+    [-2.36304, 54.2071]
+   ],
+   "router": "road"
+  },
+  {
+   "via": [
+    [-2.3632, 54.20704],
+    [-2.381008, 54.216132],
+    [-2.38336, 54.21507],
+    [-2.40344, 54.22573],
+    [-2.40201, 54.22893],
+    [-2.40873, 54.21727],
+    [-2.39703, 54.19329]
+   ]
+  },
+  {
+   "via": [
+    [-2.39703, 54.19329],
+    [-2.39495, 54.19415]
+   ],
+   "router": "road"
+  },
+  {
+   "via": [
+    [-2.39495, 54.19415],
+    [-2.39307, 54.18924],
+    [-2.39787, 54.16629],
+    [-2.34198, 54.1567],
+    [-2.32552, 54.15411],
+    [-2.30038, 54.14909]
+   ]
+  },
+  {
+   "via": [
+    [-2.30036, 54.14909],
+    [-2.2976, 54.14975]
+   ],
+   "router": "road"
+  }
+ ],
+ "segments": [
+  [
+   "Pen-y-ghent, from Horton",
+   [-2.29405, 54.14737],
+   [-2.24875, 54.15601],
+   "5.1 km from the village by Horton Scar Lane and the Pennine Way, to 694 m"
+  ],
+  [
+   "Pen-y-ghent to Ribblehead",
+   [-2.26568, 54.16213],
+   [-2.36304, 54.2071],
+   "Whitber Hill, Old Ing, God's Bridge and the road. The cut-off at Ribblehead is 2 h 20 min after the start"
+  ],
+  [
+   "Whernside, from Winterscales",
+   [-2.38336, 54.21507],
+   [-2.40201, 54.22893],
+   "2.2 km up the east flank to 736 m, the highest of the three"
+  ],
+  [
+   "Ingleborough, from the Old Hill Inn",
+   [-2.39495, 54.19415],
+   [-2.39787, 54.16629],
+   "3.9 km over the limestone at Southerscales, then the steep steps to 723 m"
+  ],
+  [
+   "Ingleborough to Horton",
+   [-2.39787, 54.16629],
+   [-2.30038, 54.14909],
+   "7 km downhill by Sulber Nick to the finish"
+  ]
+ ],
+ "sources": [
+  "https://duncan-morrison-8l45.squarespace.com/course",
+  "https://duncan-morrison-8l45.squarespace.com/race-operation",
+  "https://duncan-morrison-8l45.squarespace.com/rules",
+  "https://duncan-morrison-8l45.squarespace.com/history",
+  "https://en.wikipedia.org/wiki/Three_Peaks_Race"
+ ]
+}

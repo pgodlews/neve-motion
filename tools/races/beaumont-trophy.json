@@ -1,0 +1,102 @@
+{
+ "id": "beaumont-trophy",
+ "name": "Beaumont Trophy",
+ "where": "Stamfordham and the Ryals, Northumberland",
+ "kind": "ride",
+ "region": "Northumberland",
+ "collection": "Annual bike races",
+ "difficulty": 4,
+ "blurb": "Four anticlockwise laps of open farmland north of Hadrian's Wall, out by Heugh towards Capheaton and Colwell and back over the Ryals, the stepped climb that usually breaks the race up. A shorter lap without the climb leads to the finish by the green in Stamfordham.",
+ "half": 2.4,
+ "race": {
+  "event": "Beaumont Trophy",
+  "year": 2025,
+  "date": "2025-08-17",
+  "start": "13:30",
+  "km": 182.3,
+  "sport": "cycling",
+  "laps": 5,
+  "results": [
+   {
+    "who": "Dylan Hicks",
+    "what": "winner, open race",
+    "time": "4:11:44"
+   }
+  ],
+  "note": "Four long laps and one short. The roads are read off the course map in the organiser's 2026 programme, whose circuits have the same lengths as those of 2025. The 2026 race itself was cut to the four long laps after a crash."
+ },
+ "parts": [
+  {
+   "via": [
+    [-1.88, 55.0432],
+    [-1.87317, 55.05603],
+    [-1.8747, 55.0759],
+    [-1.8801, 55.085],
+    [-1.8846, 55.1049],
+    [-1.9034, 55.0997],
+    [-1.9241, 55.0967],
+    [-1.9458, 55.0935],
+    [-1.9481, 55.1065],
+    [-1.9654, 55.1053],
+    [-1.9923, 55.1009],
+    [-2.0089, 55.1061],
+    [-2.0233, 55.1014],
+    [-2.0453, 55.0993],
+    [-2.0739, 55.0798],
+    [-2.0735, 55.0694],
+    [-2.0768, 55.0652],
+    [-2.0254, 55.064],
+    [-2.0093, 55.0622],
+    [-1.9585, 55.0622],
+    [-1.9546, 55.0594],
+    [-1.9552, 55.0439],
+    [-1.9515, 55.0416],
+    [-1.9494, 55.0471],
+    [-1.9184, 55.0497],
+    [-1.9056, 55.051],
+    [-1.88, 55.0432]
+   ],
+   "times": 4,
+   "router": "ways"
+  },
+  {
+   "via": [
+    [-1.88, 55.0432],
+    [-1.87317, 55.05603],
+    [-1.8747, 55.0759],
+    [-1.8801, 55.085],
+    [-1.8788, 55.0912],
+    [-1.8915, 55.0919],
+    [-1.91, 55.0845],
+    [-1.9274, 55.0805],
+    [-1.9467, 55.0783],
+    [-1.9448, 55.0678],
+    [-1.9611, 55.0654],
+    [-1.9594, 55.0623],
+    [-1.9546, 55.0594],
+    [-1.9552, 55.0439],
+    [-1.9515, 55.0416],
+    [-1.9494, 55.0471],
+    [-1.9184, 55.0497],
+    [-1.9056, 55.051],
+    [-1.88, 55.0432]
+   ],
+   "router": "ways"
+  }
+ ],
+ "segments": [
+  [
+   "The Ryals",
+   [-2.021, 55.0643],
+   [-1.979, 55.063],
+   "2.7 km at 4.1%, in steps, with a 13% ramp near the top"
+  ]
+ ],
+ "sources": [
+  "https://thebritishcontinental.co.uk/2025/08/16/2025-curlew-cup-and-beaumont-trophy-preview-and-startlists/",
+  "https://www.stats.thebritishcontinental.co.uk/races/beaumont-trophy-2/results-pdf",
+  "https://cyclonecycling.com/pix/uploaded/library/2026-beaumont-programme-v2.pdf",
+  "https://thebritishcontinental.co.uk/2026/08/07/2026-curlew-cup-and-beaumont-trophy-preview-and-startlists/",
+  "https://www.cyclingweekly.com/racing/tim-shoreman-outsprints-ollie-wood-to-win-the-beaumont-trophy"
+ ]
+}

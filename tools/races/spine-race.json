@@ -1,0 +1,332 @@
+{
+ "id": "spine-race",
+ "name": "Spine Race, the English part",
+ "where": "Edale, Derbyshire to the Scottish border above Chew Green, Northumberland",
+ "kind": "hike",
+ "region": "Pennines",
+ "collection": "Fell and trail races",
+ "difficulty": 5,
+ "half": 0.6,
+ "blurb": "The Pennine Way in January, in one go, with most of it in the dark. The full race runs from Edale to Kirk Yetholm; this is all of it that lies in England, over Kinder, Pen-y-ghent, Great Shunner Fell and Cross Fell, along Hadrian's Wall and up to the Border ridge.",
+ "race": {
+  "event": "Spine Race (winter)",
+  "year": 2026,
+  "date": "2026-01-11",
+  "start": "08:00",
+  "sport": "running",
+  "results": [
+   {
+    "who": "Sébastien Raichon",
+    "what": "men's winner, 2026, full race",
+    "time": "95:43:52"
+   },
+   {
+    "who": "Anna Troup",
+    "what": "women's winner, 2026, full race",
+    "time": "106:19:12"
+   },
+   {
+    "who": "Jack Scott",
+    "what": "men's record, 2024, full race",
+    "time": "72:55:05"
+   }
+  ],
+  "note": "The full race is about 268 miles (431 km) with some 13,300 m of climbing, and the times are for all of it. This route stops where the Pennine Way comes up to the Scottish border near Brownhart Law: the last stretch, along the Border ridge and down to Kirk Yetholm, is left off. The line is the Pennine Way as mapped. The race leaves it slightly in places, chiefly to reach the Hebden checkpoint, and those detours are not drawn."
+ },
+ "parts": [
+  {
+   "via": [
+    [-1.81686, 53.37048],
+    [-1.84652, 53.36446],
+    [-1.87695, 53.39727]
+   ],
+   "relation": "Pennine Way (Edale to Crowden)"
+  },
+  {
+   "via": [
+    [-1.87695, 53.39727],
+    [-1.85891, 53.46129],
+    [-1.89821, 53.48829]
+   ],
+   "relation": "Pennine Way (Edale to Crowden)"
+  },
+  {
+   "via": [
+    [-1.89821, 53.48829],
+    [-1.8835, 53.53877]
+   ],
+   "relation": "Pennine Way (Crowden to Standedge)"
+  },
+  {
+   "via": [
+    [-1.8835, 53.53877],
+    [-1.99474, 53.59775]
+   ],
+   "relation": "Pennine Way (Crowden to Standedge)"
+  },
+  {
+   "via": [
+    [-1.99474, 53.59775],
+    [-2.065, 53.68211]
+   ],
+   "relation": "Pennine Way (Standedge to Warland Reservoir)"
+  },
+  {
+   "via": [
+    [-2.065, 53.68211],
+    [-2.04217, 53.71419],
+    [-2.04472, 53.73418]
+   ],
+   "relation": "Pennine Way (Warland Reservoir to Calder Valley)"
+  },
+  {
+   "via": [
+    [-2.04472, 53.73418],
+    [-2.03108, 53.81]
+   ],
+   "relation": "Pennine Way (Calder Valley to Ickornshaw)"
+  },
+  {
+   "via": [
+    [-2.03108, 53.81],
+    [-2.05363, 53.88239]
+   ],
+   "relation": "Pennine Way (Calder Valley to Ickornshaw)"
+  },
+  {
+   "via": [
+    [-2.05363, 53.88239],
+    [-2.06217, 53.90952],
+    [-2.10572, 53.98309]
+   ],
+   "relation": "Pennine Way (Ickornshaw to Malham)"
+  },
+  {
+   "via": [
+    [-2.10572, 53.98309],
+    [-2.15295, 54.06065]
+   ],
+   "relation": "Pennine Way (Ickornshaw to Malham)"
+  },
+  {
+   "via": [
+    [-2.15295, 54.06065],
+    [-2.21076, 54.14442]
+   ],
+   "relation": "Pennine Way (Malham to Horton in Ribblesdale)"
+  },
+  {
+   "via": [
+    [-2.21076, 54.14442],
+    [-2.24875, 54.15601],
+    [-2.29587, 54.14968]
+   ],
+   "relation": "Pennine Way (Malham to Horton in Ribblesdale)"
+  },
+  {
+   "via": [
+    [-2.29587, 54.14968],
+    [-2.28862, 54.23026]
+   ],
+   "relation": "Pennine Way (Horton in Ribblesdale to Hawes)"
+  },
+  {
+   "via": [
+    [-2.28862, 54.23026],
+    [-2.19759, 54.30392]
+   ],
+   "relation": "Pennine Way (Horton in Ribblesdale to Hawes)"
+  },
+  {
+   "via": [
+    [-2.19759, 54.30392],
+    [-2.23451, 54.37087],
+    [-2.16791, 54.37925]
+   ],
+   "relation": "Pennine Way (Hawes to Tan Hill)"
+  },
+  {
+   "via": [
+    [-2.16791, 54.37925],
+    [-2.16643, 54.40586],
+    [-2.16027, 54.45541]
+   ],
+   "relation": "Pennine Way (Hawes to Tan Hill)"
+  },
+  {
+   "via": [
+    [-2.16027, 54.45541],
+    [-2.08366, 54.52997]
+   ],
+   "relation": "Pennine Way (Tan Hill to Middleton in Teesdale)"
+  },
+  {
+   "via": [
+    [-2.08366, 54.52997],
+    [-2.08504, 54.62142]
+   ],
+   "relation": "Pennine Way (Tan Hill to Middleton in Teesdale)"
+  },
+  {
+   "via": [
+    [-2.08504, 54.62142],
+    [-2.187, 54.6503],
+    [-2.2885, 54.6535]
+   ],
+   "relation": "Pennine Way (Middleton in Teesdale to Kirk Yetholm)"
+  },
+  {
+   "via": [
+    [-2.2885, 54.6535],
+    [-2.395, 54.632],
+    [-2.48109, 54.61945]
+   ],
+   "relation": "Pennine Way (Middleton in Teesdale to Kirk Yetholm)"
+  },
+  {
+   "via": [
+    [-2.48109, 54.61945],
+    [-2.45157, 54.68415],
+    [-2.48665, 54.70303]
+   ],
+   "relation": "Pennine Way (Middleton in Teesdale to Kirk Yetholm)"
+  },
+  {
+   "via": [
+    [-2.48665, 54.70303],
+    [-2.39836, 54.76881]
+   ],
+   "relation": "Pennine Way (Middleton in Teesdale to Kirk Yetholm)"
+  },
+  {
+   "via": [
+    [-2.39836, 54.76881],
+    [-2.44097, 54.81249],
+    [-2.50445, 54.86515]
+   ],
+   "relation": "Pennine Way (Middleton in Teesdale to Kirk Yetholm)"
+  },
+  {
+   "via": [
+    [-2.50445, 54.86515],
+    [-2.53113, 54.98097]
+   ],
+   "relation": "Pennine Way (Middleton in Teesdale to Kirk Yetholm)"
+  },
+  {
+   "via": [
+    [-2.53113, 54.98097],
+    [-2.4, 55.003]
+   ],
+   "relation": "Pennine Way (Middleton in Teesdale to Kirk Yetholm)"
+  },
+  {
+   "via": [
+    [-2.4, 55.003],
+    [-2.3123, 55.07063]
+   ],
+   "relation": "Pennine Way (Middleton in Teesdale to Kirk Yetholm)"
+  },
+  {
+   "via": [
+    [-2.3123, 55.07063],
+    [-2.25493, 55.14437]
+   ],
+   "relation": "Pennine Way (Middleton in Teesdale to Kirk Yetholm)"
+  },
+  {
+   "via": [
+    [-2.25493, 55.14437],
+    [-2.29073, 55.22976]
+   ],
+   "relation": "Pennine Way (Middleton in Teesdale to Kirk Yetholm)"
+  },
+  {
+   "via": [
+    [-2.29073, 55.22976],
+    [-2.37282, 55.31736]
+   ],
+   "relation": "Pennine Way (Middleton in Teesdale to Kirk Yetholm)"
+  },
+  {
+   "via": [
+    [-2.37282, 55.31736],
+    [-2.33194, 55.38014]
+   ],
+   "relation": "Pennine Way (Middleton in Teesdale to Kirk Yetholm)"
+  }
+ ],
+ "segments": [
+  [
+   "Edale to Hebden Bridge",
+   [-1.81686, 53.37048],
+   [-2.04472, 53.73418],
+   "To the crossing of the Calder valley; the first big checkpoint is near Hebden Bridge"
+  ],
+  [
+   "Hebden Bridge to Hawes",
+   [-2.04472, 53.73418],
+   [-2.19759, 54.30392],
+   "100 km over the Yorkshire Dales, with Fountains Fell and Pen-y-ghent on the way"
+  ],
+  [
+   "Hawes to Middleton-in-Teesdale",
+   [-2.19759, 54.30392],
+   [-2.08504, 54.62143],
+   "Over Great Shunner Fell and past the Tan Hill Inn"
+  ],
+  [
+   "Middleton-in-Teesdale to Alston",
+   [-2.08504, 54.62143],
+   [-2.44546, 54.81253],
+   "By High Force, High Cup Nick and Cross Fell, the highest ground on the Pennine Way"
+  ],
+  [
+   "Alston to Bellingham",
+   [-2.44546, 54.81253],
+   [-2.25443, 55.1442],
+   "Down the South Tyne, along Hadrian's Wall, then north through the forest"
+  ],
+  [
+   "Bellingham to the border",
+   [-2.25443, 55.1442],
+   [-2.33193, 55.38004],
+   "By Byrness and the edge of the Cheviots"
+  ],
+  [
+   "Kinder Scout, from Edale",
+   [-1.81686, 53.37048],
+   [-1.87661, 53.39692],
+   "The first climb, by Jacob's Ladder"
+  ],
+  [
+   "Pen-y-ghent, over Fountains Fell",
+   [-2.15295, 54.06065],
+   [-2.24878, 54.15601],
+   "Two tops in 18 km from Malham"
+  ],
+  [
+   "Great Shunner Fell, from Hawes",
+   [-2.19759, 54.30392],
+   [-2.23447, 54.37085],
+   "10 km of steady climbing to 716 m"
+  ],
+  [
+   "Cross Fell, from Dufton",
+   [-2.48043, 54.61956],
+   [-2.48665, 54.70303],
+   "13 km over Great Dun Fell to 893 m"
+  ],
+  [
+   "Hadrian's Wall",
+   [-2.53513, 54.9867],
+   [-2.40044, 55.00229],
+   "By Walltown to Winshields, the highest point of the Wall"
+  ]
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Spine_Race",
+  "https://www.irunfar.com/2026-winter-spine-race-results",
+  "https://www.irunfar.com/2024-winter-spine-race-results"
+ ]
+}

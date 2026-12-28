@@ -1,0 +1,9 @@
+# only what the Dockerfile copies
+*
+!LICENSE
+!server/package.json
+!server/package-lock.json
+!server/server.mjs
+!web
+**/.DS_Store
+**/node_modules

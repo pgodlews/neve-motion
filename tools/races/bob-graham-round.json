@@ -1,0 +1,200 @@
+{
+ "id": "bob-graham-round",
+ "name": "Bob Graham Round",
+ "where": "Keswick, over 42 Lakeland tops and back, Cumbria",
+ "kind": "hike",
+ "region": "Lake District",
+ "collection": "Fell and trail races",
+ "difficulty": 5,
+ "half": 0.6,
+ "blurb": "Forty-two summits from the door of the Moot Hall in Keswick and back to it, inside 24 hours if you want to count yourself a member. Bob Graham, who kept a guest house in the town, did it in June 1932. It is not a race: people set off when they like, with friends to carry the food.",
+ "race": {
+  "event": "Bob Graham Round",
+  "km": 106,
+  "sport": "running",
+  "ascent": 8200,
+  "results": [
+   {
+    "who": "Bob Graham",
+    "what": "first completion, 1932",
+    "time": "23:39"
+   },
+   {
+    "who": "Jack Kuenzle",
+    "what": "men's record, 2022",
+    "time": "12:23:48"
+   },
+   {
+    "who": "Katharina Hartmuth",
+    "what": "women's record, 2026",
+    "time": "14:11:58"
+   }
+  ],
+  "note": "Clockwise, in the usual five legs. The round has no fixed line between the tops: this one keeps to mapped paths, and a runner would cut corners that it does not. The stretches most open to choice are Skiddaw to Great Calva, Great Calva to Blencathra, the way round Scafell Crag (here Lord's Rake and the West Wall Traverse) and the foot of Yewbarrow, where some 190 m has no open mapped path. Mapped paths stop about 120 m short of the top of Great End and 180 m short of Ill Crag."
+ },
+ "parts": [
+  {
+   "via": [
+    [-3.13714, 54.60069],
+    [-3.1301, 54.6052],
+    [-3.1242, 54.6148],
+    [-3.1119, 54.62],
+    [-3.125, 54.6365],
+    [-3.14777, 54.65139],
+    [-3.10111, 54.67073]
+   ]
+  },
+  {
+   "via": [
+    [-3.10111, 54.67073],
+    [-3.04972, 54.63998],
+    [-3.0478, 54.6335],
+    [-3.05213, 54.61885],
+    [-3.04957, 54.61759]
+   ]
+  },
+  {
+   "via": [
+    [-3.04924, 54.61763],
+    [-3.0381, 54.6121],
+    [-3.0341, 54.6026],
+    [-3.03236, 54.59365],
+    [-3.01939, 54.57572],
+    [-3.02896, 54.56692],
+    [-3.01745, 54.56111],
+    [-3.01746, 54.54771],
+    [-3.02505, 54.54092],
+    [-3.02534, 54.53087],
+    [-3.01754, 54.52697]
+   ]
+  },
+  {
+   "via": [
+    [-3.01754, 54.52697],
+    [-3.01543, 54.51898],
+    [-3.01114, 54.50864],
+    [-2.99163, 54.49705],
+    [-3.014, 54.49485],
+    [-3.0395, 54.4953]
+   ]
+  },
+  {
+   "via": [
+    [-3.0395, 54.4953],
+    [-3.05216, 54.49116],
+    [-3.07947, 54.48422],
+    [-3.11125, 54.47597],
+    [-3.10258, 54.47033],
+    [-3.11367, 54.46344],
+    [-3.10948, 54.45689],
+    [-3.12138, 54.4564],
+    [-3.15979, 54.45794]
+   ]
+  },
+  {
+   "via": [
+    [-3.15979, 54.45794],
+    [-3.16624, 54.44783],
+    [-3.17922, 54.45719],
+    [-3.19452, 54.46495],
+    [-3.1997, 54.45558],
+    [-3.20691, 54.45738],
+    [-3.21165, 54.45426],
+    [-3.21949, 54.45137],
+    [-3.22474, 54.44751],
+    [-3.2612, 54.4552],
+    [-3.26364, 54.45616]
+   ]
+  },
+  {
+   "via": [
+    [-3.26364, 54.45616],
+    [-3.2662, 54.4572]
+   ]
+  },
+  {
+   "via": [
+    [-3.26884, 54.4572],
+    [-3.27682, 54.4649],
+    [-3.27732, 54.47504],
+    [-3.28987, 54.48392],
+    [-3.29919, 54.49088],
+    [-3.30219, 54.49338],
+    [-3.28118, 54.49748],
+    [-3.24969, 54.49168],
+    [-3.24407, 54.48332],
+    [-3.22766, 54.48522],
+    [-3.21921, 54.48207],
+    [-3.21378, 54.48571],
+    [-3.21429, 54.49647],
+    [-3.2102, 54.50235],
+    [-3.19895, 54.51148]
+   ]
+  },
+  {
+   "via": [
+    [-3.1995, 54.5118],
+    [-3.20236, 54.52723],
+    [-3.21375, 54.53786],
+    [-3.23514, 54.5408],
+    [-3.19253, 54.5636],
+    [-3.18499, 54.56597],
+    [-3.1822, 54.58],
+    [-3.169, 54.586],
+    [-3.159, 54.601],
+    [-3.1374, 54.6008]
+   ]
+  }
+ ],
+ "segments": [
+  [
+   "Leg 1: Keswick to Threlkeld",
+   [-3.13721, 54.60074],
+   [-3.05226, 54.61888],
+   "Three tops: Skiddaw, Great Calva and Blencathra, then down Halls Fell Ridge"
+  ],
+  [
+   "Leg 2: Threlkeld to Dunmail Raise",
+   [-3.04924, 54.61763],
+   [-3.0395, 54.49526],
+   "Twelve tops along the Dodds and Helvellyn, with Fairfield and Seat Sandal at the end"
+  ],
+  [
+   "Leg 3: Dunmail Raise to Wasdale",
+   [-3.0408, 54.49527],
+   [-3.26371, 54.45623],
+   "Fifteen tops, the most of any leg, with Scafell Pike and Scafell last"
+  ],
+  [
+   "Leg 4: Wasdale to Honister",
+   [-3.26882, 54.45719],
+   [-3.19889, 54.51149],
+   "Nine tops, beginning with the steep pull up Yewbarrow"
+  ],
+  [
+   "Leg 5: Honister to Keswick",
+   [-3.19915, 54.51201],
+   [-3.13744, 54.60079],
+   "The last three tops, Dale Head, Hindscarth and Robinson, then the road home"
+  ],
+  [
+   "Skiddaw, from Keswick",
+   [-3.12922, 54.6104],
+   [-3.14778, 54.65142],
+   "The first climb, by the tourist path, to 930 m"
+  ],
+  [
+   "Yewbarrow, from Wasdale",
+   [-3.26882, 54.45719],
+   [-3.27681, 54.4649],
+   "Steepest of the big climbs: over 500 m up in little more than a kilometre"
+  ]
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Bob_Graham_Round",
+  "https://osmaps.com/discover/guides/bob-graham-round/",
+  "https://thomasturrell.github.io/running-routes/fell/bob-graham-round",
+  "https://www.irunfar.com/jack-kuenzle-bob-graham-round-record",
+  "https://marathonhandbook.com/katharina-hartmuth-bob-graham-round-record/"
+ ]
+}

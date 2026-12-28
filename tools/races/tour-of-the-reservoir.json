@@ -1,0 +1,112 @@
+{
+ "id": "tour-of-the-reservoir",
+ "name": "Tour of the Reservoir",
+ "where": "Edmundbyers, Blanchland and Consett, County Durham and Northumberland",
+ "kind": "ride",
+ "region": "Pennines",
+ "collection": "Annual bike races",
+ "difficulty": 4,
+ "blurb": "Three big anticlockwise laps of the Derwent Reservoir: a fast moorland drop to Edmundbyers, lanes along the north shore, the stone square at Blanchland, then the long exposed haul up Bale Hill to Meadows Edge. The race then turns for home and a finish in the middle of Consett.",
+ "half": 2.4,
+ "race": {
+  "event": "Tour of the Reservoir",
+  "year": 2026,
+  "date": "2026-06-07",
+  "start": "13:30",
+  "km": 133,
+  "sport": "cycling",
+  "laps": 3,
+  "results": [
+   {
+    "who": "Danylo Riwnyj",
+    "what": "winner, open race",
+    "time": "3:27:35"
+   }
+  ],
+  "note": "The line starts where the race proper did, after a neutralised ride out from Consett rugby club at 13:30. The roads are put together from the organiser's description, so the exact place of kilometre zero and the lanes of the run back to Castleside are approximate."
+ },
+ "parts": [
+  {
+   "via": [
+    [-1.9195, 54.8176],
+    [-1.9224, 54.8161],
+    [-1.9266, 54.8068],
+    [-1.9404, 54.8039],
+    [-1.9843, 54.8023],
+    [-1.9961, 54.7971]
+   ],
+   "router": "ways"
+  },
+  {
+   "via": [
+    [-1.9961, 54.7971],
+    [-1.9963, 54.8156],
+    [-1.9939, 54.831],
+    [-1.9809, 54.8408],
+    [-1.9781, 54.8436],
+    [-1.9803, 54.8514],
+    [-1.9993, 54.864],
+    [-2.0233, 54.8559],
+    [-2.0276, 54.8539],
+    [-2.0274, 54.858],
+    [-2.0152, 54.867],
+    [-1.9984, 54.8745],
+    [-1.9791, 54.8754],
+    [-1.967, 54.889],
+    [-1.9984, 54.8895],
+    [-2.0276, 54.8807],
+    [-2.0311, 54.8758],
+    [-2.0395, 54.8594],
+    [-2.0433, 54.8532],
+    [-2.055, 54.8483],
+    [-2.0576, 54.8476],
+    [-2.0668, 54.8454],
+    [-2.0663, 54.8379],
+    [-2.0602, 54.8264],
+    [-2.0581, 54.8155],
+    [-2.0471, 54.8068],
+    [-2.0294, 54.7967],
+    [-1.9961, 54.7971]
+   ],
+   "times": 3,
+   "router": "ways"
+  },
+  {
+   "via": [
+    [-1.9961, 54.7971],
+    [-1.9843, 54.8023],
+    [-1.9404, 54.8039],
+    [-1.9266, 54.8068],
+    [-1.9224, 54.8161],
+    [-1.901, 54.8212],
+    [-1.8955, 54.8282],
+    [-1.8836, 54.8298]
+   ],
+   "router": "ways"
+  },
+  {
+   "via": [
+    [-1.8836, 54.8298],
+    [-1.8743, 54.8346],
+    [-1.8592, 54.8419],
+    [-1.8508, 54.8442],
+    [-1.8372, 54.8489],
+    [-1.8338, 54.8505]
+   ]
+  }
+ ],
+ "segments": [
+  [
+   "Bale Hill to Meadows Edge",
+   [-2.0663, 54.8438],
+   [-2.0471, 54.8068],
+   "The race's mountain climb, straight out of Blanchland on to the open moor"
+  ]
+ ],
+ "sources": [
+  "https://thebritishcontinental.co.uk/2026/06/05/2026-tour-of-the-reservoir-preview-and-startlists/",
+  "https://www.stats.thebritishcontinental.co.uk/races/tour-of-the-reservoir-1/results-pdf",
+  "https://thebritishcontinental.co.uk/2025/06/21/2025-tour-of-the-reservoir-preview/",
+  "https://uk.news.yahoo.com/tour-reservoir-county-durham-key-071501022.html"
+ ]
+}

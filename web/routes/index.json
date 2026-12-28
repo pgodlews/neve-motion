@@ -1,0 +1,1760 @@
+[
+ {
+  "id": "hardknott",
+  "name": "Hardknott and Wrynose",
+  "where": "Eskdale to Little Langdale, Cumbria",
+  "blurb": "England's steepest road. From Eskdale over Hardknott Pass, down to Cockley Beck, then over Wrynose Pass to Fell Foot.",
+  "kind": "ride",
+  "km": 14.4,
+  "region": "Lake District",
+  "difficulty": 5,
+  "climb": 568,
+  "high": 393,
+  "steepest": 0.241,
+  "start": [
+   -3.274519,
+   54.394998
+  ]
+ },
+ {
+  "id": "struggle",
+  "name": "The Struggle and Kirkstone Pass",
+  "where": "Ambleside to Patterdale, Cumbria",
+  "blurb": "The back road out of Ambleside, known simply as The Struggle, climbs from the middle of town to the inn at the top of Kirkstone Pass. At 454 m it is the highest pass in the Lake District open to motor traffic, and the far side drops past Brothers Water to Patterdale.",
+  "kind": "ride",
+  "km": 12.9,
+  "region": "Lake District",
+  "difficulty": 4,
+  "climb": 463,
+  "high": 455,
+  "steepest": 0.198,
+  "start": [
+   -2.963388,
+   54.433852
+  ]
+ },
+ {
+  "id": "honister",
+  "name": "Honister Pass",
+  "where": "Rosthwaite to Buttermere, Cumbria",
+  "blurb": "A flat run through Borrowdale, then a wall out of Seatoller with ramps of 1 in 4 up to the slate mine at Honister Hause. The far side falls down a boulder-strewn valley to Gatesgarth and along Buttermere.",
+  "kind": "ride",
+  "km": 11.5,
+  "region": "Lake District",
+  "difficulty": 4,
+  "climb": 357,
+  "high": 361,
+  "steepest": 0.22,
+  "start": [
+   -3.14969,
+   54.52584
+  ]
+ },
+ {
+  "id": "great-dun-fell",
+  "name": "Great Dun Fell",
+  "where": "Knock to the radar station, Cumbria",
+  "blurb": "The highest surfaced road in England, a private service road to the radar station at the top of the Pennines. It is shut to public motor traffic but open to bikes until just below the dome, and it gains over 600 m from the village of Knock.",
+  "kind": "ride",
+  "km": 7.1,
+  "region": "Pennines",
+  "difficulty": 5,
+  "climb": 627,
+  "high": 845,
+  "steepest": 0.187,
+  "start": [
+   -2.499516,
+   54.6436
+  ]
+ },
+ {
+  "id": "buttertubs",
+  "name": "Buttertubs Pass",
+  "where": "Hawes to Muker, North Yorkshire",
+  "blurb": "The high road from Wensleydale to Swaledale, named after the deep limestone potholes beside it near the top. The first stage of the 2014 Tour de France went over it from the Hawes side.",
+  "kind": "ride",
+  "km": 12.5,
+  "region": "Yorkshire Dales",
+  "difficulty": 4,
+  "climb": 360,
+  "high": 526,
+  "steepest": 0.194,
+  "start": [
+   -2.20025,
+   54.304208
+  ]
+ },
+ {
+  "id": "fleet-moss",
+  "name": "Fleet Moss",
+  "where": "Hawes to Hubberholme, North Yorkshire",
+  "blurb": "Often called the highest road in Yorkshire, 589 m at the top. The way up from Hawes through Gayle saves its steepest ramps for the last two kilometres, and then the road runs down Langstrothdale beside the young River Wharfe.",
+  "kind": "ride",
+  "km": 16.9,
+  "region": "Yorkshire Dales",
+  "difficulty": 4,
+  "climb": 429,
+  "high": 589,
+  "steepest": 0.205,
+  "start": [
+   -2.201,
+   54.304223
+  ]
+ },
+ {
+  "id": "rosedale",
+  "name": "Rosedale Chimney Bank",
+  "where": "Rosedale Abbey to Hutton-le-Hole, North Yorkshire",
+  "blurb": "Signed at 1 in 3, Chimney Bank shares the title of England's steepest road with Hardknott. It climbs straight out of Rosedale Abbey, takes its name from a mine chimney pulled down in 1972, and then crosses open moor to Hutton-le-Hole.",
+  "kind": "ride",
+  "km": 7.3,
+  "region": "North York Moors",
+  "difficulty": 4,
+  "climb": 202,
+  "high": 311,
+  "steepest": 0.248,
+  "start": [
+   -0.873961,
+   54.348798
+  ]
+ },
+ {
+  "id": "winnats",
+  "name": "Winnats Pass and Mam Nick",
+  "where": "Hope to Edale, Derbyshire",
+  "blurb": "A narrow limestone gorge above Castleton that has carried the through traffic since landslips closed the main road under Mam Tor in 1979. From the top the route goes on over Mam Nick, with all of Edale below.",
+  "kind": "ride",
+  "km": 9.4,
+  "region": "Peak District",
+  "difficulty": 4,
+  "climb": 320,
+  "high": 456,
+  "steepest": 0.183,
+  "start": [
+   -1.748053,
+   53.348038
+  ]
+ },
+ {
+  "id": "holme-moss",
+  "name": "Holme Moss",
+  "where": "Holmfirth to Woodhead, West Yorkshire",
+  "blurb": "The A6024 from the Holme Valley to the moor-top transmitter mast, with the last bends in full view on the way up. The second stage of the 2014 Tour de France climbed it, and the far side drops fast to Woodhead.",
+  "kind": "ride",
+  "km": 10.8,
+  "region": "Peak District",
+  "difficulty": 4,
+  "climb": 400,
+  "high": 524,
+  "steepest": 0.127,
+  "start": [
+   -1.792521,
+   53.568247
+  ]
+ },
+ {
+  "id": "cragg-vale",
+  "name": "Cragg Vale",
+  "where": "Mytholmroyd to Littleborough, West Yorkshire",
+  "blurb": "Billed as the longest continuous gradient in England: 968 feet of climbing in five and a half miles. It is never steep, only relentless, from Mytholmroyd to the reservoirs of Blackstone Edge.",
+  "kind": "ride",
+  "km": 13.8,
+  "region": "Pennines",
+  "difficulty": 2,
+  "climb": 302,
+  "high": 389,
+  "steepest": 0.079,
+  "start": [
+   -1.983307,
+   53.728705
+  ]
+ },
+ {
+  "id": "cat-and-fiddle",
+  "name": "Cat and Fiddle",
+  "where": "Macclesfield to Buxton, Cheshire and Derbyshire",
+  "blurb": "The A537 over the moors from Macclesfield to Buxton, named after the old inn at the top, long known as the second highest in England. The climb is long and steady rather than steep, with a succession of sweeping bends.",
+  "kind": "ride",
+  "km": 17.7,
+  "region": "Peak District",
+  "difficulty": 3,
+  "climb": 402,
+  "high": 515,
+  "steepest": 0.077,
+  "start": [
+   -2.112031,
+   53.258139
+  ]
+ },
+ {
+  "id": "mow-cop",
+  "name": "Mow Cop Killer Mile",
+  "where": "Scholar Green to Mow Cop, Cheshire and Staffordshire",
+  "blurb": "A mile of road from the railway crossing to the mock castle on the hilltop, known as the Killer Mile. It starts gently and gets harder all the way, with the worst of it, signed at 1 in 4, just before the top.",
+  "kind": "ride",
+  "km": 5.0,
+  "region": "Cheshire and Staffordshire",
+  "difficulty": 4,
+  "climb": 233,
+  "high": 329,
+  "steepest": 0.193,
+  "start": [
+   -2.252561,
+   53.11173
+  ]
+ },
+ {
+  "id": "cheddar",
+  "name": "Cheddar Gorge",
+  "where": "Cheddar to Priddy, Somerset",
+  "blurb": "The road through England's largest gorge, with limestone cliffs on both sides of the bends. The steep part is short and low down; after that it is a gentle pull onto the Mendip plateau and across to Priddy.",
+  "kind": "ride",
+  "km": 10.5,
+  "region": "Mendips",
+  "difficulty": 2,
+  "climb": 256,
+  "high": 257,
+  "steepest": 0.157,
+  "start": [
+   -2.776688,
+   51.275305
+  ]
+ },
+ {
+  "id": "porlock",
+  "name": "Porlock Hill",
+  "where": "Porlock to Lynmouth, Somerset and Devon",
+  "blurb": "Widely called the steepest A road in Britain, signed at 1 in 4 as it leaves the village through two tight bends. Beyond the top the A39 runs along the edge of Exmoor above the sea and drops down Countisbury Hill to Lynmouth.",
+  "kind": "ride",
+  "km": 19.9,
+  "region": "Exmoor",
+  "difficulty": 5,
+  "climb": 506,
+  "high": 420,
+  "steepest": 0.263,
+  "start": [
+   -3.576372,
+   51.208443
+  ]
+ },
+ {
+  "id": "box-hill",
+  "name": "Box Hill",
+  "where": "Burford Bridge to Headley, Surrey",
+  "blurb": "The Zig Zag Road is one of the most ridden climbs in the country, gentle, smooth and hairpinned. In 2012 the Olympic road races came up it, nine times for the men and twice for the women.",
+  "kind": "ride",
+  "km": 9.9,
+  "region": "Surrey Hills",
+  "difficulty": 2,
+  "climb": 229,
+  "high": 209,
+  "steepest": 0.095,
+  "start": [
+   -0.323709,
+   51.270147
+  ]
+ },
+ {
+  "id": "ditchling",
+  "name": "Ditchling Beacon",
+  "where": "Ditchling to Brighton, East Sussex",
+  "blurb": "The last big climb of the London to Brighton ride, straight up the north face of the South Downs. The 1994 Tour de France also came over it on the way to Brighton, and the sea is in sight from the top.",
+  "kind": "ride",
+  "km": 7.5,
+  "region": "South Downs",
+  "difficulty": 3,
+  "climb": 184,
+  "high": 228,
+  "steepest": 0.128,
+  "start": [
+   -0.114065,
+   50.927654
+  ]
+ },
+ {
+  "id": "haytor",
+  "name": "Haytor",
+  "where": "Bovey Tracey to Widecombe-in-the-Moor, Devon",
+  "blurb": "From Bovey Tracey up to the granite of Haytor Rocks, a summit finish in the Tour of Britain in 2013 and 2016. The road then crosses the open moor and drops steeply to Widecombe.",
+  "kind": "ride",
+  "km": 11.1,
+  "region": "Dartmoor",
+  "difficulty": 4,
+  "climb": 432,
+  "high": 402,
+  "steepest": 0.144,
+  "start": [
+   -3.67628,
+   50.591639
+  ]
+ },
+ {
+  "id": "scafell-pike",
+  "name": "Scafell Pike",
+  "where": "Wasdale Head to the summit, Cumbria",
+  "blurb": "The shortest of the usual ways up England's highest mountain, 978 m. From Wasdale Head it follows Lingmell Gill and Brown Tongue to Hollow Stones, then swings round by Lingmell Col to the boulder field at the top.",
+  "kind": "hike",
+  "km": 4.8,
+  "region": "Lake District",
+  "difficulty": 4,
+  "climb": 916,
+  "high": 976,
+  "steepest": 0.411,
+  "start": [
+   -3.270596,
+   54.455091
+  ]
+ },
+ {
+  "id": "helvellyn",
+  "name": "Helvellyn by Striding Edge",
+  "where": "Glenridding, over the summit and down by Swirral Edge, Cumbria",
+  "blurb": "England's best known ridge walk: up from Glenridding to the Hole-in-the-Wall, then along the rock crest of Striding Edge to the 950 m summit. The way down is by Swirral Edge, past Red Tarn and the old Greenside lead mine.",
+  "kind": "hike",
+  "km": 11.8,
+  "region": "Lake District",
+  "difficulty": 5,
+  "climb": 903,
+  "high": 949,
+  "steepest": 0.673,
+  "start": [
+   -2.950104,
+   54.54425
+  ]
+ },
+ {
+  "id": "mam-tor",
+  "name": "Mam Tor and the Great Ridge",
+  "where": "Castleton to Hope, Derbyshire",
+  "blurb": "Up the broken tarmac of the old main road, closed for good by landslips in 1979, to the hillfort on Mam Tor. Then the paved ridge path over Hollins Cross and Back Tor to Lose Hill, and down to Hope.",
+  "kind": "hike",
+  "km": 10.3,
+  "region": "Peak District",
+  "difficulty": 2,
+  "climb": 483,
+  "high": 516,
+  "steepest": 0.418,
+  "start": [
+   -1.776288,
+   53.343026
+  ]
+ },
+ {
+  "id": "bank-road",
+  "name": "Unofficial · Bank Road, Matlock",
+  "where": "Matlock, Derbyshire",
+  "blurb": "The street that climbs straight out of the middle of Matlock, past the town hall and the old hydro, and becomes Rutland Street above Smedley Street, where it is at its steepest. The National Hill Climb Championship has been decided here in 2008, 2016 and 2025.",
+  "kind": "ride",
+  "km": 1.2,
+  "region": "Peak District",
+  "difficulty": 4,
+  "collection": "Hill climbs",
+  "race": {
+   "event": "National Hill Climb Championship",
+   "year": 2025,
+   "date": "2025-10-26",
+   "start": "10:45",
+   "km": 0.834,
+   "sport": "cycling",
+   "results": [
+    {
+     "who": "Harry MacFarlane",
+     "what": "open champion, course record",
+     "time": "2:14.7"
+    },
+    {
+     "who": "Rachel Galler",
+     "what": "women's champion",
+     "time": "2:59.8"
+    }
+   ]
+  },
+  "climb": 110,
+  "high": 201,
+  "steepest": 0.163,
+  "start": [
+   -1.55294,
+   53.13754
+  ]
+ },
+ {
+  "id": "beaumont-trophy",
+  "name": "Unofficial · Beaumont Trophy",
+  "where": "Stamfordham and the Ryals, Northumberland",
+  "blurb": "Four anticlockwise laps of open farmland north of Hadrian's Wall, out by Heugh towards Capheaton and Colwell and back over the Ryals, the stepped climb that usually breaks the race up. A shorter lap without the climb leads to the finish by the green in Stamfordham.",
+  "kind": "ride",
+  "km": 183.7,
+  "region": "Northumberland",
+  "difficulty": 4,
+  "collection": "Annual bike races",
+  "race": {
+   "event": "Beaumont Trophy",
+   "year": 2025,
+   "date": "2025-08-17",
+   "start": "13:30",
+   "km": 182.3,
+   "sport": "cycling",
+   "laps": 5,
+   "results": [
+    {
+     "who": "Dylan Hicks",
+     "what": "winner, open race",
+     "time": "4:11:44"
+    }
+   ],
+   "note": "Four long laps and one short. The roads are read off the course map in the organiser's 2026 programme, whose circuits have the same lengths as those of 2025. The 2026 race itself was cut to the four long laps after a crash."
+  },
+  "climb": 2345,
+  "high": 227,
+  "steepest": 0.184,
+  "start": [
+   -1.879846,
+   55.04322
+  ]
+ },
+ {
+  "id": "bob-graham-round",
+  "name": "Unofficial · Bob Graham Round",
+  "where": "Keswick, over 42 Lakeland tops and back, Cumbria",
+  "blurb": "Forty-two summits from the door of the Moot Hall in Keswick and back to it, inside 24 hours if you want to count yourself a member. Bob Graham, who kept a guest house in the town, did it in June 1932. It is not a race: people set off when they like, with friends to carry the food.",
+  "kind": "hike",
+  "km": 103.4,
+  "region": "Lake District",
+  "difficulty": 5,
+  "collection": "Fell and trail races",
+  "race": {
+   "event": "Bob Graham Round",
+   "km": 106,
+   "sport": "running",
+   "ascent": 8200,
+   "results": [
+    {
+     "who": "Bob Graham",
+     "what": "first completion, 1932",
+     "time": "23:39"
+    },
+    {
+     "who": "Jack Kuenzle",
+     "what": "men's record, 2022",
+     "time": "12:23:48"
+    },
+    {
+     "who": "Katharina Hartmuth",
+     "what": "women's record, 2026",
+     "time": "14:11:58"
+    }
+   ],
+   "note": "Clockwise, in the usual five legs. The round has no fixed line between the tops: this one keeps to mapped paths, and a runner would cut corners that it does not. The stretches most open to choice are Skiddaw to Great Calva, Great Calva to Blencathra, the way round Scafell Crag (here Lord's Rake and the West Wall Traverse) and the foot of Yewbarrow, where some 190 m has no open mapped path. Mapped paths stop about 120 m short of the top of Great End and 180 m short of Ill Crag."
+  },
+  "climb": 8312,
+  "high": 977,
+  "steepest": 0.75,
+  "start": [
+   -3.137213,
+   54.600738
+  ]
+ },
+ {
+  "id": "cicle-classic",
+  "name": "Unofficial · CiCLE Classic",
+  "where": "Oakham, Wymondham, Owston and Melton Mowbray, Rutland and Leicestershire",
+  "blurb": "England's answer to the spring classics of Flanders. After circuits of Wymondham the race goes back through Oakham and into a knot of narrow lanes around Owston, crossing and recrossing farm tracks: the Somerberg, the Manorberg, Newbold Manor. Stapleford Park and the gravel of Sawgate come late, before the finish in Melton Mowbray.",
+  "kind": "ride",
+  "km": 178.4,
+  "region": "Leicestershire and Rutland",
+  "difficulty": 5,
+  "collection": "Annual bike races",
+  "race": {
+   "event": "Rutland-Melton International CiCLE Classic",
+   "year": 2023,
+   "date": "2023-04-23",
+   "start": "11:00",
+   "km": 183.5,
+   "sport": "cycling",
+   "results": [
+    {
+     "who": "Luke Lamperti",
+     "what": "winner",
+     "time": "4:38:33"
+    }
+   ],
+   "note": "A reconstruction, not the organiser's map. The sectors are ridden in the published order, but which way each is taken and the lanes joining them, above all the loops round Owston and the four Wymondham circuits, are worked out from the published distances between sectors. The place of the Manorberg track is worked out the same way. On the map that track stops short of the road, so about 90 m by the farm is a straight line."
+  },
+  "climb": 2236,
+  "high": 205,
+  "steepest": 0.141,
+  "start": [
+   -0.7225,
+   52.680088
+  ]
+ },
+ {
+  "id": "east-cleveland-classic",
+  "name": "Unofficial · East Cleveland Classic",
+  "where": "Saltburn, Skelton, Guisborough and Brotton, North Yorkshire coast",
+  "blurb": "Six laps of the old ironstone villages between the coast and the moors, up and down all day. Each lap ends on Saltburn Bank, a wall of a road with two hairpins above the sea, and the finish is by the bandstand almost as soon as it levels out.",
+  "kind": "ride",
+  "km": 165.6,
+  "region": "North York Moors",
+  "difficulty": 4,
+  "collection": "Annual bike races",
+  "race": {
+   "event": "East Cleveland Classic",
+   "year": 2024,
+   "date": "2024-04-14",
+   "start": "13:15",
+   "km": 167,
+   "sport": "cycling",
+   "laps": 6,
+   "results": [
+    {
+     "who": "Rowan Baker",
+     "what": "winner, open race",
+     "time": "4:03:51"
+    }
+   ],
+   "note": "The council's account names the roads for most of the lap. The way out of Saltburn to Skelton, by Marske Mill Lane and the A174, is worked out from its list of streets kept clear on race day. The council page has the men starting at 13:00, the race preview at 13:15."
+  },
+  "climb": 2565,
+  "high": 175,
+  "steepest": 0.16,
+  "start": [
+   -0.971685,
+   54.581694
+  ]
+ },
+ {
+  "id": "ennerdale-horseshoe",
+  "name": "Unofficial · Ennerdale Horseshoe",
+  "where": "Round the skyline of Ennerdale, Cumbria",
+  "blurb": "One of the long classics of Lakeland fell racing: right round the skyline of Ennerdale in one go. Out over Great Borne, Red Pike and High Stile, across to Green Gable at the head of the valley, then back by Kirk Fell, Pillar, Haycock and Crag Fell above the lake.",
+  "kind": "hike",
+  "km": 36.6,
+  "region": "Lake District",
+  "difficulty": 5,
+  "collection": "Fell and trail races",
+  "race": {
+   "event": "Ennerdale Horseshoe",
+   "year": 2026,
+   "date": "2026-06-06",
+   "km": 36.8,
+   "sport": "running",
+   "ascent": 2290,
+   "results": [
+    {
+     "who": "Tom Simpson",
+     "what": "men's winner, 2026",
+     "time": "3:53:06"
+    },
+    {
+     "who": "Harriet Wingfield",
+     "what": "women's winner, 2026",
+     "time": "5:11:55"
+    },
+    {
+     "who": "Kenny Stuart",
+     "what": "men's record, 1985",
+     "time": "3:20:57"
+    },
+    {
+     "who": "Janet McIver",
+     "what": "women's record, 2008",
+     "time": "4:01:33"
+    }
+   ],
+   "note": "The checkpoints are the race's own, in order. Between them runners choose their line, and much of it is open fell: here the line keeps to the nearest mapped path, above all from Blackbeck Tarn to Green Gable, across the north side of Great Gable to Beck Head, and from Haycock by Caw Fell to Crag Fell. The first kilometres from the scout camp to Great Borne are the likely way, not a published one."
+  },
+  "climb": 2665,
+  "high": 892,
+  "steepest": 0.718,
+  "start": [
+   -3.414864,
+   54.524772
+  ]
+ },
+ {
+  "id": "fred-whitton",
+  "name": "Unofficial · Fred Whitton Challenge",
+  "where": "Grasmere, round the Lake District passes",
+  "blurb": "One long day over the great Lakeland passes: Kirkstone, Honister, Newlands and Whinlatter in the first half, then Cold Fell above the coast. Hardknott and Wrynose come after ninety miles, with Blea Tarn still to come before the run home to Grasmere.",
+  "kind": "ride",
+  "km": 183.7,
+  "region": "Lake District",
+  "difficulty": 5,
+  "collection": "Annual bike races",
+  "race": {
+   "event": "Fred Whitton Challenge",
+   "year": 2023,
+   "date": "2023-05-07",
+   "km": 180,
+   "sport": "cycling",
+   "note": "The usual course, with the Blea Tarn climb. It is a sportive, not a race. In 2026 a landslip closed Kirkstone Pass and the ride went up The Struggle instead."
+  },
+  "climb": 3973,
+  "high": 455,
+  "steepest": 0.36,
+  "start": [
+   -3.019016,
+   54.455554
+  ]
+ },
+ {
+  "id": "great-north-run",
+  "name": "Unofficial · Great North Run",
+  "where": "Newcastle to South Shields",
+  "blurb": "From the Town Moor down the closed motorway through Newcastle, over the Tyne Bridge and out along the Felling Bypass and John Reid Road. Then the drop to the sea and a last mile along the front at South Shields.",
+  "kind": "run",
+  "km": 21.5,
+  "region": "Tyneside",
+  "difficulty": 2,
+  "collection": "Road running races",
+  "race": {
+   "event": "Great North Run",
+   "year": 2026,
+   "date": "2026-09-13",
+   "km": 21.1,
+   "sport": "running",
+   "results": [
+    {
+     "who": "Zouhair Talbi",
+     "what": "men's winner",
+     "time": "59:47"
+    },
+    {
+     "who": "Brigid Kosgei",
+     "what": "women's winner",
+     "time": "1:06:15"
+    },
+    {
+     "who": "Martin Mathathi",
+     "what": "men's course record, 2011",
+     "time": "58:56"
+    },
+    {
+     "who": "Brigid Kosgei",
+     "what": "fastest woman on the course, 2019",
+     "time": "1:04:28"
+    }
+   ],
+   "note": "Follows the carriageway used by the race. The start and finish lines are approximate. For 500 m in Gateshead the line uses the other side of the Gateshead Highway and Park Lane."
+  },
+  "climb": 229,
+  "high": 65,
+  "steepest": 0.235,
+  "start": [
+   -1.616029,
+   54.982923
+  ]
+ },
+ {
+  "id": "great-south-run",
+  "name": "Unofficial · Great South Run",
+  "where": "Portsmouth and Southsea",
+  "blurb": "Ten flat miles round Portsmouth. From the seafront at Southsea through Old Portsmouth to the Historic Dockyard, the Guildhall and the museum, then out to Eastney and home along the front with the wind off the Solent.",
+  "kind": "run",
+  "km": 16.4,
+  "region": "Hampshire",
+  "difficulty": 1,
+  "collection": "Road running races",
+  "race": {
+   "event": "Great South Run",
+   "year": 2026,
+   "date": "2026-10-18",
+   "start": "10:35",
+   "km": 16.1,
+   "sport": "running",
+   "results": [
+    {
+     "who": "Kadar Omar",
+     "what": "men's winner",
+     "time": "47:26"
+    },
+    {
+     "who": "Hannah Irwin",
+     "what": "women's winner",
+     "time": "53:34"
+    },
+    {
+     "who": "Joseph Ebuya",
+     "what": "men's course record, 2010",
+     "time": "45:15"
+    },
+    {
+     "who": "Eilish McColgan",
+     "what": "women's course record, 2021",
+     "time": "50:43"
+    }
+   ],
+   "note": "Pieced together from descriptions of the course and its landmarks, so some street choices in the middle are a best guess. The race runs through the Historic Dockyard, which is private, so the line stays outside its gate on The Hard."
+  },
+  "climb": 41,
+  "high": 8,
+  "steepest": 0.032,
+  "start": [
+   -1.091399,
+   50.780453
+  ]
+ },
+ {
+  "id": "lakeland-100",
+  "name": "Unofficial · Lakeland 100",
+  "where": "Coniston and right round the Lake District, Cumbria",
+  "blurb": "A lap of the whole Lake District by its old roads and passes, started at six on a Friday evening and finished, by those who finish, some time before Sunday morning is out. West from Coniston to Wasdale and Buttermere through the night, round the back of Skiddaw, along Ullswater, and home by Haweswater, Ambleside and Langdale.",
+  "kind": "hike",
+  "km": 162.2,
+  "region": "Lake District",
+  "difficulty": 5,
+  "collection": "Fell and trail races",
+  "race": {
+   "event": "Lakeland 100",
+   "year": 2026,
+   "date": "2026-07-24",
+   "start": "18:00",
+   "km": 169,
+   "sport": "running",
+   "ascent": 6856,
+   "results": [
+    {
+     "who": "Mark Darbyshire",
+     "what": "men's winner, 2026",
+     "time": "18:51:31"
+    },
+    {
+     "who": "Anna Troup",
+     "what": "women's winner, 2026",
+     "time": "25:39:33"
+    },
+    {
+     "who": "Mark Darbyshire",
+     "what": "men's record, 2024",
+     "time": "18:45:19"
+    },
+    {
+     "who": "Beth Pascall",
+     "what": "women's record, 2016",
+     "time": "21:29:36"
+    }
+   ],
+   "note": "Drawn from checkpoint to checkpoint along mapped rights of way. The race keeps to bridleways and footpaths, so most of the line should be its own, but these stretches are the likely way rather than a published one: Seathwaite to Boot by Grassguards, Buttermere to Braithwaite by Sail Pass, the road and paths through Keswick, Threlkeld to the Old Coach Road, and the traverse of Gowbarrow. From Dalemain it is the same line as the Lakeland 50, without that race's opening loop."
+  },
+  "climb": 7132,
+  "high": 801,
+  "steepest": 0.653,
+  "start": [
+   -3.073712,
+   54.367498
+  ]
+ },
+ {
+  "id": "lakeland-50",
+  "name": "Unofficial · Lakeland 50",
+  "where": "Dalemain to Coniston, Cumbria",
+  "blurb": "The second half of the Lakeland 100, and a race in its own right. From the lawns of Dalemain it goes along Ullswater to Howtown, over the high ground to Haweswater, and then from valley to valley by the old passes: Gatescarth, Garburn and the back of the Langdales, down to Coniston.",
+  "kind": "hike",
+  "km": 77.9,
+  "region": "Lake District",
+  "difficulty": 5,
+  "collection": "Fell and trail races",
+  "race": {
+   "event": "Lakeland 50",
+   "year": 2026,
+   "date": "2026-07-25",
+   "km": 80.5,
+   "sport": "running",
+   "ascent": 2965,
+   "results": [
+    {
+     "who": "Ry Webb",
+     "what": "men's winner, 2026",
+     "time": "7:44:29"
+    },
+    {
+     "who": "Katie Kaars Sijpesteijn",
+     "what": "women's winner, 2026",
+     "time": "8:23:21"
+    },
+    {
+     "who": "Katie Kaars Sijpesteijn",
+     "what": "women's record, 2022",
+     "time": "8:02:19"
+    }
+   ],
+   "note": "Drawn from checkpoint to checkpoint along mapped rights of way; the distances between checkpoints agree with the race's to within about a kilometre. The opening loop round the Dalemain estate is a guess at its shape, by Dacre and Stainton. The streets of Ambleside, the way through Chapel Stile and the paths between Tilberthwaite and the Coppermines valley are the likely line."
+  },
+  "climb": 3185,
+  "high": 663,
+  "steepest": 0.361,
+  "start": [
+   -2.811529,
+   54.634825
+  ]
+ },
+ {
+  "id": "lincoln-grand-prix",
+  "name": "Unofficial · Lincoln Grand Prix",
+  "where": "Thirteen laps from Castle Square, Lincoln",
+  "blurb": "Thirteen laps from the square between Lincoln's castle and cathedral, out over the B1398 to Burton, down to the fen and back along Long Leys Road. Every lap ends on Michaelgate, a narrow cobbled lane that averages about 13% and is steeper than one in four at its worst.",
+  "kind": "ride",
+  "km": 170.5,
+  "region": "Lincolnshire",
+  "difficulty": 4,
+  "collection": "Annual bike races",
+  "race": {
+   "event": "Lincoln Grand Prix",
+   "year": 2026,
+   "date": "2026-05-10",
+   "start": "13:00",
+   "km": 167,
+   "sport": "cycling",
+   "laps": 13,
+   "results": [
+    {
+     "who": "Ollie Wood",
+     "what": "winner, open race",
+     "time": "3:53:05"
+    }
+   ],
+   "note": "The 70th edition, the first to turn through the Exchequer Gate and past the front of the cathedral after the line. No published road-by-road list was found: the outer roads are those closed for the 2026 Tour of Britain laps, which used this circuit."
+  },
+  "climb": 1628,
+  "high": 69,
+  "steepest": 0.284,
+  "start": [
+   -0.538665,
+   53.234356
+  ]
+ },
+ {
+  "id": "london-1908-marathon",
+  "name": "Unofficial · London 1908 marathon",
+  "where": "Windsor to White City, London",
+  "blurb": "The race that fixed the marathon at 26 miles 385 yards. From Windsor Castle through Eton, Slough, Uxbridge and Ruislip to Pinner and Harrow, then by Wembley and Harlesden across Wormwood Scrubs to where the White City stadium stood.",
+  "kind": "run",
+  "km": 42.5,
+  "region": "London",
+  "difficulty": 3,
+  "collection": "Road running races",
+  "race": {
+   "event": "Marathon of the 1908 Olympic Games",
+   "year": 1908,
+   "date": "1908-07-24",
+   "start": "14:33",
+   "km": 42.195,
+   "sport": "running",
+   "results": [
+    {
+     "who": "Johnny Hayes",
+     "what": "winner",
+     "time": "2:55:18.4"
+    },
+    {
+     "who": "Charles Hefferon",
+     "what": "second",
+     "time": "2:56:06"
+    },
+    {
+     "who": "Joseph Forshaw",
+     "what": "third",
+     "time": "2:57:10.4"
+    },
+    {
+     "who": "Dorando Pietri",
+     "what": "first into the stadium, helped over the line and disqualified",
+     "time": "2:54:46.4"
+    }
+   ],
+   "note": "On today's roads, as near as the 1908 route can be followed. The start was inside the castle grounds and is moved to Castle Hill; Slough, Uxbridge and Harrow have been rebuilt; the path over Wormwood Scrubs is approximate. The stadium is gone, so the lap of 385 yards on the track is left out and the run ends where it stood."
+  },
+  "climb": 372,
+  "high": 78,
+  "steepest": 0.159,
+  "start": [
+   -0.606199,
+   51.48286
+  ]
+ },
+ {
+  "id": "london-2012-marathon",
+  "name": "Unofficial · London 2012 marathon",
+  "where": "The Mall and the City, London",
+  "blurb": "One short lap round St James's Park, then three long ones: along the Embankment, up to St Paul's, through Guildhall Yard and Leadenhall Market to the Tower of London, and back beside the river to The Mall. Short climbs and more than a hundred bends.",
+  "kind": "run",
+  "km": 43.6,
+  "region": "London",
+  "difficulty": 3,
+  "collection": "Road running races",
+  "race": {
+   "event": "Marathon of the London 2012 Olympic Games",
+   "year": 2012,
+   "date": "2012-08-12",
+   "start": "11:00",
+   "km": 42.195,
+   "sport": "running",
+   "laps": 3,
+   "results": [
+    {
+     "who": "Stephen Kiprotich",
+     "what": "men's winner",
+     "time": "2:08:01"
+    },
+    {
+     "who": "Tiki Gelana",
+     "what": "women's winner, 5 August",
+     "time": "2:23:07"
+    }
+   ],
+   "note": "Follows today's streets. The gyratory at the north end of St Martin's Le Grand and some City junctions have been rebuilt since 2012, so the line comes out about 3% long."
+  },
+  "climb": 213,
+  "high": 18,
+  "steepest": 0.07,
+  "start": [
+   -0.136014,
+   51.503718
+  ]
+ },
+ {
+  "id": "london-marathon",
+  "name": "Unofficial · London Marathon",
+  "where": "Blackheath to The Mall, London",
+  "blurb": "From Blackheath down through Woolwich to the Cutty Sark, over Tower Bridge at almost half way, round the Isle of Dogs and Canary Wharf, then along the Embankment to Big Ben and The Mall. This is the blue start, on Shooters Hill Road.",
+  "kind": "run",
+  "km": 43.0,
+  "region": "London",
+  "difficulty": 3,
+  "collection": "Road running races",
+  "race": {
+   "event": "London Marathon",
+   "year": 2026,
+   "date": "2026-04-26",
+   "start": "09:35",
+   "km": 42.195,
+   "sport": "running",
+   "results": [
+    {
+     "who": "Sabastian Sawe",
+     "what": "men's winner, course record",
+     "time": "1:59:30"
+    },
+    {
+     "who": "Tigst Assefa",
+     "what": "women's winner",
+     "time": "2:15:41"
+    },
+    {
+     "who": "Paula Radcliffe",
+     "what": "women's course record, 2003",
+     "time": "2:15:25"
+    }
+   ],
+   "note": "The blue start on Shooters Hill Road; the other starts join in Woolwich. The course is the one mapped in OpenStreetMap and follows the middle of each road, so it comes out a little longer than the measured racing line. The Highway is run in both directions."
+  },
+  "climb": 239,
+  "high": 52,
+  "steepest": 0.143,
+  "start": [
+   0.010958,
+   51.473034
+  ]
+ },
+ {
+  "id": "olympics-2012-road-race-men",
+  "name": "Unofficial · London 2012 road race (men)",
+  "where": "The Mall to Box Hill, Surrey, and back",
+  "blurb": "From The Mall through Putney, Richmond Park and Hampton Court to the Surrey Hills, then nine times up the Zig Zag Road on Box Hill. The way home runs by Leatherhead, Esher and Kingston to the finish on The Mall, where two riders came in eight seconds ahead of the rest.",
+  "kind": "ride",
+  "km": 253.3,
+  "region": "London",
+  "difficulty": 5,
+  "collection": "Bike races",
+  "race": {
+   "event": "Olympic Games, men's road race",
+   "year": 2012,
+   "date": "2012-07-28",
+   "start": "10:00",
+   "km": 250,
+   "sport": "cycling",
+   "laps": 9,
+   "results": [
+    {
+     "who": "Alexander Vinokourov",
+     "what": "gold, Kazakhstan",
+     "time": "5:45:57"
+    },
+    {
+     "who": "Rigoberto Urán",
+     "what": "silver, Colombia",
+     "time": "5:45:57"
+    },
+    {
+     "who": "Alexander Kristoff",
+     "what": "bronze, Norway",
+     "time": "5:46:05"
+    }
+   ],
+   "note": "The roads are those of the official event-zone maps. The built line is about 3 km longer than the official distance, for a reason the sources do not give, and it uses today's junctions."
+  },
+  "climb": 3356,
+  "high": 209,
+  "steepest": 0.156,
+  "start": [
+   -0.13577,
+   51.503819
+  ]
+ },
+ {
+  "id": "olympics-2012-road-race-women",
+  "name": "Unofficial · London 2012 road race (women)",
+  "where": "The Mall to Box Hill, Surrey, and back",
+  "blurb": "The same course as the men's race with two climbs of Box Hill instead of nine: out from The Mall by Richmond Park and Hampton Court to the Surrey Hills, and back by Leatherhead, Esher and Kingston. It was ridden in heavy rain and won in a sprint on The Mall.",
+  "kind": "ride",
+  "km": 144.1,
+  "region": "London",
+  "difficulty": 4,
+  "collection": "Bike races",
+  "race": {
+   "event": "Olympic Games, women's road race",
+   "year": 2012,
+   "date": "2012-07-29",
+   "start": "12:00",
+   "km": 140.3,
+   "sport": "cycling",
+   "laps": 2,
+   "results": [
+    {
+     "who": "Marianne Vos",
+     "what": "gold, Netherlands",
+     "time": "3:35:29"
+    },
+    {
+     "who": "Lizzie Armitstead",
+     "what": "silver, Great Britain",
+     "time": "3:35:29"
+    },
+    {
+     "who": "Olga Zabelinskaya",
+     "what": "bronze, Russia",
+     "time": "3:35:31"
+    }
+   ],
+   "note": "The roads are those of the official event-zone maps. The built line is about 4 km longer than the official distance, for a reason the sources do not give, and it uses today's junctions."
+  },
+  "climb": 1460,
+  "high": 209,
+  "steepest": 0.157,
+  "start": [
+   -0.13577,
+   51.503819
+  ]
+ },
+ {
+  "id": "pea-royd-lane",
+  "name": "Unofficial · Pea Royd Lane",
+  "where": "Stocksbridge, South Yorkshire",
+  "blurb": "A narrow, rough lane that climbs from the steelworks at Stocksbridge to the hilltop at Hunshelf, with hardly a gentle metre. It held the National Hill Climb Championship in 2009, 2014 and 2018.",
+  "kind": "ride",
+  "km": 1.1,
+  "region": "Pennines",
+  "difficulty": 4,
+  "collection": "Hill climbs",
+  "race": {
+   "event": "National Hill Climb Championship",
+   "year": 2018,
+   "date": "2018-10-28",
+   "km": 0.7,
+   "sport": "cycling",
+   "results": [
+    {
+     "who": "Andrew Feather",
+     "what": "men's champion",
+     "time": "2:18.8"
+    },
+    {
+     "who": "Fiona Burnie",
+     "what": "women's champion",
+     "time": "3:05.8"
+    }
+   ]
+  },
+  "climb": 137,
+  "high": 297,
+  "steepest": 0.178,
+  "start": [
+   -1.590843,
+   53.483958
+  ]
+ },
+ {
+  "id": "peaslows",
+  "name": "Unofficial · Peaslows",
+  "where": "Chapel-en-le-Frith to Sparrowpit, Derbyshire",
+  "blurb": "A nearly straight lane from Black Brook up to the ridge at Sparrowpit, steady and steep nearly all the way. It decided the National Hill Climb Championship in 1945 and 1964, and club races still use the lower half.",
+  "kind": "ride",
+  "km": 2.4,
+  "region": "Peak District",
+  "difficulty": 4,
+  "collection": "Hill climbs",
+  "race": {
+   "event": "National Hill Climb Championship",
+   "year": 1964,
+   "km": 1.625,
+   "sport": "cycling",
+   "note": "The 1964 start and finish lines are not recorded in the sources read. The segment follows the full climb as Cycling Weekly measures it, 1,625 m from the Black Brook bridge to the brow. The present club course, J9/1, stops after 980 yards.",
+   "results": [
+    {
+     "who": "Eric Wilson",
+     "what": "champion",
+     "time": "4:49"
+    }
+   ]
+  },
+  "climb": 181,
+  "high": 408,
+  "steepest": 0.157,
+  "start": [
+   -1.899199,
+   53.32578
+  ]
+ },
+ {
+  "id": "ryedale-grand-prix",
+  "name": "Unofficial · Ryedale Grand Prix",
+  "where": "Ampleforth Abbey, Oulston, Yearsley and Gilling, North Yorkshire",
+  "blurb": "Narrow, hedged lanes over the Howardian Hills. Three long laps go out to Oulston and back over Milking Hill, five short ones cut straight across to Yearsley, and every lap finishes on the drive that climbs through the grounds of Ampleforth Abbey.",
+  "kind": "ride",
+  "km": 164.3,
+  "region": "North York Moors",
+  "difficulty": 4,
+  "collection": "Annual bike races",
+  "race": {
+   "event": "Ryedale Grasscrete Grand Prix",
+   "year": 2022,
+   "date": "2022-08-21",
+   "start": "14:00",
+   "km": 161.9,
+   "sport": "cycling",
+   "laps": 8,
+   "results": [
+    {
+     "who": "Alexander Richardson",
+     "what": "winner, men's race",
+     "time": "3:57:38"
+    }
+   ],
+   "note": "The start is put on the finish line, so the first lap includes the neutralised stretch into Ampleforth that the 161.9 km leaves out. The roads follow the race's own time chart, which was published for a later edition with the same distances. The line's exact place on the Abbey drive is approximate."
+  },
+  "climb": 2757,
+  "high": 174,
+  "steepest": 0.156,
+  "start": [
+   -1.083847,
+   54.198217
+  ]
+ },
+ {
+  "id": "south-downs-way-50",
+  "name": "Unofficial · South Downs Way 50",
+  "where": "Worthing to Eastbourne, Sussex",
+  "blurb": "Fifty miles of chalk, from the edge of Worthing to the sea at Eastbourne. Six miles of footpath lead up past Cissbury Ring to Chanctonbury, and from there the South Downs Way is followed over Truleigh Hill, Ditchling Beacon, Firle Beacon and Windover Hill, with a drop to a river valley between each.",
+  "kind": "hike",
+  "km": 76.9,
+  "region": "South Downs",
+  "difficulty": 4,
+  "collection": "Fell and trail races",
+  "race": {
+   "event": "South Downs Way 50",
+   "year": 2026,
+   "date": "2026-04-11",
+   "start": "08:30",
+   "km": 80.5,
+   "sport": "running",
+   "ascent": 1750,
+   "results": [
+    {
+     "who": "Tom Evans",
+     "what": "men's record, 2018",
+     "time": "5:44:22"
+    },
+    {
+     "who": "Julia Davis",
+     "what": "women's record, 2019",
+     "time": "6:54:26"
+    }
+   ],
+   "note": "From Chanctonbury Ring to Willingdon Hill this is the South Downs Way as mapped, by the inland bridleway from Alfriston over Windover Hill to Jevington, as the race goes. The first six miles from Worthing and the streets down into Eastbourne are the likely line, fitted to the race's distances. The lap of the running track at the finish is left out, and the detours to the aid stations at Alfriston and Jevington."
+  },
+  "climb": 1980,
+  "high": 245,
+  "steepest": 0.273,
+  "start": [
+   -0.38007,
+   50.836869
+  ]
+ },
+ {
+  "id": "spine-race",
+  "name": "Unofficial · Spine Race, the English part",
+  "where": "Edale, Derbyshire to the Scottish border above Chew Green, Northumberland",
+  "blurb": "The Pennine Way in January, in one go, with most of it in the dark. The full race runs from Edale to Kirk Yetholm; this is all of it that lies in England, over Kinder, Pen-y-ghent, Great Shunner Fell and Cross Fell, along Hadrian's Wall and up to the Border ridge.",
+  "kind": "hike",
+  "km": 381.1,
+  "region": "Pennines",
+  "difficulty": 5,
+  "collection": "Fell and trail races",
+  "race": {
+   "event": "Spine Race (winter)",
+   "year": 2026,
+   "date": "2026-01-11",
+   "start": "08:00",
+   "sport": "running",
+   "results": [
+    {
+     "who": "Sébastien Raichon",
+     "what": "men's winner, 2026, full race",
+     "time": "95:43:52"
+    },
+    {
+     "who": "Anna Troup",
+     "what": "women's winner, 2026, full race",
+     "time": "106:19:12"
+    },
+    {
+     "who": "Jack Scott",
+     "what": "men's record, 2024, full race",
+     "time": "72:55:05"
+    }
+   ],
+   "note": "The full race is about 268 miles (431 km) with some 13,300 m of climbing, and the times are for all of it. This route stops where the Pennine Way comes up to the Scottish border near Brownhart Law: the last stretch, along the Border ridge and down to Kirk Yetholm, is left off. The line is the Pennine Way as mapped. The race leaves it slightly in places, chiefly to reach the Hebden checkpoint, and those detours are not drawn."
+  },
+  "climb": 12018,
+  "high": 893,
+  "steepest": 0.568,
+  "start": [
+   -1.816864,
+   53.370476
+  ]
+ },
+ {
+  "id": "tdf-2007-prologue",
+  "name": "Unofficial · Tour de France 2007, Prologue",
+  "where": "Whitehall to The Mall, London",
+  "blurb": "The time trial that opened the 2007 Tour: down Whitehall past Parliament and Westminster Abbey, along Victoria Street to Buckingham Palace, under the Wellington Arch and round Hyde Park by the Serpentine, then back down Constitution Hill to The Mall.",
+  "kind": "ride",
+  "km": 8.1,
+  "region": "London",
+  "difficulty": 1,
+  "collection": "Bike races",
+  "race": {
+   "event": "Tour de France",
+   "year": 2007,
+   "date": "2007-07-07",
+   "start": "15:00",
+   "km": 7.9,
+   "sport": "cycling",
+   "laps": null,
+   "results": [
+    {
+     "who": "Fabian Cancellara",
+     "what": "stage winner",
+     "time": "8:50"
+    }
+   ],
+   "note": "An individual time trial: 15:00 is when the first rider left. Serpentine Road is drawn as a straight line between three points of the real road, up to about 20 m off it."
+  },
+  "climb": 38,
+  "high": 23,
+  "steepest": 0.032,
+  "start": [
+   -0.126932,
+   51.505801
+  ]
+ },
+ {
+  "id": "tdf-2007-stage-1",
+  "name": "Unofficial · Tour de France 2007, Stage 1",
+  "where": "Greenwich to Canterbury",
+  "blurb": "Out of Greenwich along the Thames to Gravesend and the Medway towns, over Blue Bell Hill to Maidstone, then through Tonbridge, Tunbridge Wells and the Weald. After Tenterden and Ashford comes the climb of Farthing Common and the long Roman road into Canterbury.",
+  "kind": "ride",
+  "km": 202.3,
+  "region": "Kent",
+  "difficulty": 4,
+  "collection": "Bike races",
+  "race": {
+   "event": "Tour de France",
+   "year": 2007,
+   "date": "2007-07-08",
+   "start": "11:00",
+   "km": 203,
+   "sport": "cycling",
+   "laps": null,
+   "results": [
+    {
+     "who": "Robbie McEwen",
+     "what": "stage winner",
+     "time": "4:39:01"
+    },
+    {
+     "who": "Tom Boonen",
+     "what": "second"
+    }
+   ],
+   "note": "Built from the organiser's timetable, which lists places and road numbers. The line starts at Greenwich, where the 203 km began, without the roll-out from central London. The lanes between Goudhurst and Tenterden and south of Ashford are the likeliest ones. Galley Hill Road in Swanscombe is no longer mapped as a through road: about 640 m there is a straight line."
+  },
+  "climb": 2237,
+  "high": 183,
+  "steepest": 0.203,
+  "start": [
+   -0.004648,
+   51.482337
+  ]
+ },
+ {
+  "id": "tdf-2014-stage-1",
+  "name": "Unofficial · Tour de France 2014, Stage 1",
+  "where": "Leeds to Harrogate, Yorkshire",
+  "blurb": "The Grand Départ in Yorkshire. Up Wharfedale from Harewood House to Skipton and Kettlewell, over Kidstones Pass into Wensleydale, then the two big climbs, Buttertubs and Grinton Moor. The last 60 kilometres run fast and rolling through Masham and Ripon to a sprint in Harrogate.",
+  "kind": "ride",
+  "km": 190.0,
+  "region": "Yorkshire Dales",
+  "difficulty": 4,
+  "collection": "Bike races",
+  "race": {
+   "event": "Tour de France",
+   "year": 2014,
+   "date": "2014-07-05",
+   "start": "11:10",
+   "km": 190.5,
+   "sport": "cycling",
+   "results": [
+    {
+     "who": "Marcel Kittel",
+     "what": "stage winner",
+     "time": "4:44:07"
+    }
+   ],
+   "note": "Starts at Harewood House, where the racing began. The rolling start through Leeds, which is not in the official distance, is left out; 11:10 is when the riders left the city."
+  },
+  "climb": 2757,
+  "high": 526,
+  "steepest": 0.193,
+  "start": [
+   -1.527598,
+   53.906307
+  ]
+ },
+ {
+  "id": "tdf-2014-stage-2",
+  "name": "Unofficial · Tour de France 2014, Stage 2",
+  "where": "York to Sheffield, Yorkshire",
+  "blurb": "A stage made like a spring classic: flat out of York, then one short hard climb after another through Haworth, Hebden Bridge and Huddersfield. Holme Moss is the biggest of them. The last, Jenkin Road in Sheffield, is the steepest, and comes five kilometres from the line.",
+  "kind": "ride",
+  "km": 201.7,
+  "region": "Pennines",
+  "difficulty": 5,
+  "collection": "Bike races",
+  "race": {
+   "event": "Tour de France",
+   "year": 2014,
+   "date": "2014-07-06",
+   "start": "11:00",
+   "km": 201,
+   "sport": "cycling",
+   "results": [
+    {
+     "who": "Vincenzo Nibali",
+     "what": "stage winner",
+     "time": "5:08:36"
+    }
+   ],
+   "note": "Starts on the A59 at Poppleton, where the racing began, not at York Racecourse, where the riders rolled out. The way through the middle of Huddersfield is the main road; no source names every street there."
+  },
+  "climb": 3848,
+  "high": 524,
+  "steepest": 0.213,
+  "start": [
+   -1.14003,
+   53.972017
+  ]
+ },
+ {
+  "id": "tdf-2014-stage-3",
+  "name": "Unofficial · Tour de France 2014, Stage 3",
+  "where": "Cambridge to London",
+  "blurb": "South from Cambridge through Saffron Walden and Finchingfield, by Essex lanes to Chelmsford and Epping, then through Epping Forest into London. The last hour passes the Olympic Park, the Royal Docks, the Limehouse Link tunnel and the Tower of London before the sprint on The Mall.",
+  "kind": "ride",
+  "km": 158.7,
+  "region": "London",
+  "difficulty": 3,
+  "collection": "Bike races",
+  "race": {
+   "event": "Tour de France",
+   "year": 2014,
+   "date": "2014-07-07",
+   "start": "12:25",
+   "km": 155,
+   "sport": "cycling",
+   "laps": null,
+   "results": [
+    {
+     "who": "Marcel Kittel",
+     "what": "stage winner",
+     "time": "3:38:30"
+    }
+   ],
+   "note": "The line starts at Trumpington, where racing began after the roll-out from Parker's Piece in Cambridge. It follows today's junctions. The way along Lea Bridge Road, and from the Olympic Park to Stratford High Street, is the likeliest one, not a documented one."
+  },
+  "climb": 1325,
+  "high": 119,
+  "steepest": 0.153,
+  "start": [
+   0.113486,
+   52.177537
+  ]
+ },
+ {
+  "id": "tdy-2019-stage-4",
+  "name": "Unofficial · Tour de Yorkshire 2019, Stage 4",
+  "where": "Halifax to Leeds, Yorkshire",
+  "blurb": "The Yorkshire Classic, the last day of the 2019 race. Up the cobbles of Haworth, over Goose Eye and Barden Moor, then the brutal Park Rash out of Kettlewell. Greenhow Hill and the Chevin above Otley come late, before the run into the middle of Leeds.",
+  "kind": "ride",
+  "km": 177.7,
+  "region": "Yorkshire Dales",
+  "difficulty": 5,
+  "collection": "Bike races",
+  "race": {
+   "event": "Tour de Yorkshire",
+   "year": 2019,
+   "date": "2019-05-05",
+   "start": "12:35",
+   "km": 175,
+   "sport": "cycling",
+   "results": [
+    {
+     "who": "Greg Van Avermaet",
+     "what": "stage winner",
+     "time": "4:40:03"
+    },
+    {
+     "who": "Chris Lawless",
+     "what": "overall winner of the race"
+    }
+   ],
+   "note": "Starts on Ovenden Road at the edge of Halifax. The opening loop through the town from the Piece Hall is left out, on the reading that it is the difference between the 175 km the organisers gave and the 182 km given elsewhere."
+  },
+  "climb": 3577,
+  "high": 503,
+  "steepest": 0.238,
+  "start": [
+   -1.872593,
+   53.733858
+  ]
+ },
+ {
+  "id": "the-rake",
+  "name": "Unofficial · The Rake",
+  "where": "Ramsbottom to Holcombe, Greater Manchester",
+  "blurb": "Out of the middle of Ramsbottom by Carr Street and Tanners Street, then up Rawson's Rake, the steepest part, to Holcombe village. First ridden as a club challenge in 1929, and host of the National Hill Climb Championship in 1999, 2005 and 2012.",
+  "kind": "ride",
+  "km": 1.4,
+  "region": "Pennines",
+  "difficulty": 4,
+  "collection": "Hill climbs",
+  "race": {
+   "event": "National Hill Climb Championship",
+   "year": 2012,
+   "date": "2012-10-28",
+   "km": 0.866,
+   "sport": "cycling",
+   "results": [
+    {
+     "who": "Jack Pullar",
+     "what": "men's champion",
+     "time": "2:21.3"
+    },
+    {
+     "who": "Lynn Hamel",
+     "what": "women's champion",
+     "time": "3:08.9"
+    }
+   ]
+  },
+  "climb": 112,
+  "high": 239,
+  "steepest": 0.204,
+  "start": [
+   -2.313437,
+   53.647583
+  ]
+ },
+ {
+  "id": "three-peaks-race",
+  "name": "Unofficial · Three Peaks Race",
+  "where": "Horton-in-Ribblesdale, over Pen-y-ghent, Whernside and Ingleborough",
+  "blurb": "The race over Yorkshire's three great hills, run every April since 1954. From Horton it climbs Pen-y-ghent, crosses rough moor and limestone to the viaduct at Ribblehead, takes Whernside by its steep east flank, and then goes up Ingleborough before the long run home by Sulber Nick.",
+  "kind": "hike",
+  "km": 37.1,
+  "region": "Yorkshire Dales",
+  "difficulty": 5,
+  "collection": "Fell and trail races",
+  "race": {
+   "event": "Three Peaks Race",
+   "year": 2026,
+   "date": "2026-04-25",
+   "start": "10:30",
+   "km": 37.4,
+   "sport": "running",
+   "ascent": 1609,
+   "results": [
+    {
+     "who": "Tom Evans",
+     "what": "men's winner, 2026",
+     "time": "3:02:17"
+    },
+    {
+     "who": "Helen Leigh",
+     "what": "women's winner, 2026",
+     "time": "3:49:13"
+    },
+    {
+     "who": "Andy Peace",
+     "what": "men's record, 1996, on the course before the 2023 change",
+     "time": "2:46:03"
+    },
+    {
+     "who": "Victoria Wilkinson",
+     "what": "women's record, 2017, on the course before the 2023 change",
+     "time": "3:09:19"
+    }
+   ],
+   "note": "The race's own line, with the detour by Old Ing and God's Bridge that came with the 2023 course. The summit loop on Pen-y-ghent, open on race day only, is drawn as the way up and back. The climb of Whernside from Winterscales follows the nearest mapped path and meets the ridge 370 m south of the top; the race goes up more directly. The last few hundred metres go by the station and the road, not through the private gardens the race is let into."
+  },
+  "climb": 1677,
+  "high": 737,
+  "steepest": 0.704,
+  "start": [
+   -2.297489,
+   54.149563
+  ]
+ },
+ {
+  "id": "tob-2012-barnstaple-dartmouth",
+  "name": "Unofficial · Tour of Britain 2012: Barnstaple to Dartmouth",
+  "where": "Bideford, Okehampton, Tavistock, Dartmoor and Kingsbridge, Devon",
+  "blurb": "Devon from the north coast to the south. Up the Torridge and through Hatherleigh to Okehampton, by Lydford and Brentor to Tavistock, then right across Dartmoor by Merrivale, Princetown and Dartmeet. After the lanes to Kingsbridge the road runs along the beach at Slapton and drops to the river at Dartmouth.",
+  "kind": "ride",
+  "km": 173.8,
+  "region": "Dartmoor",
+  "difficulty": 5,
+  "collection": "Bike races",
+  "race": {
+   "event": "Tour of Britain, stage 7",
+   "year": 2012,
+   "date": "2012-09-15",
+   "start": "10:15",
+   "km": 170.7,
+   "sport": "cycling",
+   "results": [
+    {
+     "who": "Pablo Urtasun",
+     "what": "stage winner",
+     "time": "4:20:31"
+    }
+   ],
+   "note": "Sources give 170.7 to 172.9 km. The line starts at about kilometre zero, near Yelland, placed by the published 7.2 km to Bideford; the stage rolled out of Barnstaple at 10:15. Towns, climbs and sprints are in the published order. The roads between Ashburton, Totnes and Kingsbridge are inferred from the distances. Storm damage has closed the A379 at Slapton on today's map, so the line there follows the path beside it."
+  },
+  "climb": 3428,
+  "high": 455,
+  "steepest": 0.24,
+  "start": [
+   -4.151874,
+   51.068973
+  ]
+ },
+ {
+  "id": "tob-2012-reigate-guildford",
+  "name": "Unofficial · Tour of Britain 2012, Stage 8",
+  "where": "Reigate to Guildford",
+  "blurb": "The last day of the 2012 race, a loop through the Surrey Hills from Reigate. It climbs Staple Lane, Crocknorth Road, Leith Hill and steep Barhatch Lane, and ends on the cobbles of Guildford High Street, which it also passes early on.",
+  "kind": "ride",
+  "km": 150.7,
+  "region": "Surrey",
+  "difficulty": 4,
+  "collection": "Bike races",
+  "race": {
+   "event": "Tour of Britain",
+   "year": 2012,
+   "date": "2012-09-16",
+   "start": "12:00",
+   "km": 147.7,
+   "sport": "cycling",
+   "laps": null,
+   "results": [
+    {
+     "who": "Mark Cavendish",
+     "what": "stage winner",
+     "time": "3:33:05"
+    },
+    {
+     "who": "Boy van Poppel",
+     "what": "second"
+    },
+    {
+     "who": "Fabio Sabatini",
+     "what": "third"
+    },
+    {
+     "who": "Jonathan Tiernan-Locke",
+     "what": "overall winner of the race"
+    }
+   ],
+   "note": "The towns, sprints and climbs are the documented ones and come at about the published distances. The lanes that join them are the likeliest ones, not documented: around Send and Ripley, between the climbs, from Ockley to Cranleigh and Dunsfold, and on the last approach through Shalford."
+  },
+  "climb": 1741,
+  "high": 248,
+  "steepest": 0.209,
+  "start": [
+   -0.205206,
+   51.236423
+  ]
+ },
+ {
+  "id": "tob-2026-lincoln",
+  "name": "Unofficial · Tour of Britain 2026, Stage 1",
+  "where": "Lincoln to Lincoln, over the Lincolnshire Wolds",
+  "blurb": "North-east from Lincoln to Market Rasen and up into the Wolds by Binbrook, Thoresway and Rothwell, then back west through Caistor and Waddingham and down the long straight road along the Lincoln Edge. It ends with laps of the Lincoln Grand Prix circuit and five climbs of cobbled Michaelgate.",
+  "kind": "ride",
+  "km": 181.1,
+  "region": "Lincolnshire",
+  "difficulty": 4,
+  "collection": "Bike races",
+  "race": {
+   "event": "Tour of Britain",
+   "year": 2026,
+   "date": "2026-09-02",
+   "start": "10:45",
+   "km": 182.5,
+   "sport": "cycling",
+   "laps": 4,
+   "results": [
+    {
+     "who": "Lewis Askey",
+     "what": "stage winner",
+     "time": "4:02:44"
+    }
+   ],
+   "note": "Starts at the official kilometre 0 on the A158 east of the city; the riders rolled out from Castle Square at 10:30 behind the lead car. The place of kilometre 0 is read off the published map and the finish is put on Newport by Vere Street, so either may be a few hundred metres out."
+  },
+  "climb": 1531,
+  "high": 142,
+  "steepest": 0.283,
+  "start": [
+   -0.467658,
+   53.256438
+  ]
+ },
+ {
+  "id": "tour-of-the-reservoir",
+  "name": "Unofficial · Tour of the Reservoir",
+  "where": "Edmundbyers, Blanchland and Consett, County Durham and Northumberland",
+  "blurb": "Three big anticlockwise laps of the Derwent Reservoir: a fast moorland drop to Edmundbyers, lanes along the north shore, the stone square at Blanchland, then the long exposed haul up Bale Hill to Meadows Edge. The race then turns for home and a finish in the middle of Consett.",
+  "kind": "ride",
+  "km": 129.9,
+  "region": "Pennines",
+  "difficulty": 4,
+  "collection": "Annual bike races",
+  "race": {
+   "event": "Tour of the Reservoir",
+   "year": 2026,
+   "date": "2026-06-07",
+   "start": "13:30",
+   "km": 133,
+   "sport": "cycling",
+   "laps": 3,
+   "results": [
+    {
+     "who": "Danylo Riwnyj",
+     "what": "winner, open race",
+     "time": "3:27:35"
+    }
+   ],
+   "note": "The line starts where the race proper did, after a neutralised ride out from Consett rugby club at 13:30. The roads are put together from the organiser's description, so the exact place of kilometre zero and the lanes of the run back to Castleside are approximate."
+  },
+  "climb": 2490,
+  "high": 500,
+  "steepest": 0.195,
+  "start": [
+   -1.91952,
+   54.8176
+  ]
+ },
+ {
+  "id": "worlds-2019-men",
+  "name": "Unofficial · World Championships 2019, men's road race",
+  "where": "Leeds to Harrogate, Yorkshire",
+  "blurb": "The world title race that Yorkshire's weather rewrote. Heavy rain cut out Buttertubs and Grinton Moor on the morning of the race, so the riders went over Kidstones Pass, straight down Wensleydale and back to Harrogate for nine laps of a hard, twisting town circuit.",
+  "kind": "ride",
+  "km": 265.3,
+  "region": "Yorkshire Dales",
+  "difficulty": 5,
+  "collection": "Bike races",
+  "race": {
+   "event": "UCI Road World Championships",
+   "year": 2019,
+   "date": "2019-09-29",
+   "start": "09:00",
+   "km": 260.7,
+   "sport": "cycling",
+   "laps": 9,
+   "results": [
+    {
+     "who": "Mads Pedersen",
+     "what": "world champion",
+     "time": "6:27:28"
+    }
+   ],
+   "note": "The course as raced, not the 284.5 km that was planned. Starts on Cookridge Lane, about where the 10.5 km rolling start from Leeds ended. The way round Ripon and into Harrogate follows the 2014 Tour de France stage, which the race copied."
+  },
+  "climb": 4268,
+  "high": 425,
+  "steepest": 0.194,
+  "start": [
+   -1.617997,
+   53.865408
+  ]
+ },
+ {
+  "id": "worlds-2019-women",
+  "name": "Unofficial · World Championships 2019, women's road race",
+  "where": "Bradford to Harrogate, Yorkshire",
+  "blurb": "North from Bradford over Norwood Edge and up Nidderdale to the wall out of Lofthouse, where Annemiek van Vleuten rode away with about 100 km left. The course then drops to Masham and Ripon, and ends with three laps of the Harrogate circuit.",
+  "kind": "ride",
+  "km": 150.5,
+  "region": "Yorkshire Dales",
+  "difficulty": 4,
+  "collection": "Bike races",
+  "race": {
+   "event": "UCI Road World Championships",
+   "year": 2019,
+   "date": "2019-09-28",
+   "start": "11:40",
+   "km": 149.4,
+   "sport": "cycling",
+   "laps": 3,
+   "results": [
+    {
+     "who": "Annemiek van Vleuten",
+     "what": "world champion",
+     "time": "4:06:05"
+    }
+   ],
+   "note": "Starts in Shipley, where the rolling start from Bradford ended. Every village is from the route description, but the roads between Ripon and Bishop Thornton, and from Hampsthwaite into Harrogate, are the likely ones: no source names them."
+  },
+  "climb": 2703,
+  "high": 428,
+  "steepest": 0.191,
+  "start": [
+   -1.775307,
+   53.835528
+  ]
+ }
+]

@@ -1,0 +1,139 @@
+{
+ "id": "ryedale-grand-prix",
+ "name": "Ryedale Grand Prix",
+ "where": "Ampleforth Abbey, Oulston, Yearsley and Gilling, North Yorkshire",
+ "kind": "ride",
+ "region": "North York Moors",
+ "collection": "Annual bike races",
+ "difficulty": 4,
+ "blurb": "Narrow, hedged lanes over the Howardian Hills. Three long laps go out to Oulston and back over Milking Hill, five short ones cut straight across to Yearsley, and every lap finishes on the drive that climbs through the grounds of Ampleforth Abbey.",
+ "half": 2.4,
+ "race": {
+  "event": "Ryedale Grasscrete Grand Prix",
+  "year": 2022,
+  "date": "2022-08-21",
+  "start": "14:00",
+  "km": 161.9,
+  "sport": "cycling",
+  "laps": 8,
+  "results": [
+   {
+    "who": "Alexander Richardson",
+    "what": "winner, men's race",
+    "time": "3:57:38"
+   }
+  ],
+  "note": "The start is put on the finish line, so the first lap includes the neutralised stretch into Ampleforth that the 161.9 km leaves out. The roads follow the race's own time chart, which was published for a later edition with the same distances. The line's exact place on the Abbey drive is approximate."
+ },
+ "parts": [
+  {
+   "via": [
+    [-1.08352, 54.198],
+    [-1.0843, 54.2],
+    [-1.0864, 54.2018],
+    [-1.0859, 54.2027],
+    [-1.0959, 54.2028],
+    [-1.105, 54.2014],
+    [-1.1073, 54.2],
+    [-1.1056, 54.1969],
+    [-1.1121, 54.1941],
+    [-1.1218, 54.1911],
+    [-1.1218, 54.1856],
+    [-1.1171, 54.1803],
+    [-1.1134, 54.1785],
+    [-1.1166, 54.1727],
+    [-1.1087, 54.1692],
+    [-1.1064, 54.1673],
+    [-1.1139, 54.1679],
+    [-1.1357, 54.166],
+    [-1.1504, 54.1666],
+    [-1.1606, 54.1665],
+    [-1.1629, 54.1597],
+    [-1.1569, 54.1482],
+    [-1.1454, 54.1474],
+    [-1.1328, 54.1554],
+    [-1.1193, 54.1568],
+    [-1.1063, 54.1618],
+    [-1.1014, 54.1632],
+    [-1.0968, 54.1633],
+    [-1.0771, 54.1589],
+    [-1.0798, 54.1665],
+    [-1.0724, 54.1715],
+    [-1.0537, 54.1756],
+    [-1.0553, 54.1803],
+    [-1.0586, 54.1842],
+    [-1.062, 54.1845],
+    [-1.0796, 54.1844],
+    [-1.08, 54.1901],
+    [-1.0796, 54.1929],
+    [-1.0817, 54.1959],
+    [-1.08352, 54.198]
+   ],
+   "times": 3,
+   "router": "ways"
+  },
+  {
+   "via": [
+    [-1.08352, 54.198],
+    [-1.0843, 54.2],
+    [-1.0864, 54.2018],
+    [-1.0859, 54.2027],
+    [-1.0959, 54.2028],
+    [-1.105, 54.2014],
+    [-1.1073, 54.2],
+    [-1.1056, 54.1969],
+    [-1.1121, 54.1941],
+    [-1.1218, 54.1911],
+    [-1.1218, 54.1856],
+    [-1.1171, 54.1803],
+    [-1.1134, 54.1785],
+    [-1.1166, 54.1727],
+    [-1.1087, 54.1692],
+    [-1.1064, 54.1673],
+    [-1.1014, 54.1632],
+    [-1.0968, 54.1633],
+    [-1.0771, 54.1589],
+    [-1.0798, 54.1665],
+    [-1.0724, 54.1715],
+    [-1.0537, 54.1756],
+    [-1.0553, 54.1803],
+    [-1.0586, 54.1842],
+    [-1.062, 54.1845],
+    [-1.0796, 54.1844],
+    [-1.08, 54.1901],
+    [-1.0796, 54.1929],
+    [-1.0817, 54.1959],
+    [-1.08352, 54.198]
+   ],
+   "times": 5,
+   "router": "ways"
+  }
+ ],
+ "segments": [
+  [
+   "Yearsley Moor Bank",
+   [-1.1171, 54.1803],
+   [-1.1087, 54.1692],
+   "The North Moor Lane climb, 1.5 km at 6.7%, on both circuits"
+  ],
+  [
+   "Milking Hill",
+   [-1.13434, 54.15384],
+   [-1.1193, 54.1568],
+   "From the River Foss, 1.1 km at 7.9% and over 15% at one point, on the long lap only"
+  ],
+  [
+   "Abbey drive",
+   [-1.07935, 54.19051],
+   [-1.0829, 54.1964],
+   "Up to the finish line, which is about halfway up a 2 km climb at 4%"
+  ]
+ ],
+ "sources": [
+  "https://thebritishcontinental.co.uk/2022/08/20/2022-ryedale-grasscrete-grand-prix-preview/",
+  "https://thebritishcontinental.co.uk/2022/08/21/2022-ryedale-grasscrete-grand-prix-race-report-and-results/",
+  "https://www.bcyorkshire.co.uk/timings/",
+  "https://www.bcyorkshire.co.uk/ryedale-grand-prix/",
+  "https://thebritishcontinental.co.uk/2026/08/14/2026-north-yorkshire-grand-prix-preview-and-startlists/"
+ ]
+}

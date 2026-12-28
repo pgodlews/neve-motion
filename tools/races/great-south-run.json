@@ -1,0 +1,378 @@
+{
+ "id": "great-south-run",
+ "name": "Great South Run",
+ "where": "Portsmouth and Southsea",
+ "kind": "run",
+ "region": "Hampshire",
+ "collection": "Road running races",
+ "difficulty": 1,
+ "blurb": "Ten flat miles round Portsmouth. From the seafront at Southsea through Old Portsmouth to the Historic Dockyard, the Guildhall and the museum, then out to Eastney and home along the front with the wind off the Solent.",
+ "half": 3.5,
+ "race": {
+  "event": "Great South Run",
+  "year": 2026,
+  "date": "2026-10-18",
+  "start": "10:35",
+  "km": 16.1,
+  "sport": "running",
+  "results": [
+   {
+    "who": "Kadar Omar",
+    "what": "men's winner",
+    "time": "47:26"
+   },
+   {
+    "who": "Hannah Irwin",
+    "what": "women's winner",
+    "time": "53:34"
+   },
+   {
+    "who": "Joseph Ebuya",
+    "what": "men's course record, 2010",
+    "time": "45:15"
+   },
+   {
+    "who": "Eilish McColgan",
+    "what": "women's course record, 2021",
+    "time": "50:43"
+   }
+  ],
+  "note": "Pieced together from descriptions of the course and its landmarks, so some street choices in the middle are a best guess. The race runs through the Historic Dockyard, which is private, so the line stays outside its gate on The Hard."
+ },
+ "parts": [
+  {
+   "via": [
+    [
+     -1.091399,
+     50.780453
+    ],
+    [
+     -1.093295,
+     50.780855
+    ],
+    [
+     -1.099696,
+     50.7852
+    ],
+    [
+     -1.099758,
+     50.786238
+    ],
+    [
+     -1.098583,
+     50.787359
+    ],
+    [
+     -1.098957,
+     50.788198
+    ],
+    [
+     -1.101297,
+     50.789064
+    ],
+    [
+     -1.103506,
+     50.790323
+    ],
+    [
+     -1.10156,
+     50.791269
+    ],
+    [
+     -1.099742,
+     50.792538
+    ],
+    [
+     -1.101808,
+     50.793887
+    ],
+    [
+     -1.102928,
+     50.794482
+    ],
+    [
+     -1.103504,
+     50.796275
+    ],
+    [
+     -1.1047,
+     50.796784
+    ],
+    [
+     -1.106224,
+     50.798325
+    ],
+    [
+     -1.106392,
+     50.799418
+    ],
+    [
+     -1.105353,
+     50.79968
+    ],
+    [
+     -1.09704,
+     50.799906
+    ],
+    [
+     -1.094824,
+     50.800447
+    ],
+    [
+     -1.094423,
+     50.800108
+    ],
+    [
+     -1.092682,
+     50.800249
+    ],
+    [
+     -1.092355,
+     50.80016
+    ],
+    [
+     -1.090922,
+     50.799835
+    ]
+   ]
+  },
+  {
+   "via": [
+    [
+     -1.090922,
+     50.799835
+    ],
+    [
+     -1.091187,
+     50.798921
+    ],
+    [
+     -1.091379,
+     50.798337
+    ],
+    [
+     -1.09144,
+     50.797994
+    ],
+    [
+     -1.089325,
+     50.79736
+    ],
+    [
+     -1.08868,
+     50.795759
+    ],
+    [
+     -1.086237,
+     50.795026
+    ],
+    [
+     -1.079911,
+     50.795176
+    ]
+   ]
+  },
+  {
+   "via": [
+    [
+     -1.079911,
+     50.795176
+    ],
+    [
+     -1.079833,
+     50.794813
+    ],
+    [
+     -1.086289,
+     50.794982
+    ],
+    [
+     -1.088927,
+     50.795254
+    ],
+    [
+     -1.094324,
+     50.795444
+    ],
+    [
+     -1.095573,
+     50.794535
+    ],
+    [
+     -1.096152,
+     50.792915
+    ],
+    [
+     -1.09584,
+     50.791348
+    ],
+    [
+     -1.099343,
+     50.79261
+    ],
+    [
+     -1.10156,
+     50.791269
+    ],
+    [
+     -1.103506,
+     50.790323
+    ],
+    [
+     -1.101297,
+     50.789064
+    ],
+    [
+     -1.098957,
+     50.788198
+    ],
+    [
+     -1.096701,
+     50.78684
+    ],
+    [
+     -1.095214,
+     50.785928
+    ],
+    [
+     -1.094091,
+     50.785276
+    ],
+    [
+     -1.091688,
+     50.783613
+    ],
+    [
+     -1.088747,
+     50.782789
+    ],
+    [
+     -1.084453,
+     50.780197
+    ],
+    [
+     -1.081133,
+     50.779455
+    ]
+   ]
+  },
+  {
+   "via": [
+    [
+     -1.081133,
+     50.779455
+    ],
+    [
+     -1.075565,
+     50.779651
+    ],
+    [
+     -1.072593,
+     50.781734
+    ],
+    [
+     -1.070522,
+     50.782322
+    ],
+    [
+     -1.069126,
+     50.782347
+    ],
+    [
+     -1.060531,
+     50.782594
+    ],
+    [
+     -1.059929,
+     50.783987
+    ],
+    [
+     -1.058302,
+     50.783899
+    ],
+    [
+     -1.056725,
+     50.786702
+    ],
+    [
+     -1.047737,
+     50.788734
+    ],
+    [
+     -1.044908,
+     50.788141
+    ],
+    [
+     -1.04511,
+     50.785754
+    ],
+    [
+     -1.053811,
+     50.783941
+    ],
+    [
+     -1.06038,
+     50.782174
+    ],
+    [
+     -1.075687,
+     50.779472
+    ],
+    [
+     -1.081133,
+     50.779455
+    ],
+    [
+     -1.088726,
+     50.779944
+    ]
+   ]
+  }
+ ],
+ "segments": [
+  [
+   "Old Portsmouth",
+   [
+    -1.10351,
+    50.79032
+   ],
+   [
+    -1.09974,
+    50.79254
+   ],
+   "Up the High Street past the cathedral at the end of the first mile"
+  ],
+  [
+   "Queen Street",
+   [
+    -1.10535,
+    50.79968
+   ],
+   [
+    -1.09704,
+    50.79991
+   ],
+   "Away from the dockyard towards the city centre, just after the second mile"
+  ],
+  [
+   "The last two miles",
+   [
+    -1.04511,
+    50.78575
+   ],
+   [
+    -1.08873,
+    50.77994
+   ],
+   "West along the seafront from Eastney, open to whatever wind is blowing"
+  ]
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Great_South_Run",
+  "https://www.visitportsmouth.co.uk/blog/post/taking-part-in-the-great-south-run-stay-longer-and-discover-more/",
+  "https://www.maximummileagecoaching.com/race-guides/great-south-run",
+  "https://www.findyouredge.app/news/great-south-run-amsterdam-marathon-2026-results",
+  "https://runabc.co.uk/aj-bell-great-south-run-preview-2026",
+  "https://13milers.com/races/great-south-run"
+ ]
+}

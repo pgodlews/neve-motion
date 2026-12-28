@@ -1,0 +1,75 @@
+#track {
+  padding: 0; width: min(1160px, 96vw); height: min(760px, 94dvh);
+  max-height: none; max-width: none; background: #10212b; color: var(--ink);
+  border: 1px solid #ffffff36; border-radius: 20px; box-shadow: 0 20px 88px #0007;
+}
+#track[open] { display: grid; grid-template-columns: min(350px, 39vw) 1fr; }
+#track::backdrop { background: #05101ac2; }
+.track-panel {
+  display: flex; flex-direction: column; min-height: 0; padding: 20px;
+  background: linear-gradient(155deg,#1b303d,#0d1c26); overflow: auto;
+}
+.track-top, .track-tools, #track-pins li { display: flex; align-items: center; gap: 6px; }
+.track-top { justify-content: space-between; margin-bottom: 18px; }
+.track-top h2 { font-size: 1.55rem; margin: 0; letter-spacing: -.03em; }
+#track button:not(.go) { backdrop-filter: none; }
+#track button:disabled { opacity: .38; cursor: default; }
+#track-close, #track-pins button, .track-tools button {
+  background: transparent; padding: 0; border: 0; color: var(--dim); min-width: 28px; min-height: 34px;
+}
+#track-close { font-size: 1.65rem; }
+#track button:not(.go):enabled:hover { color: var(--hot); }
+#track input {
+  width: 100%; min-width: 0; color: var(--ink); background: #08161f; padding: 10px 12px;
+  font: inherit; border: 1px solid #ffffff38; border-radius: 9px;
+}
+#track input::placeholder { color: #acbeca; }
+.track-search { position: relative; }
+.track-search label { display: block; margin-bottom: 7px; font-size: .9rem; font-weight: 600; color: var(--hot); }
+#track-matches {
+  position: absolute; left: 0; right: 0; top: 100%; z-index: 2; padding: 6px;
+  max-height: min(245px, 33dvh); overflow: auto; font-size: .86rem; color: var(--dim);
+  background: #091721; border-radius: 8px; box-shadow: 0 14px 18px #0005;
+}
+#track-matches button { width: 100%; text-align: left; border: none; }
+.track-tools { margin-top: 16px; gap: 14px; font-size: .86rem; }
+.track-tools strong { margin-right: auto; }
+#track-pins { flex: 1; min-height: 60px; overflow: auto; padding: 0; margin: 0; scrollbar-width: thin; }
+#track-pins li { border-top: 1px solid var(--line); padding: 6px 0; }
+#track-pins li.moving { background: #ffca4620; }
+#track-pins button { font-size: 1.15rem; }
+#track-pins button:first-of-type {
+  flex: 1; text-align: left; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+  min-width: 0; color: var(--ink); font-size: .92rem; margin-left: 3px;
+}
+#track-pins small { display: block; color: var(--dim); }
+#track .track-dot {
+  width: 26px; height: 26px; flex: none; border-radius: 50%; border: 2px solid #10212b;
+  display: grid; place-items: center; color: #0c1b23; font: bold 13px system-ui; background: var(--hot);
+  box-shadow: 0 0 0 1px #fffe, 0 3px 6px #0004;
+}
+#track .track-dot.start { background: #8fe2c2; }
+#track .track-dot.finish { color: white; background: #173950; }
+.track-bottom { margin-top: 12px; border-top: 1px solid var(--line); }
+#track-state { font-size: .89rem; margin: 12px 0; max-height: 6.1em; overflow: auto; }
+#track-retry { margin-bottom: 10px; }
+#track-save { width: 100%; margin-top: 9px; }
+.track-credit { text-align: center; font-size: .76rem; color: var(--dim); margin: 12px 0 0; }
+.track-credit a { color: inherit; }
+.track-canvas { position: relative; min-height: 0; }
+#track-map { position: absolute; inset: 0; cursor: crosshair; background: #b9d6dc; }
+#track-fit, #track-map-error { z-index: 500; position: absolute; right: 12px; top: 12px; background: #10212b; }
+#track-map-error { top: auto; bottom: 26px; left: 12px; font-size: .86rem; padding: 8px; }
+@media (max-width: 730px) {
+  #track[open] { grid-template-columns: 1fr; grid-template-rows: 38dvh 1fr; border-radius: 0; width: 100%; height: 100dvh; }
+  .track-canvas { grid-row: 1; }
+  .track-panel { padding: 10px 16px; }
+  .track-top, .track-search label { margin-bottom: 4px; }
+  .track-top h2 { font-size: 1.25rem; }
+  .track-tools, .track-bottom { margin-top: 4px; }
+  #track-state, .track-credit { margin: 6px 0; }
+  #track input, #track-save { padding: 8px; font-size: 16px; }
+  #track-pins { min-height: 94px; }
+  #track-pins li { padding: 3px 0; }
+  #track-pins:empty { min-height: 0; }
+}

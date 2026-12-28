@@ -1,0 +1,17 @@
+{
+ "id": "pea-royd-lane",
+ "name": "Pea Royd Lane",
+ "where": "Stocksbridge, South Yorkshire",
+ "kind": "ride",
+ "region": "Pennines",
+ "collection": "Hill climbs",
+ "difficulty": 4,
+ "blurb": "A narrow, rough lane that climbs from the steelworks at Stocksbridge to the hilltop at Hunshelf, with hardly a gentle metre. It held the National Hill Climb Championship in 2009, 2014 and 2018.",
+ "half": 2.4,
+ "race": {"event": "National Hill Climb Championship", "year": 2018, "date": "2018-10-28", "km": 0.7, "sport": "cycling",
+          "results": [{"who": "Andrew Feather", "what": "men's champion", "time": "2:18.8"},
+                      {"who": "Fiona Burnie", "what": "women's champion", "time": "3:05.8"}]},
+ "via": [[-1.59084, 53.48396], [-1.59344, 53.48506], [-1.59291, 53.48571], [-1.5909, 53.48653], [-1.58917, 53.48847], [-1.59023, 53.49044]],
+ "segments": [["Pea Royd Lane", [-1.594399, 53.485867], [-1.590403, 53.489815], "about 700 m at 14%, with ramps over 20%"]],
+ "sources": ["https://www.cyclingtimetrials.org.uk/courses/801-ohc-9-pea-royd-lane", "https://www.cyclingtimetrials.org.uk/events/24959-pea-royd-lane-hill-climb", "https://www.cyclingweekly.com/news/racing/british-racing/fiona-burnie-andrew-feather-crowned-british-national-hill-climb-champions-398492", "https://cyclinguphill.com/national-hill-climb/championship/", "https://cyclinguphill.com/national-hill-climb/women/", "https://en.wikipedia.org/wiki/British_National_Hill_Climb_Championships"]
+}

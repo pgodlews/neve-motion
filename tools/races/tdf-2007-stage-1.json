@@ -1,0 +1,481 @@
+{
+ "id": "tdf-2007-stage-1",
+ "name": "Tour de France 2007, Stage 1",
+ "where": "Greenwich to Canterbury",
+ "kind": "ride",
+ "region": "Kent",
+ "collection": "Bike races",
+ "difficulty": 4,
+ "blurb": "Out of Greenwich along the Thames to Gravesend and the Medway towns, over Blue Bell Hill to Maidstone, then through Tonbridge, Tunbridge Wells and the Weald. After Tenterden and Ashford comes the climb of Farthing Common and the long Roman road into Canterbury.",
+ "half": 3,
+ "race": {
+  "event": "Tour de France",
+  "year": 2007,
+  "date": "2007-07-08",
+  "start": "11:00",
+  "km": 203,
+  "sport": "cycling",
+  "laps": null,
+  "results": [
+   {
+    "who": "Robbie McEwen",
+    "what": "stage winner",
+    "time": "4:39:01"
+   },
+   {
+    "who": "Tom Boonen",
+    "what": "second"
+   }
+  ],
+  "note": "Built from the organiser's timetable, which lists places and road numbers. The line starts at Greenwich, where the 203 km began, without the roll-out from central London. The lanes between Goudhurst and Tenterden and south of Ashford are the likeliest ones. Galley Hill Road in Swanscombe is no longer mapped as a through road: about 640 m there is a straight line."
+ },
+ "parts": [
+  {
+   "router": "road",
+   "via": [
+    [
+     -0.00465,
+     51.48234
+    ],
+    [
+     0.00368,
+     51.48487
+    ],
+    [
+     0.05233,
+     51.49262
+    ],
+    [
+     0.09463,
+     51.48699
+    ],
+    [
+     0.13012,
+     51.48147
+    ],
+    [
+     0.15992,
+     51.48514
+    ],
+    [
+     0.19189,
+     51.45991
+    ],
+    [
+     0.20007,
+     51.45616
+    ],
+    [
+     0.22491,
+     51.44314
+    ],
+    [
+     0.28071,
+     51.44901
+    ]
+   ]
+  },
+  {
+   "router": "ways",
+   "via": [
+    [
+     0.28071,
+     51.44901
+    ],
+    [
+     0.30599,
+     51.45058
+    ],
+    [
+     0.30911,
+     51.45006
+    ]
+   ]
+  },
+  {
+   "router": "ways",
+   "via": [
+    [
+     0.31832,
+     51.45026
+    ],
+    [
+     0.33717,
+     51.44226
+    ]
+   ]
+  },
+  {
+   "router": "road",
+   "via": [
+    [
+     0.33717,
+     51.44226
+    ],
+    [
+     0.38509,
+     51.43897
+    ],
+    [
+     0.43468,
+     51.41953
+    ],
+    [
+     0.47586,
+     51.40572
+    ],
+    [
+     0.50002,
+     51.40092
+    ],
+    [
+     0.54526,
+     51.39433
+    ]
+   ]
+  },
+  {
+   "router": "ways",
+   "via": [
+    [
+     0.54526,
+     51.39433
+    ],
+    [
+     0.53359,
+     51.39194
+    ],
+    [
+     0.52763,
+     51.37921
+    ]
+   ]
+  },
+  {
+   "router": "road",
+   "via": [
+    [
+     0.52763,
+     51.37921
+    ],
+    [
+     0.50943,
+     51.38171
+    ],
+    [
+     0.51772,
+     51.28776
+    ],
+    [
+     0.49791,
+     51.26838
+    ],
+    [
+     0.47013,
+     51.26346
+    ],
+    [
+     0.4474,
+     51.25528
+    ],
+    [
+     0.38044,
+     51.25504
+    ],
+    [
+     0.33803,
+     51.22374
+    ],
+    [
+     0.27528,
+     51.196
+    ],
+    [
+     0.26688,
+     51.18671
+    ],
+    [
+     0.25721,
+     51.16048
+    ],
+    [
+     0.25994,
+     51.15598
+    ],
+    [
+     0.26696,
+     51.13222
+    ],
+    [
+     0.31494,
+     51.14783
+    ],
+    [
+     0.34911,
+     51.16507
+    ]
+   ]
+  },
+  {
+   "router": "ways",
+   "via": [
+    [
+     0.34911,
+     51.16507
+    ],
+    [
+     0.36971,
+     51.1513
+    ],
+    [
+     0.39932,
+     51.15079
+    ],
+    [
+     0.42778,
+     51.13934
+    ],
+    [
+     0.45124,
+     51.11085
+    ],
+    [
+     0.46386,
+     51.11434
+    ]
+   ]
+  },
+  {
+   "router": "road",
+   "via": [
+    [
+     0.46386,
+     51.11434
+    ],
+    [
+     0.55981,
+     51.10901
+    ],
+    [
+     0.56616,
+     51.10405
+    ],
+    [
+     0.62502,
+     51.09942
+    ],
+    [
+     0.6724,
+     51.06942
+    ]
+   ]
+  },
+  {
+   "router": "ways",
+   "via": [
+    [
+     0.6724,
+     51.06942
+    ],
+    [
+     0.68827,
+     51.06862
+    ],
+    [
+     0.69312,
+     51.08311
+    ],
+    [
+     0.71185,
+     51.10349
+    ],
+    [
+     0.75218,
+     51.12608
+    ],
+    [
+     0.7919,
+     51.1203
+    ],
+    [
+     0.81829,
+     51.13406
+    ],
+    [
+     0.82332,
+     51.1377
+    ],
+    [
+     0.8567,
+     51.15207
+    ],
+    [
+     0.87647,
+     51.15053
+    ],
+    [
+     0.87531,
+     51.14684
+    ],
+    [
+     0.87453,
+     51.14252
+    ],
+    [
+     0.8749,
+     51.13536
+    ],
+    [
+     0.87311,
+     51.13282
+    ],
+    [
+     0.86761,
+     51.12711
+    ],
+    [
+     0.86226,
+     51.11848
+    ],
+    [
+     0.9316,
+     51.12042
+    ],
+    [
+     0.9419,
+     51.12259
+    ],
+    [
+     0.98827,
+     51.10756
+    ],
+    [
+     1.01587,
+     51.09037
+    ],
+    [
+     1.02958,
+     51.08785
+    ],
+    [
+     1.04356,
+     51.11569
+    ]
+   ]
+  },
+  {
+   "router": "road",
+   "via": [
+    [
+     1.04356,
+     51.11569
+    ],
+    [
+     1.04886,
+     51.13336
+    ],
+    [
+     1.05375,
+     51.1796
+    ],
+    [
+     1.06942,
+     51.23702
+    ],
+    [
+     1.08668,
+     51.25706
+    ],
+    [
+     1.08924,
+     51.27064
+    ],
+    [
+     1.07241,
+     51.27912
+    ]
+   ]
+  }
+ ],
+ "segments": [
+  [
+   "Gillingham sprint",
+   [
+    0.54526,
+    51.39433
+   ],
+   [
+    0.54012,
+    51.39238
+   ],
+   "First sprint of the day, won by David Millar"
+  ],
+  [
+   "Teston sprint",
+   [
+    0.45244,
+    51.25859
+   ],
+   [
+    0.44212,
+    51.25398
+   ],
+   "Second sprint, also won by David Millar"
+  ],
+  [
+   "Côte de Southborough",
+   [
+    0.25782,
+    51.17563
+   ],
+   [
+    0.25721,
+    51.16048
+   ],
+   "Category 4 climb on the A26 from Tonbridge"
+  ],
+  [
+   "Côte de Goudhurst",
+   [
+    0.44732,
+    51.10928
+   ],
+   [
+    0.4624,
+    51.11409
+   ],
+   "Category 4 climb into the village on the A262"
+  ],
+  [
+   "Tenterden sprint",
+   [
+    0.67823,
+    51.06585
+   ],
+   [
+    0.68891,
+    51.06886
+   ],
+   "Third sprint, won by Aleksandr Kuschynski"
+  ],
+  [
+   "Côte de Farthing Common",
+   [
+    1.04135,
+    51.10705
+   ],
+   [
+    1.04886,
+    51.13336
+   ],
+   "Category 4, the last climb of the stage"
+  ]
+ ],
+ "sources": [
+  "http://www.cyclingrevealed.com/TdF/TdF07_web/Daily_TdF07_preview1.htm",
+  "https://www.cyclingweekly.com/news/latest-news/tour-de-france-stage-one-info-89732",
+  "https://www.kentonline.co.uk/kent/news/the-day-the-tour-de-france-came-to-kent-225630/",
+  "https://en.wikipedia.org/wiki/2007_Tour_de_France,_Prologue_to_Stage_10",
+  "https://www.cyclingnews.com/races/tour-de-france-2007/stage-1/results/"
+ ]
+}

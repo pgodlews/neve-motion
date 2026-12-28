@@ -1,0 +1,17 @@
+{
+ "id": "peaslows",
+ "name": "Peaslows",
+ "where": "Chapel-en-le-Frith to Sparrowpit, Derbyshire",
+ "kind": "ride",
+ "region": "Peak District",
+ "collection": "Hill climbs",
+ "difficulty": 4,
+ "blurb": "A nearly straight lane from Black Brook up to the ridge at Sparrowpit, steady and steep nearly all the way. It decided the National Hill Climb Championship in 1945 and 1964, and club races still use the lower half.",
+ "half": 2.4,
+ "race": {"event": "National Hill Climb Championship", "year": 1964, "km": 1.625, "sport": "cycling",
+          "note": "The 1964 start and finish lines are not recorded in the sources read. The segment follows the full climb as Cycling Weekly measures it, 1,625 m from the Black Brook bridge to the brow. The present club course, J9/1, stops after 980 yards.",
+          "results": [{"who": "Eric Wilson", "what": "champion", "time": "4:49"}]},
+ "via": [[-1.8992, 53.32578], [-1.89734, 53.32367], [-1.89558, 53.3235], [-1.88505, 53.32406], [-1.87703, 53.32404], [-1.87076, 53.32324], [-1.86703, 53.32319]],
+ "segments": [["Peaslows", [-1.896517, 53.323174], [-1.872549, 53.323665], "1.6 km at 10.6%"]],
+ "sources": ["https://www.cyclingweekly.com/news/latest-news/hill-climb-country-taking-derbyshires-seven-national-hill-climb-ascents-399048", "https://www.cyclingtimetrials.org.uk/courses/676-j-9-1-peaslows", "https://www.cyclingtimetrials.org.uk/events/26808-peaslows-hill-climb", "https://cyclinguphill.com/national-hill-climb/championship/", "https://en.wikipedia.org/wiki/British_National_Hill_Climb_Championships"]
+}

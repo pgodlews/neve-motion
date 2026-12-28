@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Névé Motion</title><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23112128'/%3E%3Cpath d='M4 24l8-13 5 7 3-4 8 10z' fill='%23ffca46'/%3E%3C/svg%3E"><link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="studio.css">
+</head>
+<body class="loading">
+<canvas id="view" tabindex="0" aria-label="View of the road"></canvas>
+<section id="menu">
+  <header>
+    <h1><svg viewBox="0 0 48 30" aria-hidden="true"><path fill="currentColor" d="M0 27 20 2l9 12 6-7 13 20H37l-4-7-5 7-9-13L9 27Z"/></svg>Névé <span>Motion</span></h1>
+    <button id="forecast" aria-label="Choose weather">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path id="conditions"/></svg><span></span>
+    </button>
+  </header>
+  <div class="tabs" role="tablist">
+    <button role="tab" data-tab="road" aria-selected="true">Route</button><button role="tab" data-tab="day">Weather</button><button role="tab" data-tab="you">You</button><button role="tab" data-tab="kit">Devices</button><button role="tab" data-tab="room">Friends</button><button role="tab" data-tab="past">Rides</button>
+  </div>
+  <div class="pane" data-pane="road">
+    <div id="route">
+      <div class="route-chooser">
+        <span id="region"></span>
+        <button id="browse" aria-controls="roads" aria-expanded="false">Change route <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+      </div>
+      <h2>Loading</h2><p class="where"></p>
+      <p class="blurb"></p>
+      <div class="facts"></div>
+      <canvas id="elevation" width="840" height="216" role="img" aria-label="Elevation along the route"></canvas>
+      <details id="timings"><summary>Timed sections</summary><ul id="climbs"></ul></details>
+      <p id="race" class="note" hidden></p><p id="rival" class="note" hidden><span></span> <button class="quiet" data-do="norival">Stop racing it</button></p></div>
+    <div id="roads" hidden><div class="route-chooser"><button id="back"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg>Back to route</button>
+        <button id="create-track" aria-haspopup="dialog" aria-controls="track">＋ Create track</button>
+      </div><div id="shelf" role="tablist" hidden><button role="tab" data-shelf="roads">Roads and climbs</button><button role="tab" data-shelf="races">Races</button></div>
+      <p class="note" id="race-notice" hidden>Unofficial courses, rebuilt as closely as we could from OpenStreetMap and other public sources. No affiliation with or endorsement by race organisers, teams or athletes. <a href="https://github.com/pgodlews/neve-motion/issues" target="_blank" rel="noopener noreferrer">Report a course error</a>.</p>
+      <div id="roadlist"></div>
+      <p class="drop"><label class="file">Import a GPX, TCX, FIT or KML file<input id="file" type="file" accept=".gpx,.tcx,.fit,.kml,.gz"></label><span id="filemsg" role="status"></span></p></div>
+  </div>
+  <div class="pane" data-pane="day" hidden><fieldset id="days"><legend>Ride it in the weather of</legend></fieldset>
+    <section id="solar">
+      <label for="sun-hour">Sun at the start <output id="sun-time"></output></label>
+      <canvas width="800" height="212" id="sun-track" aria-hidden="true"></canvas>
+      <input id="sun-hour" type="range" min="0" max="1439" step="1">
+      <p id="sun-angle"></p>
+      <p class="note" id="wx-note" hidden>Weather unavailable. Using sample conditions.</p>
+    </section>
+  </div>
+  <div class="pane" data-pane="you" hidden>
+    <button id="customise" aria-haspopup="dialog" aria-controls="studio">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3 2 7l3 5 2-1v10h10V11l2 1 3-5-6-4a4 4 0 0 1-8 0Z"/></svg>
+      Customise rider &amp; bike<i></i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+    </button>
+    <div class="form">
+      <label>Name<input id="me-name" maxlength="20" placeholder="Shown to friends" autocomplete="nickname"></label>
+      <label>You<span><input id="me-mass" type="number" min="35" max="160" step="0.5"> kg</span></label>
+      <label>Bike<span><input id="me-bike" type="number" min="5" max="30" step="0.1"> kg</span></label>
+      <label>Threshold power (FTP)<span><input id="me-ftp" type="number" min="60" max="500" step="5"> W</span></label>
+    </div>
+    <p class="label">Your own bike and rider</p><ul id="kits"></ul>
+    <p class="drop"><label class="file">Add a .glb model (with its .json, if it has one)<input id="kitfile" type="file" accept=".glb,.json,model/gltf-binary,application/json" multiple></label><span id="kitmsg" role="status"></span></p>
+    <p class="note">An open format that any 3D tool or AI model maker can write. <a href="kit-preview.html" target="_blank" rel="noopener">Try a file and get the template models</a>.</p>
+    <label class="check"><input id="me-pacers" type="checkbox"> Pacers to chase</label>
+    <label class="check"><input id="me-ghost" type="checkbox"> Ghost of my best time on each climb</label>
+    <label class="check"><input id="me-sound" type="checkbox"> Sound</label>
+    <p class="label">Badges</p><div id="badges"></div><p id="totals" class="facts"></p>
+  </div>
+  <div class="pane" data-pane="kit" hidden>
+    <p id="kit-none" class="note">Connect a trainer or power meter and your legs set the power. A smart trainer also gets harder on the climbs and easier on the way down. Works in Chrome and Edge.</p>
+    <div class="row"><button data-kit="trainer">Trainer · Bluetooth</button><button data-kit="heart">Heart rate · Bluetooth</button><button data-kit="power">Power meter · Bluetooth</button><button data-kit="treadmill">Treadmill · Bluetooth</button><button data-kit="footpod">Footpod · Bluetooth</button></div>
+    <details id="ant-setup"><summary>ANT+ stick</summary>
+      <p class="note">Use your own <a href="https://developer.garmin.com/ant-program/downloads/" target="_blank" rel="noopener">Garmin ANT+ network key</a>. It stays in memory until you reload or close this page.</p>
+      <label id="ant-entry">Network key <input id="ant-key" type="password" autocomplete="off" placeholder="16 hex digits" maxlength="32"></label>
+      <button data-kit="ant">Connect stick</button>
+    </details>
+    <ul id="devices"></ul><p id="kit-msg" role="status" class="note"></p>
+    <button id="cal-open" disabled>Calibrate trainer</button>
+    <p class="note" id="cal-summary" role="status"></p>
+    <label class="slider">How much of the hill the trainer gives you <output id="diff-out">100%</output><input id="me-diff" type="range" min="0" max="100" step="5"></label>
+    <label class="slider">Wind and drafting feel <output id="feel-out">50%</output><input id="me-feel" type="range" min="0" max="100" step="5"></label>
+    <label class="check"><input id="me-grade" type="checkbox"> Simulate wind and drafting through slope</label>
+    <p class="note">Try this if the pedals feel the same behind another rider. Incline-only trainers use it automatically. Both sliders affect only trainer resistance. The ride always uses the full gradient, wind and draft.</p>
+    <p class="note">On a run the treadmill or footpod only tells the app how fast you are going. Nothing is ever sent to a treadmill: the hills are shown, not felt, and a metre of belt is a metre of road.</p>
+    <p class="note"><button data-kit="sim" class="quiet">Try with a pretend trainer</button> <button data-kit="simrun" class="quiet">Try with a pretend treadmill</button></p>
+  </div>
+  <div class="pane" data-pane="room" hidden>
+    <p class="note">Everyone in the room can see your rider, position and speed. Heart rate stays in this browser. Changing routes leaves the room.</p>
+    <label class="check"><input id="share-power" type="checkbox" checked> Share power</label>
+    <label class="check"><input id="share-cadence" type="checkbox" checked> Share cadence</label>
+    <div id="room-off"><p class="note">Ride this road with friends. Start a room and send them the code, or type the code they sent you.</p>
+      <div class="row"><button id="room-new">Start a room</button><span class="or">or</span><input id="room-code" maxlength="5" placeholder="CODE" autocapitalize="characters" spellcheck="false" aria-label="Room code"><button id="room-join">Join</button></div></div>
+    <div id="room-on" hidden><p class="code"><b id="room-show"></b><button id="room-copy">Copy link</button><button id="room-leave" class="quiet">Leave</button></p><ul id="room-riders"></ul>
+      <div class="row"><button id="room-start">Count everyone in: 10 s</button></div></div>
+    <p id="room-msg" role="status" class="note"></p>
+  </div>
+  <div class="pane" data-pane="past" hidden>
+    <ul id="rides"></ul><p id="rides-none" class="note">No rides yet. Rides are recorded automatically. Come back here to replay a ride, race it or save a file.</p>
+    <p id="rides-msg" role="status" class="note"></p>
+    <p class="note">Replays use your current kit and show just your rider. Rides stay in this browser. Clearing this site's data takes them away.</p>
+  </div>
+  <div class="start">
+    <p id="ready" role="status">Loading the landscape</p>
+    <button id="go" class="go" disabled><span>Start riding</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></button>
+    <p id="hint">Use ↑ and ↓ to adjust power</p>
+  </div>
+</section>
+<dialog id="track" aria-labelledby="track-title"></dialog>
+<dialog id="studio" aria-labelledby="studio-heading"></dialog>
+<section id="pause" class="card" hidden><h2>Paused</h2><p id="pause-facts" class="facts"></p><div class="row"><button class="go" data-do="resume">Carry on <kbd>Enter</kbd></button><button data-do="photo">Save PNG <kbd>P</kbd></button><button data-do="end">End the ride</button></div></section>
+<section id="done" class="card" hidden>
+  <p class="kicker" id="done-kicker">Ride finished</p><h2 id="done-title"></h2>
+  <div id="done-nums" class="nums"></div><ul id="done-climbs"></ul><div id="done-badges"></div>
+  <div class="row"><button data-save="fit">Save .fit</button><button data-save="tcx">Save .tcx</button><button data-save="gpx">Save .gpx</button></div>
+  <p class="note">The file opens in Strava, Garmin Connect and intervals.icu as a virtual ride on the real road. <span id="done-kept"></span></p>
+  <div class="row"><button data-do="replay" id="watch">Replay</button><button class="go" data-do="again">Ride it again</button><button data-do="choose">Choose another road</button></div>
+</section>
+<section id="replay" aria-label="Ride replay" hidden>
+  <div class="replay-head"><strong>Replay</strong><span id="replay-road"></span><span id="replay-distance"></span><button data-do="exit" title="Exit replay (Esc)">Exit</button></div>
+  <div class="timeline">
+    <button id="play" data-do="play" title="Play or pause (Space)">Pause</button>
+    <input id="seek" type="range" min="0" step="any" value="0" aria-label="Replay position">
+    <span id="replay-time"></span>
+  </div>
+  <div class="replay-tools">
+    <select id="rate" aria-label="Playback speed"><option value=".5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option><option value="4">4×</option></select>
+    <button data-do="view" title="Change camera (V)">View <kbd>V</kbd></button>
+    <button data-do="photo" title="Save a PNG photo (P)">Save PNG <kbd>P</kbd></button>
+    <button id="video" data-do="video" title="Save a silent clip of the replay, up to 5 minutes" hidden>Record video</button>
+  </div>
+</section>
+<div id="capture-msg" role="status"></div>
+<section id="hud" hidden>
+  <div id="sky"></div>
+  <div id="seg" hidden><div class="top"><b id="seg-name"></b><span id="seg-time"></span></div><div class="bar"><i id="seg-fill"></i><u id="seg-ghost"></u></div><div class="top"><span id="seg-left"></span><span id="seg-gap"></span></div></div>
+  <ol id="nearby"></ol>
+  <div id="say" role="status"></div><div id="toast" role="status"></div><div id="count" hidden></div>
+  <div id="instruments">
+  <div id="flags"><span id="next"></span><span id="draft" hidden>In the slipstream</span><span id="brake" hidden>Braking</span><span id="stall" hidden>Stopped: too steep for this power</span></div>
+  <div id="panel">
+    <div class="cells">
+      <div id="speed" class="big"><b>0</b><small>km/h</small></div>
+      <div id="power" class="big"><b>0</b><small>watts</small><i id="target"></i></div>
+      <div id="grade" class="big"><b>0</b><small>% slope</small></div>
+      <div id="cadence"><b>0</b><small>rpm</small></div>
+      <div id="heart"><b>–</b><small>bpm</small></div>
+      <div id="gear"><b>1</b><small>gear</small></div>
+      <div id="height"><b>0</b><small>altitude · m</small></div>
+      <div id="dist"><b>0</b><small>km</small></div>
+      <div id="time"><b>00:00</b><small>riding</small></div>
+    </div>
+    <div class="strips">
+      <div><span id="rise"></span><canvas id="ahead" width="460" height="96" aria-hidden="true"></canvas></div>
+      <canvas id="profile" width="1000" height="96" aria-label="Ride progress and gradient profile"></canvas>
+    </div>
+  </div>
+  </div>
+  <nav aria-label="Ride controls">
+    <button data-do="down" class="keys" aria-label="Decrease effort" title="Decrease effort"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button>
+    <button data-do="up" class="keys" aria-label="Increase effort" title="Increase effort"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></svg></button>
+    <button data-do="view" aria-label="View" title="Change camera (V)"><svg viewBox="0 0 24 24"><path d="M2 12Q12 -3 22 12Q12 27 2 12Z"/><circle cx="12" cy="12" r="3"/></svg><kbd>V</kbd></button>
+    <button data-do="photo" aria-label="Save PNG photo" title="Save PNG photo (P)"><svg viewBox="0 0 24 24"><path d="M3 7h4l2-3h6l2 3h4v13H3ZM16 13a4 4 0 1 1-8 0 4 4 0 1 1 8 0"/></svg><kbd>P</kbd></button>
+    <button data-do="bell" aria-label="Bell" title="Ring bell (B)"><svg viewBox="0 0 24 24"><path d="M5 14V9a7 7 0 1 1 14 0v5l2 3H3ZM10 20q2 3 4 0"/></svg><kbd>B</kbd></button>
+    <button data-do="mute" id="mute" aria-label="Sound" title="Toggle sound (M)"><svg viewBox="0 0 24 24"><path d="M3 9h4l6-5v16l-6-5H3ZM17 8q3 4 0 8m3-11q5 7 0 14"/></svg><kbd>M</kbd></button>
+    <button data-do="pause" aria-label="Pause" title="Pause (Esc)"><svg viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke-width="4"/></svg><kbd>Esc</kbd></button>
+  </nav>
+</section>
+<footer id="net"><details><summary>Data and credits</summary><div><span></span>
+<p id="region-credit" hidden></p>
+<p id="england-credit">Ground and treetops: Environment Agency 1 m LiDAR, 2022 composite. Contains Environment Agency information © Environment Agency copyright and/or database right 2022. All rights reserved. Distant ground: OS Terrain 50. Land cover: RPA Crop Map of England 2024. Contains OS data © Crown copyright and database right 2026. © Rural Payments Agency copyright and/or database right 2024. All rights reserved. <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3</a>. Woodland types from the <a href="https://www.arcgis.com/home/item.html?id=d62fd97664a64596844b9834c1737e46" target="_blank" rel="noopener">National Forest Inventory England 2024</a>. © Forestry Commission copyright. Contains Ordnance Survey data © Crown copyright and database right 2025.</p>
+<p>Road line, walls, buildings and water: © <a target="_blank" rel="noopener" href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> (<a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0</a>, <a href="routes/index.json" target="_blank" rel="noopener">route catalogue</a>). Custom tracks use the <a href="https://huggingface.co/datasets/pgodlews/neve-roads-england" target="_blank" rel="noopener">Névé Roads England graph</a> and settlement index (ODbL 1.0). Weather from <a target="_blank" rel="noopener" href="https://huggingface.co/datasets/pgodlews/neve-era5-land">Névé ERA5-Land</a> and <a href="https://huggingface.co/datasets/pgodlews/neve-era5">ERA5</a> (© 2026 Piotr Godlewski, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>). Contains modified Copernicus Climate Change Service information (1979–2026). Neither the European Commission nor ECMWF is responsible for any use of this information.</p>
+<p>UK rain from <a href="https://huggingface.co/datasets/pgodlews/neve-uk-rain-radar" target="_blank" rel="noopener">Névé radar packs</a>, sampled at the rider and interpolated between scans. Met Office UK Radar Observations © British Crown copyright, Met Office, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> from 21 December 2024. Earlier scans from <a href="https://catalogue.ceda.ac.uk/uuid/27dd6ffba67f667a18c62de5c3456350">Met Office (2003), 1 km Resolution UK Composite Rainfall Data from the Met Office Nimrod System, NCAS British Atmospheric Data Centre</a>. Contains Met Office public sector information © Crown copyright, OGL v3.</p>
+<p>Roads and elevations follow the selected datasets. Colours, individual clouds, tree and roof shapes are illustrative. Regional tree and building heights may be estimated. Not for navigation.</p></div></details></footer>
+<script type="module" src="js/main.js"></script>
+<dialog id="cal-dialog" aria-labelledby="cal-title">
+  <header><h2 id="cal-title">Trainer calibration</h2><button id="cal-close" aria-label="Close calibration">×</button></header>
+  <div id="cal-setup">
+    <select id="cal-trainer" aria-label="Trainer"></select>
+    <div id="cal-saved" hidden>
+      <label>Active profile<select id="cal-profile"></select></label>
+      <button id="cal-reset" class="quiet">Clear profiles</button>
+    </div>
+    <div class="cal-modes"><button id="cal-quick" aria-pressed="true">Quick</button><button id="cal-pro" aria-pressed="false">Pro</button></div>
+    <p id="cal-info"></p>
+    <p id="cal-instructions"></p>
+    <div class="form" id="cal-gear" hidden>
+      <label>Chainring teeth<input id="cal-front" type="number" min="15" max="80" step="1" placeholder="50" required></label>
+      <label>Rear cog teeth<input id="cal-rear" type="number" min="8" max="60" step="1" placeholder="17" required></label>
+    </div>
+    <p class="note">Start pedalling before the test and stay in one gear. The trainer will change slope up to <b id="cal-limit"></b> and return to flat. Stop at any time.</p>
+    <p class="note">This tunes resistance in Névé Motion only. It leaves the trainer’s own calibration untouched.</p>
+    <p id="cal-error" role="alert"></p>
+    <button class="go" id="cal-start">Start test</button>
+  </div>
+  <div id="cal-running" hidden>
+    <p class="label" id="cal-stage"></p><progress id="cal-progress" max="1" aria-label="Test progress"></progress>
+    <div class="nums"><div><b id="cal-grade"></b><small>test slope</small></div><div><b id="cal-watts"></b><small>watts</small></div><div><b id="cal-rpm"></b><small>rpm</small></div></div>
+    <p id="cal-remaining"></p>
+    <button id="cal-mark" class="go">I felt a step</button>
+    <button id="cal-stop">Stop test</button>
+  </div>
+  <div id="cal-result" hidden>
+    <h3 id="cal-outcome" role="status"></h3><p id="cal-detail"></p>
+    <div id="cal-results">
+      <table><thead><tr><th>Slope</th><th>Watts</th><th>RPM</th><th>m/rev</th><th id="cal-level-col">Level</th></tr></thead><tbody id="cal-samples"></tbody></table>
+      <p class="note">Completed levels only. Metres per crank turn use trainer speed, which may be virtual.</p>
+    </div>
+    <div class="row"><button class="go" id="cal-save">Save and use</button><button id="cal-back">Back to setup</button></div>
+  </div>
+</dialog>
+</body></html>

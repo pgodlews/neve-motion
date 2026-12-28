@@ -1,0 +1,201 @@
+{
+ "id": "great-north-run",
+ "name": "Great North Run",
+ "where": "Newcastle to South Shields",
+ "kind": "run",
+ "region": "Tyneside",
+ "collection": "Road running races",
+ "difficulty": 2,
+ "blurb": "From the Town Moor down the closed motorway through Newcastle, over the Tyne Bridge and out along the Felling Bypass and John Reid Road. Then the drop to the sea and a last mile along the front at South Shields.",
+ "half": 3.5,
+ "race": {
+  "event": "Great North Run",
+  "year": 2026,
+  "date": "2026-09-13",
+  "km": 21.1,
+  "sport": "running",
+  "results": [
+   {
+    "who": "Zouhair Talbi",
+    "what": "men's winner",
+    "time": "59:47"
+   },
+   {
+    "who": "Brigid Kosgei",
+    "what": "women's winner",
+    "time": "1:06:15"
+   },
+   {
+    "who": "Martin Mathathi",
+    "what": "men's course record, 2011",
+    "time": "58:56"
+   },
+   {
+    "who": "Brigid Kosgei",
+    "what": "fastest woman on the course, 2019",
+    "time": "1:04:28"
+   }
+  ],
+  "note": "Follows the carriageway used by the race. The start and finish lines are approximate. For 500 m in Gateshead the line uses the other side of the Gateshead Highway and Park Lane."
+ },
+ "parts": [
+  {
+   "via": [
+    [
+     -1.61603,
+     54.98292
+    ],
+    [
+     -1.6062,
+     54.96811
+    ],
+    [
+     -1.60337,
+     54.96555
+    ]
+   ],
+   "router": "road"
+  },
+  {
+   "via": [
+    [
+     -1.60337,
+     54.96555
+    ],
+    [
+     -1.60106,
+     54.96463
+    ],
+    [
+     -1.59965,
+     54.96392
+    ],
+    [
+     -1.59924,
+     54.9633
+    ],
+    [
+     -1.59885,
+     54.96218
+    ],
+    [
+     -1.59788,
+     54.96192
+    ],
+    [
+     -1.5949,
+     54.96244
+    ],
+    [
+     -1.5943,
+     54.96263
+    ],
+    [
+     -1.59117,
+     54.96289
+    ]
+   ],
+   "router": "ways"
+  },
+  {
+   "via": [
+    [
+     -1.59117,
+     54.96289
+    ],
+    [
+     -1.57372,
+     54.95721
+    ],
+    [
+     -1.49775,
+     54.95551
+    ]
+   ],
+   "router": "road"
+  },
+  {
+   "via": [
+    [
+     -1.49775,
+     54.95551
+    ],
+    [
+     -1.38264,
+     54.97948
+    ]
+   ],
+   "router": "road"
+  },
+  {
+   "via": [
+    [
+     -1.38264,
+     54.97948
+    ],
+    [
+     -1.41035,
+     54.99305
+    ]
+   ],
+   "router": "road"
+  }
+ ],
+ "segments": [
+  [
+   "Tyne Bridge",
+   [
+    -1.60779,
+    54.96967
+   ],
+   [
+    -1.60392,
+    54.96588
+   ],
+   "Over the river from Newcastle to Gateshead, about a mile and a half in"
+  ],
+  [
+   "Felling Bypass",
+   [
+    -1.57553,
+    54.95789
+   ],
+   [
+    -1.52057,
+    54.94641
+   ],
+   "The longest incline on the course, two miles up from Gateshead Stadium to Heworth"
+  ],
+  [
+   "John Reid Road",
+   [
+    -1.46661,
+    54.96804
+   ],
+   [
+    -1.41877,
+    54.97142
+   ],
+   "The A1300 towards the coast; the lowest point of the course is near its start"
+  ],
+  [
+   "The last mile",
+   [
+    -1.391338,
+    54.983877
+   ],
+   [
+    -1.41035,
+    54.99305
+   ],
+   "Along the Coast Road with the sea on the right"
+  ]
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Great_North_Run",
+  "https://publicnoticeportal.uk/notice/traffic-and-roads/6a9048925e7d8e854bd0da96",
+  "https://uk.shokz.com/blogs/guides/great-north-run-route-experience",
+  "https://www.watchathletics.com/page/8129/results-aj-bell-great-north-run-2026",
+  "https://marathonhandbook.com/great-north-run-2026-results/"
+ ]
+}

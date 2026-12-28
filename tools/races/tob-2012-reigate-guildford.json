@@ -1,0 +1,415 @@
+{
+ "id": "tob-2012-reigate-guildford",
+ "name": "Tour of Britain 2012, Stage 8",
+ "where": "Reigate to Guildford",
+ "kind": "ride",
+ "region": "Surrey",
+ "collection": "Bike races",
+ "difficulty": 4,
+ "blurb": "The last day of the 2012 race, a loop through the Surrey Hills from Reigate. It climbs Staple Lane, Crocknorth Road, Leith Hill and steep Barhatch Lane, and ends on the cobbles of Guildford High Street, which it also passes early on.",
+ "half": 3,
+ "race": {
+  "event": "Tour of Britain",
+  "year": 2012,
+  "date": "2012-09-16",
+  "start": "12:00",
+  "km": 147.7,
+  "sport": "cycling",
+  "laps": null,
+  "results": [
+   {
+    "who": "Mark Cavendish",
+    "what": "stage winner",
+    "time": "3:33:05"
+   },
+   {
+    "who": "Boy van Poppel",
+    "what": "second"
+   },
+   {
+    "who": "Fabio Sabatini",
+    "what": "third"
+   },
+   {
+    "who": "Jonathan Tiernan-Locke",
+    "what": "overall winner of the race"
+   }
+  ],
+  "note": "The towns, sprints and climbs are the documented ones and come at about the published distances. The lanes that join them are the likeliest ones, not documented: around Send and Ripley, between the climbs, from Ockley to Cranleigh and Dunsfold, and on the last approach through Shalford."
+ },
+ "parts": [
+  {
+   "router": "road",
+   "via": [
+    [
+     -0.20521,
+     51.23642
+    ],
+    [
+     -0.2525,
+     51.24379
+    ],
+    [
+     -0.33007,
+     51.23276
+    ]
+   ]
+  },
+  {
+   "router": "ways",
+   "via": [
+    [
+     -0.33007,
+     51.23276
+    ],
+    [
+     -0.3342,
+     51.23164
+    ],
+    [
+     -0.36585,
+     51.22554
+    ]
+   ]
+  },
+  {
+   "router": "road",
+   "via": [
+    [
+     -0.36585,
+     51.22554
+    ],
+    [
+     -0.4332,
+     51.21624
+    ],
+    [
+     -0.44784,
+     51.22014
+    ],
+    [
+     -0.46494,
+     51.22059
+    ],
+    [
+     -0.49838,
+     51.22016
+    ],
+    [
+     -0.53212,
+     51.2151
+    ],
+    [
+     -0.57621,
+     51.21056
+    ],
+    [
+     -0.58182,
+     51.21497
+    ],
+    [
+     -0.5781,
+     51.22905
+    ]
+   ]
+  },
+  {
+   "router": "ways",
+   "via": [
+    [
+     -0.5781,
+     51.22905
+    ],
+    [
+     -0.57286,
+     51.23567
+    ],
+    [
+     -0.56891,
+     51.23682
+    ],
+    [
+     -0.57145,
+     51.25003
+    ]
+   ]
+  },
+  {
+   "router": "road",
+   "via": [
+    [
+     -0.57145,
+     51.25003
+    ],
+    [
+     -0.57326,
+     51.29374
+    ],
+    [
+     -0.56104,
+     51.30004
+    ]
+   ]
+  },
+  {
+   "router": "ways",
+   "via": [
+    [
+     -0.56104,
+     51.30004
+    ],
+    [
+     -0.54325,
+     51.30218
+    ],
+    [
+     -0.52879,
+     51.2899
+    ]
+   ]
+  },
+  {
+   "router": "road",
+   "via": [
+    [
+     -0.52879,
+     51.2899
+    ],
+    [
+     -0.49365,
+     51.29938
+    ],
+    [
+     -0.45603,
+     51.26602
+    ],
+    [
+     -0.45599,
+     51.25942
+    ]
+   ]
+  },
+  {
+   "router": "ways",
+   "via": [
+    [
+     -0.45599,
+     51.25942
+    ],
+    [
+     -0.48371,
+     51.25291
+    ],
+    [
+     -0.4675,
+     51.23229
+    ]
+   ]
+  },
+  {
+   "router": "road",
+   "via": [
+    [
+     -0.4675,
+     51.23229
+    ],
+    [
+     -0.4468,
+     51.23865
+    ],
+    [
+     -0.41978,
+     51.24264
+    ],
+    [
+     -0.4332,
+     51.21624
+    ],
+    [
+     -0.41324,
+     51.18924
+    ],
+    [
+     -0.38363,
+     51.17667
+    ],
+    [
+     -0.3616,
+     51.14794
+    ],
+    [
+     -0.36822,
+     51.13852
+    ],
+    [
+     -0.48693,
+     51.14075
+    ]
+   ]
+  },
+  {
+   "router": "road",
+   "via": [
+    [
+     -0.48693,
+     51.14075
+    ],
+    [
+     -0.48136,
+     51.1423
+    ],
+    [
+     -0.46502,
+     51.16637
+    ],
+    [
+     -0.48732,
+     51.17454
+    ],
+    [
+     -0.56282,
+     51.11454
+    ],
+    [
+     -0.62779,
+     51.11165
+    ],
+    [
+     -0.64681,
+     51.14909
+    ]
+   ]
+  },
+  {
+   "router": "road",
+   "via": [
+    [
+     -0.64681,
+     51.14909
+    ],
+    [
+     -0.61129,
+     51.18572
+    ],
+    [
+     -0.55785,
+     51.19401
+    ],
+    [
+     -0.54488,
+     51.19969
+    ],
+    [
+     -0.57621,
+     51.21056
+    ],
+    [
+     -0.58182,
+     51.21497
+    ],
+    [
+     -0.5781,
+     51.22905
+    ]
+   ]
+  },
+  {
+   "router": "ways",
+   "via": [
+    [
+     -0.5781,
+     51.22905
+    ],
+    [
+     -0.57286,
+     51.23567
+    ],
+    [
+     -0.56891,
+     51.23682
+    ]
+   ]
+  }
+ ],
+ "segments": [
+  [
+   "Dorking High Street sprint",
+   [
+    -0.3279,
+    51.23406
+   ],
+   [
+    -0.33007,
+    51.23276
+   ],
+   "The first sprint of the day"
+  ],
+  [
+   "Staple Lane",
+   [
+    -0.48371,
+    51.25291
+   ],
+   [
+    -0.4675,
+    51.23229
+   ],
+   "Category 3 climb"
+  ],
+  [
+   "Crocknorth Road",
+   [
+    -0.44199,
+    51.24278
+   ],
+   [
+    -0.41978,
+    51.24264
+   ],
+   "Category 2 climb"
+  ],
+  [
+   "Leith Hill Road",
+   [
+    -0.40229,
+    51.1875
+   ],
+   [
+    -0.37979,
+    51.17267
+   ],
+   "Category 2 climb"
+  ],
+  [
+   "Ockley sprint",
+   [
+    -0.35896,
+    51.15174
+   ],
+   [
+    -0.3616,
+    51.14794
+   ],
+   "Sprint on Stane Street, the Roman road"
+  ],
+  [
+   "Barhatch Lane",
+   [
+    -0.47565,
+    51.1512
+   ],
+   [
+    -0.46397,
+    51.17212
+   ],
+   "Category 1 climb"
+  ]
+ ],
+ "sources": [
+  "https://www.surreycc.gov.uk/community/news/press-releases/2012/05/22/surrey-tour-of-britain-route-revealed",
+  "https://www.surreycc.gov.uk/community/news/press-releases/2012/04/26/surrey-to-host-final-stage-of-tour-of-britain",
+  "https://www.cyclingnews.com/races/tour-of-britain-2012-2-1/stage-8/results/",
+  "https://www.britishcycling.org.uk/road/article/roa20120912-road-Live-text-commentary---Tour-of-Britain-stage-eight-0",
+  "https://road.cc/content/news/57170-years-tour-britain-finish-guildford-race-route-revealed"
+ ]
+}

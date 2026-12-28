@@ -1,0 +1,23 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "Névé Motion",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": [
+        "serve.py",
+        "--port",
+        "8790"
+      ],
+      "port": 8790
+    },
+    {
+      "name": "Névé Motion relay",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "server/server.mjs"
+      ],
+      "port": 7860
+    }
+  ]
+}

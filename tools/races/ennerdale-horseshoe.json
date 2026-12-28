@@ -1,0 +1,121 @@
+{
+ "id": "ennerdale-horseshoe",
+ "name": "Ennerdale Horseshoe",
+ "where": "Round the skyline of Ennerdale, Cumbria",
+ "kind": "hike",
+ "region": "Lake District",
+ "collection": "Fell and trail races",
+ "difficulty": 5,
+ "half": 0.6,
+ "blurb": "One of the long classics of Lakeland fell racing: right round the skyline of Ennerdale in one go. Out over Great Borne, Red Pike and High Stile, across to Green Gable at the head of the valley, then back by Kirk Fell, Pillar, Haycock and Crag Fell above the lake.",
+ "race": {
+  "event": "Ennerdale Horseshoe",
+  "year": 2026,
+  "date": "2026-06-06",
+  "km": 36.8,
+  "sport": "running",
+  "ascent": 2290,
+  "results": [
+   {
+    "who": "Tom Simpson",
+    "what": "men's winner, 2026",
+    "time": "3:53:06"
+   },
+   {
+    "who": "Harriet Wingfield",
+    "what": "women's winner, 2026",
+    "time": "5:11:55"
+   },
+   {
+    "who": "Kenny Stuart",
+    "what": "men's record, 1985",
+    "time": "3:20:57"
+   },
+   {
+    "who": "Janet McIver",
+    "what": "women's record, 2008",
+    "time": "4:01:33"
+   }
+  ],
+  "note": "The checkpoints are the race's own, in order. Between them runners choose their line, and much of it is open fell: here the line keeps to the nearest mapped path, above all from Blackbeck Tarn to Green Gable, across the north side of Great Gable to Beck Head, and from Haycock by Caw Fell to Crag Fell. The first kilometres from the scout camp to Great Borne are the likely way, not a published one."
+ },
+ "parts": [
+  {
+   "via": [
+    [-3.41486, 54.52477],
+    [-3.40658, 54.52917],
+    [-3.35546, 54.53496],
+    [-3.32721, 54.52972],
+    [-3.29859, 54.52743],
+    [-3.2877, 54.52158],
+    [-3.2674, 54.51461],
+    [-3.25376, 54.50886],
+    [-3.24136, 54.50592],
+    [-3.234, 54.5045],
+    [-3.21378, 54.48571]
+   ]
+  },
+  {
+   "via": [
+    [-3.21378, 54.48571],
+    [-3.22766, 54.48522],
+    [-3.24407, 54.48332],
+    [-3.24969, 54.49168],
+    [-3.25773, 54.49498],
+    [-3.28118, 54.49748],
+    [-3.28562, 54.49444],
+    [-3.29919, 54.49088],
+    [-3.32155, 54.48456],
+    [-3.34121, 54.48688],
+    [-3.35513, 54.49502],
+    [-3.39606, 54.51671],
+    [-3.41528, 54.52314],
+    [-3.41486, 54.52477]
+   ]
+  }
+ ],
+ "segments": [
+  [
+   "Great Borne, from the lake",
+   [-3.40658, 54.52917],
+   [-3.35546, 54.53496],
+   "4.6 km to the first checkpoint, 616 m"
+  ],
+  [
+   "The High Stile ridge",
+   [-3.29859, 54.52743],
+   [-3.2674, 54.51461],
+   "3 km along the crest from Red Pike over High Stile (806 m) to High Crag"
+  ],
+  [
+   "Green Gable, from Blackbeck Tarn",
+   [-3.234, 54.5045],
+   [-3.21378, 54.48571],
+   "3 km to the head of the valley, 801 m, and halfway round"
+  ],
+  [
+   "Kirk Fell, from Beck Head",
+   [-3.22766, 54.48522],
+   [-3.24407, 54.48332],
+   "1.2 km up from the col under Great Gable to 802 m"
+  ],
+  [
+   "Pillar, from Black Sail Pass",
+   [-3.24969, 54.49168],
+   [-3.28118, 54.49748],
+   "2.5 km to the highest point of the race, 892 m"
+  ],
+  [
+   "Crag Fell to the finish",
+   [-3.39606, 54.51671],
+   [-3.41528, 54.52314],
+   "The last top, then 2 km down to the foot of the lake"
+  ]
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Ennerdale_Horseshoe_Fell_Race",
+  "https://cfra.co.uk/routesEnnerdale.php",
+  "https://runabc.co.uk/ennerdale-horseshoe-fell-race",
+  "https://www.fellrunner.org.uk/results/upcoming/am/2026"
+ ]
+}

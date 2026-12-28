@@ -1,0 +1,100 @@
+# Enable publishing only after the release review. Set the repository variable
+# HF_SPACE_ID to owner/space and give the huggingface environment an HF_TOKEN
+# secret with write access only to that existing Docker Space.
+# GitHub owns web/ and server/ on that Space. Files removed here are pruned there.
+name: Test Névé Motion and publish Docker Space
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.12'
+      - name: Test the client and relay
+        run: |
+          npm ci --prefix server
+          node --test tests/*.test.mjs
+      - name: Test the regional builder
+        run: |
+          python -m pip install rasterio numpy osmium
+          python tools/test_region.py
+      - name: Build and smoke test the Space
+        shell: bash
+        run: |
+          docker build -t neve-motion-ci .
+          cid=$(docker run -d -p 127.0.0.1:7860:7860 neve-motion-ci)
+          trap 'docker logs "$cid"; docker rm -f "$cid"' EXIT
+          url=http://127.0.0.1:7860
+          curl -fsS --retry 10 --retry-connrefused "$url/healthz" | jq -e '.ok and .relay == "neve-motion"'
+          curl -fsS "$url/js/main.js" -o /dev/null
+          curl -fsSI "$url/neve/wasm/neve_wasm_bg.wasm" | grep -i '^content-type: application/wasm'
+          for pack in crops20 ground50; do
+            test "$(curl -fsS -r 0-63 -o /dev/null -w '%{http_code}' "$url/data/$pack.nvpk")" = 206
+          done
+
+  publish:
+    needs: test
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && vars.HF_SPACE_ID != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment: huggingface
+    concurrency: hf-space-production
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.12'
+      - name: Package only committed runtime files
+        shell: bash
+        run: |
+          mkdir "$RUNNER_TEMP/space"
+          git archive "$GITHUB_SHA" Dockerfile .dockerignore LICENSE server/package.json server/package-lock.json server/server.mjs web |
+            tar -x -C "$RUNNER_TEMP/space"
+          git show "$GITHUB_SHA:deploy/README.space.md" > "$RUNNER_TEMP/space/README.md"
+          python -m pip install 'huggingface_hub==1.30.0'
+      - name: Skip a superseded commit
+        id: revision
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          current=$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)
+          if [[ "$current" == "$GITHUB_SHA" ]]; then echo 'current=true' >> "$GITHUB_OUTPUT"; fi
+      - name: Upload to the Space and trigger its build
+        if: steps.revision.outputs.current == 'true'
+        working-directory: ${{ runner.temp }}
+        env:
+          HF_SPACE_ID: ${{ vars.HF_SPACE_ID }}
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: |
+          python - <<'PY'
+          import os
+          from huggingface_hub import HfApi
+          api = HfApi(token=os.environ["HF_TOKEN"] or True)
+          space = api.space_info(os.environ["HF_SPACE_ID"])
+          if space.sdk != "docker":
+              raise SystemExit("Choose an existing Docker Space")
+          print(api.upload_folder(
+              folder_path="space", repo_type="space", repo_id=space.id,
+              parent_commit=space.sha, delete_patterns=["web/*", "server/*"],
+              commit_message="Deploy Névé Motion " + os.environ["GITHUB_SHA"],
+          ))
+          PY

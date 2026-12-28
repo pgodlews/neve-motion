@@ -1,0 +1,336 @@
+{
+ "id": "tob-2012-barnstaple-dartmouth",
+ "name": "Tour of Britain 2012: Barnstaple to Dartmouth",
+ "where": "Bideford, Okehampton, Tavistock, Dartmoor and Kingsbridge, Devon",
+ "kind": "ride",
+ "as": "run",
+ "region": "Dartmoor",
+ "collection": "Bike races",
+ "difficulty": 5,
+ "blurb": "Devon from the north coast to the south. Up the Torridge and through Hatherleigh to Okehampton, by Lydford and Brentor to Tavistock, then right across Dartmoor by Merrivale, Princetown and Dartmeet. After the lanes to Kingsbridge the road runs along the beach at Slapton and drops to the river at Dartmouth.",
+ "half": 3,
+ "race": {
+  "event": "Tour of Britain, stage 7",
+  "year": 2012,
+  "date": "2012-09-15",
+  "start": "10:15",
+  "km": 170.7,
+  "sport": "cycling",
+  "results": [
+   {
+    "who": "Pablo Urtasun",
+    "what": "stage winner",
+    "time": "4:20:31"
+   }
+  ],
+  "note": "Sources give 170.7 to 172.9 km. The line starts at about kilometre zero, near Yelland, placed by the published 7.2 km to Bideford; the stage rolled out of Barnstaple at 10:15. Towns, climbs and sprints are in the published order. The roads between Ashburton, Totnes and Kingsbridge are inferred from the distances. Storm damage has closed the A379 at Slapton on today's map, so the line there follows the path beside it."
+ },
+ "parts": [
+  {
+   "via": [
+    [
+     -4.1519,
+     51.069
+    ],
+    [
+     -4.2052,
+     51.017
+    ],
+    [
+     -4.144,
+     50.9524
+    ]
+   ],
+   "router": "road"
+  },
+  {
+   "via": [
+    [
+     -4.144,
+     50.9524
+    ],
+    [
+     -4.0745,
+     50.8213
+    ]
+   ],
+   "router": "road"
+  },
+  {
+   "via": [
+    [
+     -4.0745,
+     50.8213
+    ],
+    [
+     -4.004,
+     50.7383
+    ]
+   ],
+   "router": "road"
+  },
+  {
+   "via": [
+    [
+     -4.004,
+     50.7383
+    ],
+    [
+     -4.11,
+     50.643
+    ],
+    [
+     -4.1455,
+     50.5507
+    ]
+   ],
+   "router": "road"
+  },
+  {
+   "via": [
+    [
+     -4.1455,
+     50.5507
+    ],
+    [
+     -4.006,
+     50.5575
+    ]
+   ],
+   "router": "road"
+  },
+  {
+   "via": [
+    [
+     -4.006,
+     50.5575
+    ],
+    [
+     -3.9905,
+     50.5441
+    ],
+    [
+     -3.9602,
+     50.5574
+    ],
+    [
+     -3.864,
+     50.5443
+    ]
+   ],
+   "router": "road"
+  },
+  {
+   "via": [
+    [
+     -3.864,
+     50.5443
+    ],
+    [
+     -3.7582,
+     50.5128
+    ]
+   ],
+   "router": "road"
+  },
+  {
+   "via": [
+    [
+     -3.7582,
+     50.5128
+    ],
+    [
+     -3.7702,
+     50.5042
+    ],
+    [
+     -3.7698,
+     50.4915
+    ],
+    [
+     -3.7759,
+     50.4808
+    ]
+   ],
+   "router": "road"
+  },
+  {
+   "via": [
+    [
+     -3.7759,
+     50.4808
+    ],
+    [
+     -3.7557,
+     50.4684
+    ],
+    [
+     -3.6936,
+     50.4308
+    ],
+    [
+     -3.7761,
+     50.2829
+    ]
+   ],
+   "router": "road"
+  },
+  {
+   "via": [
+    [
+     -3.7761,
+     50.2829
+    ],
+    [
+     -3.652,
+     50.2688
+    ],
+    [
+     -3.6516,
+     50.2701
+    ]
+   ],
+   "router": "road"
+  },
+  {
+   "via": [
+    [
+     -3.6516,
+     50.2701
+    ],
+    [
+     -3.652,
+     50.2698
+    ],
+    [
+     -3.6488,
+     50.2796
+    ],
+    [
+     -3.647,
+     50.2842
+    ],
+    [
+     -3.6457,
+     50.287
+    ],
+    [
+     -3.6452,
+     50.2875
+    ]
+   ],
+   "router": "ways"
+  },
+  {
+   "via": [
+    [
+     -3.6452,
+     50.2875
+    ],
+    [
+     -3.5948,
+     50.3502
+    ],
+    [
+     -3.5853,
+     50.3536
+    ]
+   ],
+   "router": "road"
+  },
+  {
+   "via": [
+    [
+     -3.5853,
+     50.3536
+    ],
+    [
+     -3.5803,
+     50.3546
+    ],
+    [
+     -3.5796,
+     50.3547
+    ],
+    [
+     -3.5788,
+     50.3548
+    ],
+    [
+     -3.5778,
+     50.3545
+    ],
+    [
+     -3.5772,
+     50.3545
+    ],
+    [
+     -3.5768,
+     50.3544
+    ],
+    [
+     -3.5768,
+     50.354
+    ],
+    [
+     -3.5769,
+     50.3536
+    ],
+    [
+     -3.5773,
+     50.3518
+    ],
+    [
+     -3.5774,
+     50.3512
+    ]
+   ],
+   "router": "ways"
+  }
+ ],
+ "segments": [
+  [
+   "Merrivale",
+   [
+    -4.1369,
+    50.5512
+   ],
+   [
+    -4.006,
+    50.5575
+   ],
+   "First-category climb out of Tavistock by Pork Hill, 90.2 km into the stage"
+  ],
+  [
+   "Coffin Stone",
+   [
+    -3.8759,
+    50.5429
+   ],
+   [
+    -3.864,
+    50.5443
+   ],
+   "First-category climb out of Dartmeet, the stage's last big one"
+  ],
+  [
+   "Slapton Line",
+   [
+    -3.6516,
+    50.2701
+   ],
+   [
+    -3.6452,
+    50.2875
+   ],
+   "The flat road between the lake and the sea; the last sprint was at Slapton Ley"
+  ]
+ ],
+ "sources": [
+  "https://www.britishcycling.org.uk/road/article/roa20120912-Live-text-commentary---Tour-of-Britain-stage-seven-0",
+  "https://www.tavistock-today.co.uk/news/all-set-for-the-tour-395514",
+  "https://www.tavistock-today.co.uk/news/bradley-and-tour-bikers-coming-soon-395118",
+  "https://dartmoormagazine.blogspot.com/2012/08/tour-to-tor-watch-tour-of-britain-take.html",
+  "https://cyclingweekly.com/news/urtasun-wins-tour-of-britain-stage-seven-as-tiernan-locke-extends-lead-38909"
+ ]
+}

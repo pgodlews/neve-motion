@@ -1,0 +1,254 @@
+{
+ "id": "lincoln-grand-prix",
+ "name": "Lincoln Grand Prix",
+ "where": "Thirteen laps from Castle Square, Lincoln",
+ "kind": "ride",
+ "as": "run",
+ "region": "Lincolnshire",
+ "collection": "Annual bike races",
+ "difficulty": 4,
+ "blurb": "Thirteen laps from the square between Lincoln's castle and cathedral, out over the B1398 to Burton, down to the fen and back along Long Leys Road. Every lap ends on Michaelgate, a narrow cobbled lane that averages about 13% and is steeper than one in four at its worst.",
+ "half": 3,
+ "race": {
+  "event": "Lincoln Grand Prix",
+  "year": 2026,
+  "date": "2026-05-10",
+  "start": "13:00",
+  "km": 167,
+  "sport": "cycling",
+  "laps": 13,
+  "results": [
+   {
+    "who": "Ollie Wood",
+    "what": "winner, open race",
+    "time": "3:53:05"
+   }
+  ],
+  "note": "The 70th edition, the first to turn through the Exchequer Gate and past the front of the cathedral after the line. No published road-by-road list was found: the outer roads are those closed for the 2026 Tour of Britain laps, which used this circuit."
+ },
+ "parts": [
+  {
+   "via": [
+    [
+     -0.53866,
+     53.23434
+    ],
+    [
+     -0.53778,
+     53.23428
+    ],
+    [
+     -0.5371,
+     53.2348
+    ],
+    [
+     -0.53745,
+     53.23503
+    ],
+    [
+     -0.53858,
+     53.23513
+    ],
+    [
+     -0.53828,
+     53.2362
+    ],
+    [
+     -0.5382,
+     53.2371
+    ],
+    [
+     -0.53805,
+     53.23765
+    ],
+    [
+     -0.53827,
+     53.23821
+    ],
+    [
+     -0.53823,
+     53.23952
+    ],
+    [
+     -0.53799,
+     53.24228
+    ],
+    [
+     -0.53799,
+     53.24452
+    ],
+    [
+     -0.54087,
+     53.24443
+    ],
+    [
+     -0.54481,
+     53.24311
+    ],
+    [
+     -0.54768,
+     53.24269
+    ],
+    [
+     -0.55405,
+     53.25107
+    ],
+    [
+     -0.55882,
+     53.26075
+    ],
+    [
+     -0.56329,
+     53.25962
+    ],
+    [
+     -0.5714,
+     53.2568
+    ],
+    [
+     -0.585,
+     53.2546
+    ],
+    [
+     -0.5981,
+     53.2526
+    ],
+    [
+     -0.5964,
+     53.2513
+    ],
+    [
+     -0.5905,
+     53.2479
+    ],
+    [
+     -0.5872,
+     53.2467
+    ],
+    [
+     -0.5776,
+     53.2474
+    ],
+    [
+     -0.57458,
+     53.24624
+    ],
+    [
+     -0.56482,
+     53.24763
+    ],
+    [
+     -0.56362,
+     53.24772
+    ],
+    [
+     -0.56228,
+     53.24735
+    ],
+    [
+     -0.56149,
+     53.24678
+    ],
+    [
+     -0.55626,
+     53.24019
+    ],
+    [
+     -0.55502,
+     53.23963
+    ],
+    [
+     -0.55139,
+     53.23877
+    ],
+    [
+     -0.54853,
+     53.23761
+    ],
+    [
+     -0.54875,
+     53.23659
+    ],
+    [
+     -0.54863,
+     53.2354
+    ],
+    [
+     -0.54581,
+     53.23323
+    ],
+    [
+     -0.54498,
+     53.23231
+    ],
+    [
+     -0.54382,
+     53.23196
+    ],
+    [
+     -0.54301,
+     53.23182
+    ],
+    [
+     -0.54225,
+     53.23168
+    ],
+    [
+     -0.5407,
+     53.23165
+    ],
+    [
+     -0.54069,
+     53.23202
+    ],
+    [
+     -0.54054,
+     53.23236
+    ],
+    [
+     -0.53941,
+     53.23286
+    ],
+    [
+     -0.53866,
+     53.23353
+    ],
+    [
+     -0.53919,
+     53.23374
+    ],
+    [
+     -0.53907,
+     53.23426
+    ],
+    [
+     -0.53866,
+     53.23434
+    ]
+   ],
+   "times": 13,
+   "router": "ways"
+  }
+ ],
+ "segments": [
+  [
+   "Michaelgate",
+   [
+    -0.54045,
+    53.23238
+   ],
+   [
+    -0.53866,
+    53.23353
+   ],
+   "About 200 m of cobbles averaging 12.9%, 27.6% at its steepest"
+  ]
+ ],
+ "sources": [
+  "https://thebritishcontinental.co.uk/2026/05/07/2026-rapha-lincoln-grand-prix-race-preview-and-startlists/",
+  "https://thebritishcontinental.co.uk/2026/04/30/past-the-cathedral-lincoln-gp-reveals-course-change-for-70th-edition/",
+  "https://www.stats.thebritishcontinental.co.uk/races/rapha-lincoln-grand-prix-7/results-pdf",
+  "https://www.visitlincoln.com/whats-on/featured-event/lincoln-grand-prix/",
+  "https://www.lincolnshire.gov.uk/tour-britain/road-closures-race"
+ ]
+}

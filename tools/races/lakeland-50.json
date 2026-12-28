@@ -1,0 +1,223 @@
+{
+ "id": "lakeland-50",
+ "name": "Lakeland 50",
+ "where": "Dalemain to Coniston, Cumbria",
+ "kind": "hike",
+ "region": "Lake District",
+ "collection": "Fell and trail races",
+ "difficulty": 5,
+ "half": 0.6,
+ "blurb": "The second half of the Lakeland 100, and a race in its own right. From the lawns of Dalemain it goes along Ullswater to Howtown, over the high ground to Haweswater, and then from valley to valley by the old passes: Gatescarth, Garburn and the back of the Langdales, down to Coniston.",
+ "race": {
+  "event": "Lakeland 50",
+  "year": 2026,
+  "date": "2026-07-25",
+  "km": 80.5,
+  "sport": "running",
+  "ascent": 2965,
+  "results": [
+   {
+    "who": "Ry Webb",
+    "what": "men's winner, 2026",
+    "time": "7:44:29"
+   },
+   {
+    "who": "Katie Kaars Sijpesteijn",
+    "what": "women's winner, 2026",
+    "time": "8:23:21"
+   },
+   {
+    "who": "Katie Kaars Sijpesteijn",
+    "what": "women's record, 2022",
+    "time": "8:02:19"
+   }
+  ],
+  "note": "Drawn from checkpoint to checkpoint along mapped rights of way; the distances between checkpoints agree with the race's to within about a kilometre. The opening loop round the Dalemain estate is a guess at its shape, by Dacre and Stainton. The streets of Ambleside, the way through Chapel Stile and the paths between Tilberthwaite and the Coppermines valley are the likely line."
+ },
+ "parts": [
+  {
+   "via": [
+    [-2.81153, 54.63482],
+    [-2.81836, 54.634],
+    [-2.833, 54.6295],
+    [-2.8372, 54.6318],
+    [-2.8272, 54.6355],
+    [-2.81863, 54.63894],
+    [-2.80668, 54.64136],
+    [-2.80384, 54.6365],
+    [-2.80841, 54.63472]
+   ]
+  },
+  {
+   "via": [
+    [-2.80811, 54.63469],
+    [-2.81066, 54.63284]
+   ],
+   "router": "road"
+  },
+  {
+   "via": [
+    [-2.81066, 54.63284],
+    [-2.82293, 54.6125]
+   ],
+   "relation": "Ullswater Way - Dalemain Loop"
+  },
+  {
+   "via": [
+    [-2.82284, 54.61238],
+    [-2.81765, 54.6125]
+   ],
+   "router": "road"
+  },
+  {
+   "via": [
+    [-2.81768, 54.6125],
+    [-2.8098, 54.605],
+    [-2.8073, 54.601],
+    [-2.8166, 54.5908],
+    [-2.8622, 54.5692]
+   ]
+  },
+  {
+   "via": [
+    [-2.8622, 54.5692],
+    [-2.86, 54.556],
+    [-2.84, 54.53645],
+    [-2.813, 54.5407],
+    [-2.8037, 54.527],
+    [-2.8207, 54.4891],
+    [-2.8065, 54.46869],
+    [-2.7979, 54.4439],
+    [-2.823, 54.436],
+    [-2.84035, 54.42963]
+   ]
+  },
+  {
+   "via": [
+    [-2.84035, 54.42963],
+    [-2.87404, 54.43123],
+    [-2.90762, 54.41537]
+   ]
+  },
+  {
+   "via": [
+    [-2.90766, 54.41534],
+    [-2.90688, 54.41621]
+   ],
+   "router": "road"
+  },
+  {
+   "via": [
+    [-2.90698, 54.4162],
+    [-2.91461, 54.41565],
+    [-2.92377, 54.41162],
+    [-2.9398, 54.4175],
+    [-2.9541, 54.4193],
+    [-2.9615, 54.4283],
+    [-2.96228, 54.43111]
+   ]
+  },
+  {
+   "via": [
+    [-2.9624, 54.43099],
+    [-2.96678, 54.43111]
+   ],
+   "router": "road"
+  },
+  {
+   "via": [
+    [-2.96678, 54.43111],
+    [-2.9775, 54.4308],
+    [-2.99, 54.43],
+    [-3.0074, 54.4277],
+    [-3.0115, 54.4229]
+   ]
+  },
+  {
+   "via": [
+    [-3.01129, 54.42274],
+    [-3.0146, 54.42215]
+   ],
+   "router": "road"
+  },
+  {
+   "via": [
+    [-3.01438, 54.42192],
+    [-3.0382, 54.4337],
+    [-3.04594, 54.43802]
+   ]
+  },
+  {
+   "via": [
+    [-3.04594, 54.43802],
+    [-3.05272, 54.4396]
+   ],
+   "router": "road"
+  },
+  {
+   "via": [
+    [-3.05245, 54.43966],
+    [-3.05775, 54.4393],
+    [-3.0676, 54.4425],
+    [-3.0875, 54.4448],
+    [-3.1005, 54.44],
+    [-3.0968, 54.4362],
+    [-3.094, 54.431],
+    [-3.0908, 54.4197],
+    [-3.07, 54.4],
+    [-3.0814, 54.392],
+    [-3.088, 54.3841],
+    [-3.0879, 54.3729],
+    [-3.0775, 54.36821]
+   ]
+  },
+  {
+   "via": [
+    [-3.0777, 54.36845],
+    [-3.07371, 54.3675]
+   ],
+   "router": "road"
+  }
+ ],
+ "segments": [
+  [
+   "Howtown to High Kop",
+   [-2.86245, 54.56912],
+   [-2.83986, 54.53642],
+   "Up the long side of Fusedale to 660 m, the highest ground on the course"
+  ],
+  [
+   "Gatescarth Pass, from Mardale Head",
+   [-2.8213, 54.48868],
+   [-2.80649, 54.46869],
+   "3 km of zigzags from the end of Haweswater, then down to Longsleddale"
+  ],
+  [
+   "Garburn Pass, from Kentmere",
+   [-2.84027, 54.4297],
+   [-2.87404, 54.43123],
+   "2.7 km by the old road to Troutbeck, 447 m at the top"
+  ],
+  [
+   "Ambleside to Chapel Stile",
+   [-2.96678, 54.43111],
+   [-3.05272, 54.4396],
+   "Over the shoulder of Loughrigg and along the Brathay by Skelwith Bridge"
+  ],
+  [
+   "Tilberthwaite to Coniston",
+   [-3.07013, 54.39996],
+   [-3.07371, 54.3675],
+   "The last leg: up the steps, over Hole Rake and down the Coppermines valley"
+  ]
+ ],
+ "sources": [
+  "https://lakeland100.com/route-details/",
+  "https://montane.com/montane-lakeland-100-and-50-i52",
+  "https://dk.montane.com/blogs/blog/montane-lakeland-50-100-2026-race-report",
+  "https://theomm.com/105-miles-6850m-ascent-one-big-day-out/",
+  "https://steelcitystriders.co.uk/2018/lakeland-50-race-report-and-result",
+  "https://us.alpkit.com/blogs/deeds/ultra-tour-of-the-lake-district-the-lakeland-100",
+  "https://run247.com/race-guides/montane-lakeland-50-and-100-route-live-tracking-how-to-enter"
+ ]
+}

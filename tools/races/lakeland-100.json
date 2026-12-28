@@ -1,0 +1,359 @@
+{
+ "id": "lakeland-100",
+ "name": "Lakeland 100",
+ "where": "Coniston and right round the Lake District, Cumbria",
+ "kind": "hike",
+ "region": "Lake District",
+ "collection": "Fell and trail races",
+ "difficulty": 5,
+ "half": 0.6,
+ "blurb": "A lap of the whole Lake District by its old roads and passes, started at six on a Friday evening and finished, by those who finish, some time before Sunday morning is out. West from Coniston to Wasdale and Buttermere through the night, round the back of Skiddaw, along Ullswater, and home by Haweswater, Ambleside and Langdale.",
+ "race": {
+  "event": "Lakeland 100",
+  "year": 2026,
+  "date": "2026-07-24",
+  "start": "18:00",
+  "km": 169,
+  "sport": "running",
+  "ascent": 6856,
+  "results": [
+   {
+    "who": "Mark Darbyshire",
+    "what": "men's winner, 2026",
+    "time": "18:51:31"
+   },
+   {
+    "who": "Anna Troup",
+    "what": "women's winner, 2026",
+    "time": "25:39:33"
+   },
+   {
+    "who": "Mark Darbyshire",
+    "what": "men's record, 2024",
+    "time": "18:45:19"
+   },
+   {
+    "who": "Beth Pascall",
+    "what": "women's record, 2016",
+    "time": "21:29:36"
+   }
+  ],
+  "note": "Drawn from checkpoint to checkpoint along mapped rights of way. The race keeps to bridleways and footpaths, so most of the line should be its own, but these stretches are the likely way rather than a published one: Seathwaite to Boot by Grassguards, Buttermere to Braithwaite by Sail Pass, the road and paths through Keswick, Threlkeld to the Old Coach Road, and the traverse of Gowbarrow. From Dalemain it is the same line as the Lakeland 50, without that race's opening loop."
+ },
+ "parts": [
+  {
+   "via": [
+    [-3.07371, 54.3675],
+    [-3.0777, 54.36845]
+   ],
+   "router": "road"
+  },
+  {
+   "via": [
+    [-3.0775, 54.36821],
+    [-3.0963, 54.36358],
+    [-3.183, 54.36],
+    [-3.18784, 54.35436]
+   ]
+  },
+  {
+   "via": [
+    [-3.18784, 54.35436],
+    [-3.2007, 54.3567],
+    [-3.197, 54.3727],
+    [-3.2113, 54.379],
+    [-3.2228, 54.3895],
+    [-3.24324, 54.3962],
+    [-3.24976, 54.39561],
+    [-3.26, 54.3912],
+    [-3.26954, 54.39841]
+   ]
+  },
+  {
+   "via": [
+    [-3.26954, 54.39841],
+    [-3.26, 54.416],
+    [-3.25713, 54.43228],
+    [-3.2612, 54.4552],
+    [-3.2551, 54.466],
+    [-3.24969, 54.49168],
+    [-3.245, 54.5007],
+    [-3.25376, 54.50886],
+    [-3.27, 54.5297],
+    [-3.27659, 54.54137]
+   ]
+  },
+  {
+   "via": [
+    [-3.27684, 54.54142],
+    [-3.2582, 54.5583],
+    [-3.2322, 54.5732],
+    [-3.20471, 54.58502],
+    [-3.191, 54.60214]
+   ]
+  },
+  {
+   "via": [
+    [-3.1911, 54.60238],
+    [-3.161, 54.6015]
+   ],
+   "router": "road"
+  },
+  {
+   "via": [
+    [-3.161, 54.6015],
+    [-3.1405, 54.6028],
+    [-3.1242, 54.6148],
+    [-3.1119, 54.62],
+    [-3.0954, 54.6248],
+    [-3.0981, 54.6412],
+    [-3.0864, 54.6258],
+    [-3.08026, 54.6206]
+   ]
+  },
+  {
+   "via": [
+    [-3.08026, 54.6206],
+    [-3.04957, 54.61759]
+   ]
+  },
+  {
+   "via": [
+    [-3.04924, 54.61763],
+    [-3.0381, 54.6121],
+    [-3.0341, 54.6026],
+    [-3.007, 54.5952],
+    [-2.9613, 54.5886],
+    [-2.94078, 54.5861]
+   ]
+  },
+  {
+   "via": [
+    [-2.94078, 54.5861],
+    [-2.9302, 54.58],
+    [-2.909, 54.5773],
+    [-2.9079, 54.583],
+    [-2.894, 54.5953]
+   ]
+  },
+  {
+   "via": [
+    [-2.894, 54.5953],
+    [-2.8764, 54.602],
+    [-2.8673, 54.6064]
+   ]
+  },
+  {
+   "via": [
+    [-2.8673, 54.6064],
+    [-2.851, 54.6265],
+    [-2.8392, 54.631]
+   ]
+  },
+  {
+   "via": [
+    [-2.8392, 54.631],
+    [-2.81836, 54.634],
+    [-2.81153, 54.63482],
+    [-2.80841, 54.63472]
+   ]
+  },
+  {
+   "via": [
+    [-2.80811, 54.63469],
+    [-2.81066, 54.63284]
+   ],
+   "router": "road"
+  },
+  {
+   "via": [
+    [-2.81066, 54.63284],
+    [-2.82293, 54.6125]
+   ],
+   "relation": "Ullswater Way - Dalemain Loop"
+  },
+  {
+   "via": [
+    [-2.82284, 54.61238],
+    [-2.81765, 54.6125]
+   ],
+   "router": "road"
+  },
+  {
+   "via": [
+    [-2.81768, 54.6125],
+    [-2.8098, 54.605],
+    [-2.8073, 54.601],
+    [-2.8166, 54.5908],
+    [-2.8622, 54.5692]
+   ]
+  },
+  {
+   "via": [
+    [-2.8622, 54.5692],
+    [-2.86, 54.556],
+    [-2.84, 54.53645],
+    [-2.813, 54.5407],
+    [-2.8037, 54.527],
+    [-2.8207, 54.4891],
+    [-2.8065, 54.46869],
+    [-2.7979, 54.4439],
+    [-2.823, 54.436],
+    [-2.84035, 54.42963]
+   ]
+  },
+  {
+   "via": [
+    [-2.84035, 54.42963],
+    [-2.87404, 54.43123],
+    [-2.90762, 54.41537]
+   ]
+  },
+  {
+   "via": [
+    [-2.90766, 54.41534],
+    [-2.90688, 54.41621]
+   ],
+   "router": "road"
+  },
+  {
+   "via": [
+    [-2.90698, 54.4162],
+    [-2.91461, 54.41565],
+    [-2.92377, 54.41162],
+    [-2.9398, 54.4175],
+    [-2.9541, 54.4193],
+    [-2.9615, 54.4283],
+    [-2.96228, 54.43111]
+   ]
+  },
+  {
+   "via": [
+    [-2.9624, 54.43099],
+    [-2.96678, 54.43111]
+   ],
+   "router": "road"
+  },
+  {
+   "via": [
+    [-2.96678, 54.43111],
+    [-2.9775, 54.4308],
+    [-2.99, 54.43],
+    [-3.0074, 54.4277],
+    [-3.0115, 54.4229]
+   ]
+  },
+  {
+   "via": [
+    [-3.01129, 54.42274],
+    [-3.0146, 54.42215]
+   ],
+   "router": "road"
+  },
+  {
+   "via": [
+    [-3.01438, 54.42192],
+    [-3.0382, 54.4337],
+    [-3.04594, 54.43802]
+   ]
+  },
+  {
+   "via": [
+    [-3.04594, 54.43802],
+    [-3.05272, 54.4396]
+   ],
+   "router": "road"
+  },
+  {
+   "via": [
+    [-3.05245, 54.43966],
+    [-3.05775, 54.4393],
+    [-3.0676, 54.4425],
+    [-3.0875, 54.4448],
+    [-3.1005, 54.44],
+    [-3.0968, 54.4362],
+    [-3.094, 54.431],
+    [-3.0908, 54.4197],
+    [-3.07, 54.4],
+    [-3.0814, 54.392],
+    [-3.088, 54.3841],
+    [-3.0879, 54.3729],
+    [-3.0775, 54.36821]
+   ]
+  },
+  {
+   "via": [
+    [-3.0777, 54.36845],
+    [-3.07371, 54.3675]
+   ],
+   "router": "road"
+  }
+ ],
+ "segments": [
+  [
+   "Walna Scar, from Coniston",
+   [-3.0775, 54.36821],
+   [-3.14236, 54.35824],
+   "The first climb, 5 km by the old quarry road to 600 m"
+  ],
+  [
+   "Black Sail Pass, from Wasdale Head",
+   [-3.25583, 54.46571],
+   [-3.24954, 54.49172],
+   "3.4 km up Mosedale to 545 m, usually in the dark"
+  ],
+  [
+   "Scarth Gap, from Black Sail Hut",
+   [-3.2452, 54.50055],
+   [-3.25376, 54.50885],
+   "The second pass of the pair, 1.3 km, before the drop to Buttermere"
+  ],
+  [
+   "Sail Pass, from Buttermere",
+   [-3.27684, 54.54142],
+   [-3.23231, 54.57321],
+   "5 km up Sail Beck to the gap between Sail and Causey Pike"
+  ],
+  [
+   "Latrigg and Lonscale, from Keswick",
+   [-3.14041, 54.60276],
+   [-3.09528, 54.62486],
+   "Up Spooney Green Lane and round under Lonscale Fell"
+  ],
+  [
+   "Howtown to High Kop",
+   [-2.86245, 54.56912],
+   [-2.83986, 54.53642],
+   "Up the long side of Fusedale to 660 m, the highest ground on the course"
+  ],
+  [
+   "Gatescarth Pass, from Mardale Head",
+   [-2.8213, 54.48868],
+   [-2.80649, 54.46869],
+   "3 km of zigzags from the end of Haweswater, then down to Longsleddale"
+  ],
+  [
+   "Garburn Pass, from Kentmere",
+   [-2.84027, 54.4297],
+   [-2.87404, 54.43123],
+   "2.7 km by the old road to Troutbeck, 447 m at the top"
+  ],
+  [
+   "Tilberthwaite to Coniston",
+   [-3.07013, 54.39996],
+   [-3.08753, 54.38409],
+   "The last climb: up the steps and over Hole Rake, with the Coppermines valley below"
+  ]
+ ],
+ "sources": [
+  "https://lakeland100.com/route-details/",
+  "https://montane.com/montane-lakeland-100-and-50-i52",
+  "https://dk.montane.com/blogs/blog/montane-lakeland-50-100-2026-race-report",
+  "https://montane.com/blogs/blog/montane-lakeland-50-100-round-up",
+  "https://theomm.com/105-miles-6850m-ascent-one-big-day-out/",
+  "https://dpfr.org.uk/wp_dpfr/841146",
+  "https://us.alpkit.com/blogs/deeds/ultra-tour-of-the-lake-district-the-lakeland-100",
+  "https://alanlucker.blogspot.com/2010/03/lakeland-100-recce-blencathra-to.html",
+  "https://run247.com/race-guides/montane-lakeland-50-and-100-route-live-tracking-how-to-enter"
+ ]
+}

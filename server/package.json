@@ -1,0 +1,11 @@
+{
+  "name": "neve-motion-server",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Static files and the room relay of Névé Motion",
+  "type": "module",
+  "main": "server.mjs",
+  "scripts": { "start": "node server.mjs" },
+  "engines": { "node": ">=22" },
+  "dependencies": { "ws": "^8.18.0" }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Photo to Névé Motion"
+  short_description: "Match a bike or rider photo to an importable look"
+  default_prompt: "Use $photo-to-rider to turn my cycling photo into a Névé Motion look file."

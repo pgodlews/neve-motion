@@ -1,0 +1,131 @@
+{
+ "id": "south-downs-way-50",
+ "name": "South Downs Way 50",
+ "where": "Worthing to Eastbourne, Sussex",
+ "kind": "hike",
+ "region": "South Downs",
+ "collection": "Fell and trail races",
+ "difficulty": 4,
+ "half": 0.6,
+ "blurb": "Fifty miles of chalk, from the edge of Worthing to the sea at Eastbourne. Six miles of footpath lead up past Cissbury Ring to Chanctonbury, and from there the South Downs Way is followed over Truleigh Hill, Ditchling Beacon, Firle Beacon and Windover Hill, with a drop to a river valley between each.",
+ "race": {
+  "event": "South Downs Way 50",
+  "year": 2026,
+  "date": "2026-04-11",
+  "start": "08:30",
+  "km": 80.5,
+  "sport": "running",
+  "ascent": 1750,
+  "results": [
+   {
+    "who": "Tom Evans",
+    "what": "men's record, 2018",
+    "time": "5:44:22"
+   },
+   {
+    "who": "Julia Davis",
+    "what": "women's record, 2019",
+    "time": "6:54:26"
+   }
+  ],
+  "note": "From Chanctonbury Ring to Willingdon Hill this is the South Downs Way as mapped, by the inland bridleway from Alfriston over Windover Hill to Jevington, as the race goes. The first six miles from Worthing and the streets down into Eastbourne are the likely line, fitted to the race's distances. The lap of the running track at the finish is left out, and the detours to the aid stations at Alfriston and Jevington."
+ },
+ "parts": [
+  {
+   "via": [
+    [-0.38007, 50.83687],
+    [-0.38237, 50.86479],
+    [-0.38303, 50.87278],
+    [-0.3938, 50.89364],
+    [-0.39653, 50.89709],
+    [-0.38149, 50.89616]
+   ]
+  },
+  {
+   "via": [
+    [-0.38149, 50.89616],
+    [-0.34946, 50.87456],
+    [-0.30158, 50.87073],
+    [-0.25918, 50.8819],
+    [-0.21292, 50.88227],
+    [-0.19269, 50.88929],
+    [-0.16625, 50.8971],
+    [-0.10715, 50.90198],
+    [-0.05657, 50.86645],
+    [0.03057, 50.83145]
+   ],
+   "relation": "South Downs Way"
+  },
+  {
+   "via": [
+    [0.03057, 50.83145],
+    [0.1079, 50.83361],
+    [0.12383, 50.82315],
+    [0.15827, 50.80758],
+    [0.18844, 50.80836],
+    [0.21399, 50.7918],
+    [0.23518, 50.78665]
+   ],
+   "relation": "South Downs Way"
+  },
+  {
+   "via": [
+    [0.23518, 50.78665],
+    [0.27238, 50.78998]
+   ]
+  }
+ ],
+ "segments": [
+  [
+   "Chanctonbury Ring, from Cissbury",
+   [-0.38237, 50.86479],
+   [-0.38149, 50.89616],
+   "The first long climb, to join the South Downs Way"
+  ],
+  [
+   "Truleigh Hill, from the Adur",
+   [-0.30627, 50.8718],
+   [-0.25918, 50.8819],
+   "Up from the first aid station at Botolphs to 216 m"
+  ],
+  [
+   "Ditchling Beacon, from Pyecombe",
+   [-0.16625, 50.8971],
+   [-0.10715, 50.90198],
+   "5 km past the Clayton windmills to 248 m"
+  ],
+  [
+   "Housedean to Southease",
+   [-0.05657, 50.86645],
+   [0.03057, 50.83145],
+   "11 km over the downs behind Lewes, from the A27 to the Ouse"
+  ],
+  [
+   "Firle Beacon, from Southease",
+   [0.03057, 50.83145],
+   [0.1079, 50.83361],
+   "6.4 km up Itford Hill and along the ridge to 217 m"
+  ],
+  [
+   "Windover Hill, from Alfriston",
+   [0.15827, 50.80758],
+   [0.18844, 50.80836],
+   "Out of the Cuckmere valley, above the Long Man"
+  ],
+  [
+   "Willingdon Hill, from Jevington",
+   [0.21399, 50.7918],
+   [0.23518, 50.78665],
+   "The last climb, 4.5 km from the finish"
+  ]
+ ],
+ "sources": [
+  "https://centurionrunning.com/races/south-downs-way-50-2026",
+  "https://centurionrunning.com/races/south-downs-way-50-2026/aidstations",
+  "https://centurionrunning.com/reports/2018/2018-sdw50-report",
+  "https://centurionrunning.com/reports/2022/sdw50-2022-race-report",
+  "https://centurionrunning.com/reports/2015/sdw50-2015-race-report",
+  "https://ultrarunningcommunity.com/?catid=13&id=1067%3Asdw50-a-report&view=article",
+  "https://ultrasignup.com/register.aspx?dtid=66654"
+ ]
+}

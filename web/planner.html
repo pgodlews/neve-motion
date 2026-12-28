@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,"><title>Pro Race Planner · Névé Motion</title>
+<link rel="stylesheet" href="planner/style.css">
+</head>
+<body>
+<header><div class="wrap line">
+  <div class="brand"><svg viewBox="0 0 44 32" width="41" aria-hidden="true"><path fill="#c2fa61" d="M0 29 16 2h8L8 29zm14 0L27 7l16 22H32l-5-8-5 8z"/></svg>Névé <span>Motion</span></div>
+  <h1>Pro Race Planner</h1><span class="spacer"></span>
+  <span class="estimate">Model estimates</span>
+  <select form="settings" aria-label="Simulation" id="job"><option value="race">Single race</option><option value="solo">Solo pacing</option><option value="equipment">Equipment search</option><option value="search">Strategy search</option></select>
+  <button class="primary" form="settings" id="run"><span data-icon="play"></span><span id="runLabel">Run simulation</span></button>
+  <details id="export"><summary><span data-icon="download"></span>Export <span data-icon="down"></span></summary><div><button id="json">Plan as JSON</button><button id="md">Markdown report</button></div></details>
+</div></header>
+<main class="wrap">
+<aside>
+<form id="settings">
+<section>
+  <h2><span data-icon="sliders"></span>Race setup</h2>
+  <div class="line"><label for="route">Course</label><button type="button" class="link" id="openTrack"><span data-icon="upload"></span>Import GPX</button></div>
+  <input type="file" id="track" accept=".gpx,.tcx,.fit" hidden>
+  <select id="route" required></select>
+  <small>Unofficial courses, rebuilt as closely as we could from OpenStreetMap and other public sources. No affiliation with or endorsement by race organisers, teams or athletes. <a href="https://github.com/pgodlews/neve-motion/issues" target="_blank" rel="noopener noreferrer">Report a course error</a>.</small>
+  <div class="pair date"><label>Race date<input id="day" type="date" value="2026-11-01" required></label><label>Start (UTC)<input id="time" type="time" value="12:00" required></label></div>
+  <label>Weather<select id="weather"><option value="Manual">Manual conditions</option><option>Historical</option><option>Forecast</option></select></label>
+  <div id="conditions" class="pair"><label>Temp (°C)<input type="number" id="temp" min="-40" max="55" value="14" required></label>
+  <label>Wind (m/s)<input type="number" id="speed" min="0" max="50" step=".1" value="4" required></label>
+  <label>From (°)<input type="number" id="bearing" min="0" max="360" value="235" required></label>
+  <label>Rain (mm/h)<input type="number" id="rain" min="0" max="100" step=".1" value="0" required></label></div>
+  <label class="check"><input id="wet" type="checkbox" checked>Reduce cornering grip in rain</label>
+</section>
+<section>
+  <h2><span data-icon="users"></span>Teams<button id="add" class="link" type="button">＋ Add team</button></h2>
+  <div id="teams"></div>
+  <button class="secondary" id="rivals" type="button">＋ Add random rival</button>
+  <small>Select the team to analyse. Edit rivals to choose a tactic or specify a custom plan.</small>
+</section>
+<section>
+  <h2>Simulation settings</h2><div class="pair"><label>Seed<input id="seed" type="number" value="42" min="0" max="4294967295" required></label>
+  <label id="trialLabel">Trials per plan<input id="trials" type="number" min="2" max="250" value="12" required></label>
+  <label id="soloLabel" hidden>Solo rider<select id="solo"></select></label></div>
+  <label class="check"><input id="variation" type="checkbox" checked>Vary form, wind and start order</label>
+</section>
+</form>
+</aside>
+<article>
+  <div id="hero">
+    <button id="mapMode" aria-pressed="false" hidden>Show efforts</button>
+    <canvas id="map" aria-label="Route map, north up"></canvas>
+    <div id="summary"><div class="eyebrow"><span data-icon="pin"></span><span id="location">Course overview</span></div><h2 id="name">Loading course…</h2><div id="stats"></div></div>
+  </div>
+  <div id="weatherBar"></div>
+  <section class="panel profile"><div class="line"><h2>Elevation profile</h2><span id="inspect"></span></div>
+    <canvas id="profile" aria-label="Elevation by distance"></canvas>
+    <div id="key"></div>
+  </section>
+  <div id="status" role="status"></div>
+  <small class="mobileEstimate">Model estimates</small>
+  <section class="panel" id="output" hidden>
+    <nav id="tabs"></nav>
+    <div id="content"></div>
+  </section>
+  <details id="credits"><summary>Data, assumptions &amp; credits</summary>
+    <p id="sources"></p>
+    <p>Weather is held at the course start and selected hour. Manual conditions and unavailable weather use sample atmospheric defaults. Forecasts by <a href="https://open-meteo.com/">Open-Meteo</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>), sampled hourly and converted to simulation inputs. Historical fields from <a href="https://huggingface.co/datasets/pgodlews/neve-era5-land">Névé ERA5-Land</a> and <a href="https://huggingface.co/datasets/pgodlews/neve-era5">ERA5</a> (© 2026 Piotr Godlewski, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>). Contains modified Copernicus Climate Change Service information (1979–2026). Neither the European Commission nor ECMWF is responsible for any use of this information.</p>
+    <p>Road geometry and mapped features © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> (<a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0</a>, <a href="routes/index.json" target="_blank" rel="noopener">route catalogue</a>). England uses Environment Agency LiDAR, OS Terrain 50 and RPA Crop Map of England 2024. Contains Environment Agency information © Environment Agency copyright and/or database right 2022. All rights reserved. Contains OS data © Crown copyright and database right 2026. © Rural Payments Agency copyright and/or database right 2024. All rights reserved. <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3</a>. National Forest Inventory England 2024 © Forestry Commission copyright. Contains Ordnance Survey data © Crown copyright and database right 2025.</p>
+    <p>Riders and teams are fictional. W′, heat, durability, bike and tactical assumptions are experimental. Win rates describe these simulated trials. Imported tracks stay in this tab. JSON contains profile and simulation data.</p>
+  </details>
+</article>
+</main>
+<dialog id="editor"><form id="teamForm"></form></dialog>
+<script type="module" src="planner/app.js"></script>
+</body></html>
