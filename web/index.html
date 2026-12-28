@@ -7,6 +7,34 @@
 </head>
 <body class="loading">
 <canvas id="view" tabindex="0" aria-label="View of the road"></canvas>
+<svg id="scene-loader" viewBox="0 0 112 112" aria-hidden="true">
+  <defs>
+    <g id="wheel-art" fill="none">
+      <circle cx="56" cy="56" r="48" stroke="#0b1c25" stroke-width="10"/>
+      <circle cx="56" cy="56" r="44" stroke="#dcedef" stroke-width="2"/>
+      <g stroke="#dcedef" stroke-width="1.6">
+        <path d="M56 12v88M12 56h88M34 17.9l44 76.2M17.9 34l76.2 44M17.9 78l76.2-44M34 94.1l44-76.2"/>
+        <path d="M56 12v6" stroke-width="3"/>
+      </g>
+      <circle cx="56" cy="56" r="49" stroke="#ffca46" stroke-width="5" stroke-dasharray="83 7 10 7 5 200" stroke-linecap="round"/>
+      <circle cx="56" cy="56" r="7" stroke="#ffca46" stroke-width="4" fill="#0b1c25"/>
+      <circle cx="56" cy="56" r="2" fill="#fff"/>
+    </g>
+    <g id="shoe-art" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path d="M10 73Q9 58 15 44Q17 40 21 44Q30 54 40 44L45 39Q48 36 52 41L75 59C84 65 99 59 104 72Q106 78 97 81Q80 88 57 86L13 84Q7 83 10 73Z" fill="#142c39" stroke="#e8f6f7" stroke-width="3.5"/>
+      <path d="M11 70C34 68 54 85 104 71L103 78Q83 91 12 83Z" fill="#e8f6f7"/>
+      <path d="M12 84C35 85 87 92 103 77" stroke="#ffca46" stroke-width="4"/>
+      <path d="M14 56Q26 57 33 71M79 62L73 75" stroke="#6e939e" stroke-width="3"/>
+      <path d="M28 64L39 53L53 67L43 64L39 60L35 65Z" fill="#e8f6f7"/>
+      <g stroke="#ffca46" stroke-width="4">
+        <path class="laces" pathLength="1" d="M65 63L71 54L54 56L60 46L43 48L49 38M71 54L65 63L60 46L54 56L49 38"/>
+        <path class="bow" pathLength="1" d="M49 38C19 38 17 14 34 22Q43 26 49 38C58 9 86 16 69 30Q62 36 49 38M49 38Q38 29 25 33M49 38Q65 33 79 43"/>
+      </g>
+    </g>
+  </defs>
+  <use class="load-wheel" href="#wheel-art"/>
+  <use class="load-shoe" href="#shoe-art"/>
+</svg>
 <section id="menu">
   <header>
     <h1><svg viewBox="0 0 48 30" aria-hidden="true"><path fill="currentColor" d="M0 27 20 2l9 12 6-7 13 20H37l-4-7-5 7-9-13L9 27Z"/></svg>Névé <span>Motion</span></h1>
@@ -98,7 +126,13 @@
     <p class="note">Replays use your current kit and show just your rider. Rides stay in this browser. Clearing this site's data takes them away.</p>
   </div>
   <div class="start">
-    <p id="ready" role="status">Loading the landscape</p>
+    <div class="load-status">
+      <p id="ready" role="status">Loading the landscape</p>
+      <svg viewBox="0 0 112 112" aria-hidden="true">
+        <use class="load-wheel" href="#wheel-art"/>
+        <use class="load-shoe" href="#shoe-art"/>
+      </svg>
+    </div>
     <button id="go" class="go" disabled><span>Start riding</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></button>
     <p id="hint">Use ↑ and ↓ to adjust power</p>
   </div>

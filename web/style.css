@@ -124,9 +124,35 @@ body.foot #gear, body.foot #brake { display: none; }
 #menu #roadlist { max-height: min(42dvh, 420px); }
 .start { padding: 10px var(--pad) 19px; }
 #go { width: 100%; justify-content: center; gap: 12px; }
-#hint, #ready { margin: 10px 0 0; font-size: .81rem; text-align: center; color: var(--dim); }
-#ready:not(:empty) { margin: 0 0 8px; }
-#ready:empty { display: none; }
+#hint, #ready { font-size: .81rem; text-align: center; color: var(--dim); }
+#hint { margin: 10px 0 0; }
+/* While the preview is blank, use the space beside the menu. Once the scene
+   appears, keep the animation beside the progress text until streaming settles. */
+#scene-loader {
+  position: fixed; pointer-events: none; width: clamp(94px, 10vw, 152px);
+  left: calc(50% + 230px + 2vw); top: 50%; transform: translate(-50%, -50%);
+  filter: drop-shadow(0 6px 9px #08172152);
+}
+.load-status { display: flex; justify-content: center; align-items: center; gap: 8px; }
+.load-status svg { width: 30px; height: 30px; order: -1; }
+.load-status:has(#ready:not(:empty)) { margin-bottom: 7px; min-height: 30px; }
+#ready { margin: 0; }
+body:not(.loading) #scene-loader, .loading .load-status svg, #ready:empty + svg,
+.foot .load-wheel, body:not(.foot) .load-shoe { display: none; }
+@media (prefers-reduced-motion: no-preference) {
+  .load-wheel { transform-origin: 56px 56px; animation: roll-wheel 1.25s linear infinite; }
+  .laces, .bow { stroke-dasharray: 1; animation: lace-up 2.4s ease-in-out infinite; }
+  .bow { animation-name: tie-bow; }
+}
+@keyframes roll-wheel { to { transform: rotate(1turn); } }
+@keyframes lace-up {
+  0%, 100% { stroke-dashoffset: 1; }
+  40%, 88% { stroke-dashoffset: 0; }
+}
+@keyframes tie-bow {
+  0%, 36%, 100% { stroke-dashoffset: 1; }
+  73%, 88% { stroke-dashoffset: 0; }
+}
 #net { position: fixed; right: 12px; bottom: 6px; font-size: .8rem; color: var(--dim); }
 #net summary { border: none; background: #07151dc4; padding: 4px 10px; font-size: .68rem; border-radius: 6px; letter-spacing: .06em; }
 #net span { display: block; margin-top: 12px; color: #a9d6c5; }
@@ -143,6 +169,7 @@ body:before { content: ""; position: fixed; inset: 0; background: radial-gradien
 }
 @media (max-width: 900px) and (min-width: 761px) { #menu { width: 402px; --pad: 19px; } }
 @media (max-width: 760px) {
+  #scene-loader { left: 50%; top: calc(20.5dvh - 17px); width: min(108px, 23dvh); }
   #menu { --pad: clamp(14px, 4.8vw, 24px); width: min(500px, calc(100vw - 20px)); left: 50%; top: auto; bottom: 34px; max-height: 59dvh; transform: translateX(-50%); border-radius: 18px; }
   #menu header { padding-block: 13px 4px; }
   #menu h1 { font-size: 1.22rem; }
@@ -160,9 +187,14 @@ body:before { content: ""; position: fixed; inset: 0; background: radial-gradien
   #go { padding-block: .62em; }
 }
 @media (max-height: 530px) {
+  #scene-loader { left: calc(50% + 202px); top: 50%; width: min(94px, 22dvh); }
   #menu { top: 50%; bottom: auto; max-height: 96dvh; transform: translateY(-50%); left: 10px; width: min(395px, calc(100vw - 20px)); }
   #menu header { padding-block: 8px 0; }
   #hint { display: none; }
+}
+@media (max-height: 530px) and (max-width: 550px) {
+  #scene-loader { display: none; }
+  .loading #ready:not(:empty) + svg { display: block; }
 }
 @media (prefers-reduced-motion: reduce) { #view { transition: none; } }
 
