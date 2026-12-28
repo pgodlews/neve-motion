@@ -1,6 +1,5 @@
-# Enable publishing only after the release review. Set the repository variable
-# HF_SPACE_ID to owner/space and give the huggingface environment an HF_TOKEN
-# secret with write access only to that existing Docker Space.
+# Configure a Space trusted publisher and set the HF_SPACE_ID repository
+# variable to owner/space. See deploy/README.md for the exact OIDC claims.
 # GitHub owns web/ and server/ on that Space. Files removed here are pruned there.
 name: Test Névé Motion and publish Docker Space
 
@@ -54,6 +53,9 @@ jobs:
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && vars.HF_SPACE_ID != ''
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    permissions:
+      contents: read
+      id-token: write
     environment: huggingface
     concurrency: hf-space-production
     steps:
@@ -83,12 +85,12 @@ jobs:
         working-directory: ${{ runner.temp }}
         env:
           HF_SPACE_ID: ${{ vars.HF_SPACE_ID }}
-          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          HF_OIDC_RESOURCE: spaces/${{ vars.HF_SPACE_ID }}
         run: |
           python - <<'PY'
           import os
           from huggingface_hub import HfApi
-          api = HfApi(token=os.environ["HF_TOKEN"] or True)
+          api = HfApi(token=True)
           space = api.space_info(os.environ["HF_SPACE_ID"])
           if space.sdk != "docker":
               raise SystemExit("Choose an existing Docker Space")
